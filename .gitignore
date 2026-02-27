@@ -1,0 +1,5 @@
+raw/
+nebraska_budgets_all.csv
+.DS_Store
+__pycache__/
+*.pyc
