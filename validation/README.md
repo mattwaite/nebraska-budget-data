@@ -1,0 +1,160 @@
+# Validation status
+
+_Last updated 2026-12-29. Counts come from `python3 validate_budgets.py`,
+then `python3 compare_revenue.py`._
+
+## Do not use before reading this: Omaha-area schools, 2009-10 to 2016-17
+
+The Auditor's property tax totals for 11 districts in Douglas and Sarpy counties
+leave out the Learning Community's common levy, their main property tax in those
+years. Omaha Public Schools appears to drop from $226 million to $49 million in
+2009-10 and rebound to $264 million in 2017-18. Neither happened as shown. The
+Auditor's statewide school total is about $500 million (22%) below Revenue's in
+both 2015 and 2016, the two affected years Revenue's file covers. All 88 records
+are flagged `common_levy_missing`. The repeal took effect July 1, 2017
+([LB1067 fiscal note](https://www.nebraskalegislature.gov/FloorDocs/104/PDF/FN/LB1067_20160401-115159.pdf)).
+
+## What is verified so far
+
+**Against filed PDFs:** county valuations from 2014-15 on, 1,115 of 63,934
+records. Most were compared by software; 44 were read by eye. Three county budget
+totals were also checked. So were 69 filings from other governments for
+2024-25 and 2025-26, for valuation and property tax only.
+
+**Against the Department of Revenue:** an independent source, built from what
+county officials certify as levied.
+
+- **Completeness, tax year 2025** (fiscal 2025-26): of 2,266 taxing governments and
+  levies Revenue lists, 2,251 match an Auditor record and 9 are part of a county's
+  budget. Six have no match, worth $1.1 million of $5.6 billion. In 2024, 8 of
+  2,265 have none.
+- **Agreement, 2025:** 2,232 of 2,274 matched governments agreed at first (valuation
+  within 5%, tax within 10% or $1,000). All 42 others were checked against their
+  filings (below). After corrections and matching fixes, 2,250 agree.
+- **Agreement, 2024:** 2,243 of 2,269 agree. All 27 that did not were checked too, and
+  one was corrected into agreement. One of the 8 with no match is not missing: it is
+  the Harlan County part of Oxford's redevelopment authority.
+- **County valuations, 2015 to 2025:** 1,019 of 1,023 are within 1%. The largest
+  gap is Seward 2016-17 (11% low): the county's own form repeats the prior year's
+  superseded figure.
+
+**Not verified:** debt, resources and disbursements for almost everyone; any
+government that levies no property tax (Revenue does not list most of them); and
+individual governments other than counties before 2024.
+
+## The 69 disagreements with Revenue
+
+Each filing was opened and read: 42 for 2025-26 and 27 for 2024-25. Details are in
+the two `lead_checks_*.csv` files.
+
+| Outcome | 2025-26 | 2024-25 | Meaning |
+|---|---|---|---|
+| `state_error` | 9 | 2 | The state's valuation is not what the filing shows. Corrected |
+| `blank_on_form` | 6 | 1 | The government left the valuation blank. Five were filled from the assessor's certificate in the same filing. Byron's building district attached none, and Sutton fire attached one of two |
+| `no_tax_requested` | 10 | 8 | No property tax, so no current valuation was reported. Not an error |
+| `counting_difference` | 6 | 3 | The sources, or our comparison, count territory or tax differently |
+| `filing_in_doubt` | 2 | 1 | The state matches the form, but the form leaves out a second county (Crawford, Cairo and Avoca fire) |
+| `later_change` | 3 | 5 | Revenue's valuation differs from the August certificate the budget used |
+| `revenue_in_doubt` | 2 | 0 | Revenue's figure looks wrong or incomplete |
+| `tax_unexplained` | 4 | 7 | The state matches the form, but a different amount was levied. Ask the county |
+
+Three of the 2025-26 state errors came from crossed-out cover pages the state kept.
+In 2024-25 the state gave Plainfield Cemetery District (York County) the valuation
+of Thayer Cemetery District. Plainfield's form is blank, so the corrected value is
+blank too, and `valuation_check` says `state_value_removed`.
+
+Only valuation and property tax were checked, not debt or spending.
+
+## County valuation review
+
+The March audit listed 27 discrepancies. All 27 filings were read by eye:
+
+- **8 were errors in the state's data.** They are in `corrections.csv`.
+- **19 were errors in our audit.** The state's number was right. OCR had read a
+  different number on the page, or one the auditor had struck out and replaced.
+
+The audit also treated differences under 1% as matches. Fifteen "matches" differ
+by $1 or more: 7 are one-digit errors in the state's data (now corrected), 7 are
+right, and Johnson County 2022-23 disagreed with its cover form. Revenue's figure
+supports the form, so it is corrected too. Revenue is within 0.4% of every
+corrected county valuation.
+
+Every by-eye check, with its PDF page and outcome, is in `reviewed.csv`.
+
+Holt 2025-26 and Madison 2022-23, listed as unverifiable, match their filings.
+
+`valuation_discrepancies.md` predates this review. **Do not cite its "PDF Value"
+column**, and note that re-running either audit script overwrites the file,
+including its hand-entered "Valid" column.
+
+## Other county flags
+
+Three more flagged county budgets were compared with their filings:
+
+- **Gosper 2020-21 and Saunders 2018-19:** the state holds totals from a page that
+  was crossed out and revised. Corrected. Other governments may have the same
+  problem, and it is invisible unless the old figures look wrong.
+- **Brown 2018-19:** the state matches the filing, but the filing shows resources
+  jumping from $52.7 million to $72.3 million. Ask the county before using it.
+
+Still open: Fillmore 2012-13 valuation (looks like an extra digit, and causes the
+Fillmore 2013-14 flag), Webster 2013-14 disbursements, Merrick 2006-07 (zero
+property tax, no PDF), McPherson 2010-11 and Phelps 2009-10 valuations.
+
+## Files
+
+| File | What it is |
+|---|---|
+| `corrections.csv` | Hand-verified fixes with PDF page. The script stops if the state's value has changed since |
+| `reviewed.csv` | Every filing read by eye: dataset value, filing value, page, outcome |
+| `revenue_comparison.csv` | Every government in either source, tax years 2024 and 2025, with a `finding` |
+| `revenue_county_valuations.csv` | County valuations in both sources, 2015 on |
+| `revenue_statewide_taxes.csv` | Statewide property tax by type in both sources, 2015 on |
+| `lead_checks_2025-26.csv`, `lead_checks_2024-25.csv` | The 69 filings read by eye, with outcome, page and link |
+| `flags.csv` | Suspicious values to check, with the PDF link where there is one |
+| `coverage.csv` | Filings by county, type and year: reported, partial, no data, missing year |
+| `../nebraska_budgets_checked.csv` | Data with corrections applied, plus `filing_status`, `open_flags`, `corrected_fields`, `valuation_check`. Most records are `not_checked` |
+
+Findings in `revenue_comparison.csv`: `levied_through_city` means Revenue counts an
+airport or redevelopment levy inside the city's. `part_of_county_budget` is the
+reverse for counties. The Auditor holds tax *requested* and Revenue tax *levied*,
+so small gaps are normal.
+
+The downloaded data in `raw/` and `nebraska_budgets_all.csv` is never edited.
+
+## Reading the results
+
+- **A flag is a lead, not an error.** Governments do have unusual years.
+- **No flag does not mean verified.** Run `--backtest`: the rules catch 20 of the
+  35 corrected values. They miss every error of about 5% or less, which only an
+  outside source will catch. The county threshold was set with these errors in
+  hand, so this is not an independent test, and it says nothing about other types.
+- **Zeros and blanks between real values** are the largest group: 562 high-severity
+  flags, 309 of them valuations. Blank valuations concentrate in 2007-08 through
+  2010-11, which may be a gap in the state's export, not separate errors.
+- **`no_data` is not $0.** Every amount is zero or blank. These jump from about one
+  a year to 74 or more a year starting in 2012-13. All 16
+  such filings opened for 2024-25 and 2025-26 were budget waivers. Earlier years are
+  unchecked.
+- **School valuations** are `NA` through 2008-09, as the state publishes them. They
+  are not flagged.
+- **1999-2000** contains school districts only.
+- **`missing_year`** counts gaps between a government's first and last record. It
+  cannot reveal a government the state never listed, and a renamed government
+  looks like one that ended and another that began.
+
+## Roadmap
+
+1. **Follow up by phone.** Twelve tax gaps need an answer from the county. For
+   2025-26: Axtell, Brown County fire, Diller fire and Hooper Township. For 2024-25:
+   Staplehurst, Rock County ag society, Concord Township, Hooper Township, and the
+   Decatur, Cook, Indianola and Avoca fire districts. Hooper's is probably the
+   village-share adjustment, so call it last.
+2. **Merge the refresh.** `raw/snapshots/2026-12-29/` holds revised 2025-26 data and
+   2026-27 (partial: 81 of 93 counties). The comparison uses the 2025-26 snapshot,
+   but `nebraska_budgets_all.csv` and the checked file still hold February's.
+3. **Extend back.** Revenue posts older yearly lists. They would allow the same
+   government-by-government check before 2024 and supply the missing common levy.
+4. **Work the remaining flags**, high severity first.
+5. **Sample unflagged records** against filings to publish an error rate.
+6. **Package for newsrooms**: data dictionary, caveats, examples.

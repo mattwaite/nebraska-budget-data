@@ -1,8 +1,32 @@
 # Nebraska Local Government Budget Data
 
-Bulk downloader for Nebraska local government budget data published by the [Nebraska Auditor of Public Accounts](https://auditors.nebraska.gov/). Fetches budget filings for all counties and all subdivisions across all available fiscal years (1999–2000 through 2025–2026) and reshapes the data into a single tidy CSV.
+Budgets for Nebraska's counties, cities, schools, fire districts and other local governments, 1999–2000 through 2025–2026, with checks against the original filings and Nebraska Department of Revenue records.
 
-## Data
+**For reporting, use `nebraska_budgets_checked.csv`**, and read the warnings below first.
+
+## Before you publish
+
+- **Most records have not been checked.** Of 63,934 records, about 1,180 have had their valuation checked against the filing, mostly counties since 2014–15. For 2024–25 and 2025–26, valuations and property taxes were also compared with Department of Revenue figures wherever a government could be matched. Debt, resources and spending are almost entirely unchecked. Open the PDF in `report_link` before you publish a number.
+- **Don't use Omaha-area school property taxes for 2009–10 through 2016–17.** The state's data leaves out the Learning Community's common levy for 11 districts in Douglas and Sarpy counties. Omaha Public Schools appears to drop from $226 million to $49 million, then rebound to $264 million. Statewide school and property tax trends that cross those years are wrong too.
+- **Property tax is the amount requested, not the amount levied.** The two are usually close, but not always.
+- **Zero or blank does not always mean $0.** It can mean the government filed no figures or the state's record is incomplete.
+- **A flag is a lead, not an error**, and a record with no flag has not necessarily been verified.
+
+[validation/README.md](validation/README.md) explains what was checked, what was found and what is left to do.
+
+## Files
+
+| File | What it is |
+|---|---|
+| `nebraska_budgets_checked.csv` | The data with 35 documented corrections and four checking columns |
+| `nebraska_budgets_all.csv` | The state's data as downloaded, reshaped but never corrected |
+| `validation/` | Corrections with evidence, flags, coverage by county, and comparisons with the Department of Revenue |
+| `raw/` | The state's yearly files. `raw/snapshots/` holds newer downloads not yet merged |
+| `revenue/` | Department of Revenue spreadsheets used for comparison |
+
+## Where the data comes from
+
+`download_nebraska_budgets.py` is a bulk downloader for Nebraska local government budget data published by the [Nebraska Auditor of Public Accounts](https://auditors.nebraska.gov/). Fetches budget filings for all counties and all subdivisions across all available fiscal years (1999–2000 through 2025–2026) and reshapes the data into a single tidy CSV.
 
 The source is the [Basic Budget Data Query](https://www.nebraska.gov/auditor/reports/index.cgi?budget=1) tool, which covers the ten most commonly requested fields from Nebraska local government budget forms:
 
@@ -15,9 +39,9 @@ The source is the [Basic Budget Data Query](https://www.nebraska.gov/auditor/rep
 
 Subdivision types include: Counties, Cities and Villages, School Districts, Fire Districts, Sanitary Improvement Districts, Natural Resources Districts, Community Colleges, Airport Authorities, and more.
 
-## Output
+## Columns
 
-Running the script produces `nebraska_budgets_all.csv` (~63,900 rows) with one record per subdivision per fiscal year:
+Both data files have one record per subdivision per fiscal year (63,934 rows):
 
 | Column | Description |
 |---|---|
@@ -26,8 +50,8 @@ Running the script produces `nebraska_budgets_all.csv` (~63,900 rows) with one r
 | `subdivision_name` | Name of the specific entity |
 | `fiscal_year` | Fiscal year in `YYYY-YYYY` format |
 | `report_link` | URL to the PDF budget form filed with the state (if available) |
-| `property_tax_bonds` | Property tax levied for bond principal & interest |
-| `property_tax_other` | Property tax levied for all other purposes |
+| `property_tax_bonds` | Property tax requested for bond principal & interest |
+| `property_tax_other` | Property tax requested for all other purposes |
 | `total_property_tax` | Total property tax request |
 | `valuation` | Assessed valuation of the subdivision |
 | `outstanding_debt_principal` | Outstanding bonded debt principal |
@@ -37,7 +61,25 @@ Running the script produces `nebraska_budgets_all.csv` (~63,900 rows) with one r
 | `total_disbursements` | Total disbursements and transfers |
 | `unused_budget_authority` | Unused budget authority (`N/A` for school districts and some others) |
 
-Numeric columns are stored as decimal strings as returned by the state website. Cast to `float` for analysis.
+`nebraska_budgets_checked.csv` adds:
+
+| Column | Description |
+|---|---|
+| `filing_status` | `reported`, `partial` (a main figure is zero or blank) or `no_data` (every amount is zero or blank) |
+| `open_flags` | Number of unresolved warnings, listed in `validation/flags.csv` |
+| `corrected_fields` | Fields changed from the state's data, explained in `validation/corrections.csv` |
+| `valuation_check` | How the valuation was checked (below) |
+
+| `valuation_check` | Meaning |
+|---|---|
+| `not_checked` | Not compared with the filing |
+| `software_match` | Software found the same or nearly the same number (within 1%) in the filing |
+| `state_value_confirmed` | A reviewer read the filing and it matches the state's data |
+| `corrected` | The state's value was wrong or missing and has been replaced |
+| `state_value_removed` | The state's value was wrong and the filing gives no replacement |
+| `not_on_filing` | The filing gives no usable valuation |
+
+Numeric columns are stored as text. Schools have no valuation (`NA`) through 2008–09. Cast to `float` for analysis.
 
 ## Usage
 
@@ -53,14 +95,28 @@ Run the downloader:
 python3 download_nebraska_budgets.py
 ```
 
-The script fetches one fiscal year at a time (all counties in a single request per year), with a 2-second pause between requests. Raw per-year CSVs are cached in `raw/` so re-running skips already-downloaded years. To re-fetch everything from scratch, delete the `raw/` directory.
+The script fetches one fiscal year at a time (all counties in a single request per year), with a 2-second pause between requests. Raw per-year CSVs are cached in `raw/` so re-running skips already-downloaded years. To re-fetch a year, delete its file, such as `raw/2025-2026.csv`. Don't delete the whole `raw/` directory, which also holds the dated snapshots.
+
+Then rebuild the checked data and the comparison. Neither script needs any added packages:
+
+```bash
+python3 validate_budgets.py
+```
+
+```bash
+python3 compare_revenue.py
+```
+
+`validate_budgets.py` stops if the state has changed a value that was already corrected, so the filing can be checked again.
+
+Don't rerun `audit_county_valuations.py` or `ocr_unverified.py` casually. They overwrite `valuation_discrepancies.md`, including its hand-entered notes.
 
 ## Source Data Notes
 
 - The CGI endpoint returns a transposed CSV (fields as rows, subdivisions as columns). The script pivots this into standard tidy format.
 - `Multiple Counties` is a valid `county_name` for subdivisions that span county lines (e.g. community colleges, natural resources districts).
 - The `report_link` column contains cleaned URLs. The raw data wraps these in Excel `=HYPERLINK(...)` syntax, which the script strips.
-- Data availability for older years (especially 1999–2000) may be sparser than recent years.
+- 1999–2000 contains school districts only.
 
 ## License
 

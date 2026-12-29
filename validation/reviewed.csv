@@ -1,0 +1,49 @@
+subdivision_name,fiscal_year,field,dataset_value,filing_value,pdf_page,outcome,note,report_link
+Antelope County,2016-2017,valuation,2621684154.00,2621664154,1,corrected,Cover form. One wrong digit,https://auditors.nebraska.gov/Budgets_Filed/2017/Antelope_County_B1617.pdf
+Brown County,2018-2019,total_resources_available,72298043.00,72298043,9,state_value_confirmed,"Matches the filing, but resources jump from 52.7 million; ask the county before using",https://auditors.nebraska.gov/Budgets_Filed/2019/Brown_County_B1819.pdf
+Cass County,2020-2021,valuation,3802593591.00,3802593591,1,state_value_confirmed,Filed figure struck out and replaced,https://auditors.nebraska.gov/Budgets_Filed/2021/Cass_County_B2021.pdf
+Chase County,2016-2017,valuation,1564590787.00,1561590787,1,corrected,Cover form. One wrong digit,https://auditors.nebraska.gov/Budgets_Filed/2017/Chase_County_B1617.pdf
+Cuming County,2024-2025,valuation,3373911401.00,3373911401,1,state_value_confirmed,,https://auditors.nebraska.gov/Budgets_Filed/2025/Cuming_County_B2425.pdf
+Custer County,2018-2019,valuation,3747806840.00,3747806840,1,state_value_confirmed,"Cover image shows this figure; the PDF text layer holds an older one, 3745052693",https://auditors.nebraska.gov/Budgets_Filed/2019/Custer_County_B1819.pdf
+Custer County,2020-2021,valuation,6986264.00,3477905743,1,corrected,Cover form. Dataset holds the total property tax request instead of the valuation,https://auditors.nebraska.gov/Budgets_Filed/2021/Custer_County_B2021.pdf
+Dakota County,2023-2024,valuation,0.00,2413264164,1,corrected,Cover form. Dataset holds zero,https://auditors.nebraska.gov/Budgets_Filed/2024/Dakota_County_B2324.pdf
+Dawes County,2022-2023,valuation,1038586.53,1038586530,1,corrected,Cover form. Dataset is 1000 times too small,https://auditors.nebraska.gov/Budgets_Filed/2023/Dawes_County_B2223.pdf
+Deuel County,2020-2021,valuation,407566801.00,407568801,1,corrected,Cover form. One wrong digit,https://auditors.nebraska.gov/Budgets_Filed/2021/Deuel_County_B2021.pdf
+Deuel County,2023-2024,valuation,452759903.00,452759903,2,state_value_confirmed,,https://auditors.nebraska.gov/Budgets_Filed/2024/Deuel_County_B2324.pdf
+Douglas County,2015-2016,valuation,0.00,39038137635,3,corrected,Page A2-2. Valuation box is absent from this year's cover form. Tax request divided by levy agrees,https://auditors.nebraska.gov/Budgets_Filed/2016/Douglas_County_B1516.pdf
+Douglas County,2016-2017,valuation,47962518660.00,40268944370,5,corrected,Page A2-2. Valuation box is absent from this year's cover form. Tax request divided by levy agrees,https://auditors.nebraska.gov/Budgets_Filed/2017/Douglas_County_B1617.pdf
+Douglas County,2023-2024,valuation,64805907475.00,64805907475,132,state_value_confirmed,Cover is blurry; valuation growth table on page 132 is clear,https://auditors.nebraska.gov/Budgets_Filed/2024/Douglas_County_B2324.pdf
+Douglas County,2024-2025,valuation,69643523170.00,69643523170,1,state_value_confirmed,,https://auditors.nebraska.gov/Budgets_Filed/2025/Douglas_County_B2425.pdf
+Douglas County,2025-2026,valuation,74053752540.00,74053752540,1,state_value_confirmed,,https://auditors.nebraska.gov/Budgets_Filed/2026/Douglas_County_B2526.pdf
+Frontier County,2024-2025,valuation,1102793820.00,1102793820,1,state_value_confirmed,,https://auditors.nebraska.gov/Budgets_Filed/2025/Frontier_County_B2425.pdf
+Gosper County,2020-2021,total_resources_available,10160407.88,12216390.64,5,corrected,Revised Summary of All Funds dated 10/16/2020. Dataset holds the crossed-out 9/15/2020 version (page 4),https://auditors.nebraska.gov/Budgets_Filed/2021/Gosper_County_B2021.pdf
+Hamilton County,2023-2024,valuation,3262651100.00,3262651100,1,state_value_confirmed,,https://auditors.nebraska.gov/Budgets_Filed/2024/Hamilton_County_B2324.pdf
+Harlan County,2022-2023,valuation,1032865883.00,1032865883,1,state_value_confirmed,Auditor struck out the filed figure and replaced it,https://auditors.nebraska.gov/Budgets_Filed/2023/Harlan_County_B2223.pdf
+Holt County,2025-2026,valuation,4114748883.00,4114748883,1,state_value_confirmed,,https://auditors.nebraska.gov/Budgets_Filed/2026/Holt_County_B2526.pdf
+Hooker County,2016-2017,valuation,269533533.00,269533553,1,corrected,Cover form. One wrong digit,https://auditors.nebraska.gov/Budgets_Filed/2017/Hooker_County_B1617.pdf
+Johnson County,2022-2023,valuation,986247912.00,986162613,1,corrected,Cover form. Department of Revenue (986161225) supports the form,https://auditors.nebraska.gov/Budgets_Filed/2023/Johnson_County_B2223.pdf
+Johnson County,2025-2026,valuation,1406466164.00,1406466164,1,state_value_confirmed,,https://auditors.nebraska.gov/Budgets_Filed/2026/Johnson_County_B2526.pdf
+Kearney County,2023-2024,valuation,2105495806.00,2105495806,1,state_value_confirmed,,https://auditors.nebraska.gov/Budgets_Filed/2024/Kearney_County_B2324.pdf
+Lancaster County,2019-2020,valuation,28509846062.00,28509846062,1,state_value_confirmed,,https://auditors.nebraska.gov/Budgets_Filed/2020/Lancaster_County_B1920.pdf
+Lancaster County,2021-2022,valuation,32551521803.00,32551521803,10,state_value_confirmed,,https://auditors.nebraska.gov/Budgets_Filed/2022/Lancaster_County_B2122.pdf
+Lincoln County,2019-2020,valuation,4983736045.00,4983736045,1,state_value_confirmed,,https://auditors.nebraska.gov/Budgets_Filed/2020/Lincoln_County_B1920.pdf
+Loup County,2020-2021,valuation,31794520.00,314794520,1,corrected,Cover form. Dataset dropped a digit,https://auditors.nebraska.gov/Budgets_Filed/2021/Loup_County_B2021.pdf
+Madison County,2022-2023,valuation,4624177062.00,4624177062,1,state_value_confirmed,,https://auditors.nebraska.gov/Budgets_Filed/2023/Madison_County_B2223.pdf
+McPherson County,2016-2017,valuation,254869.00,254337869,1,corrected,Cover form. Dataset dropped three digits,https://auditors.nebraska.gov/Budgets_Filed/2017/McPherson_County_B1617.pdf
+Nuckolls County,2021-2022,valuation,1137005768.00,1137005766,1,corrected,Cover form. One wrong digit,https://auditors.nebraska.gov/Budgets_Filed/2022/Nuckolls_County_B2122.pdf
+Perkins County,2022-2023,valuation,1188438500.00,1188438500,1,state_value_confirmed,,https://auditors.nebraska.gov/Budgets_Filed/2023/Perkins_County_B2223.pdf
+Platte County,2015-2016,valuation,5043223672.00,5043223672,1,state_value_confirmed,Filed figure struck out and replaced by hand,https://auditors.nebraska.gov/Budgets_Filed/2016/Platte_County_B1516.pdf
+Saunders County,2015-2016,valuation,3520605730.00,3520605730,2,state_value_confirmed,General valuation; the audit read the bond valuation,https://auditors.nebraska.gov/Budgets_Filed/2016/Saunders_County_B1516.pdf
+Saunders County,2016-2017,valuation,3655240902.00,3655240902,2,state_value_confirmed,,https://auditors.nebraska.gov/Budgets_Filed/2017/Saunders_County_B1617.pdf
+Saunders County,2017-2018,valuation,3798941781.00,3798941781,2,state_value_confirmed,,https://auditors.nebraska.gov/Budgets_Filed/2018/Saunders_County_B1718.pdf
+Saunders County,2018-2019,total_disbursements,70941306.29,70986631.29,4,corrected,Page marked Revised. Dataset holds the crossed-out version (page 3),https://auditors.nebraska.gov/Budgets_Filed/2019/Saunders_County_B1819.pdf
+Saunders County,2018-2019,total_resources_available,66247695.38,73136631.29,4,corrected,Page marked Revised. Dataset holds the crossed-out version (page 3),https://auditors.nebraska.gov/Budgets_Filed/2019/Saunders_County_B1819.pdf
+Saunders County,2019-2020,valuation,4020703329.00,4020703329,,state_value_confirmed,"General valuation, stated in the budget message",https://auditors.nebraska.gov/Budgets_Filed/2020/Saunders_County_B1920.pdf
+Saunders County,2020-2021,valuation,4121750357.00,4121750357,2,state_value_confirmed,General valuation; the audit read the bond valuation,https://auditors.nebraska.gov/Budgets_Filed/2021/Saunders_County_B2021.pdf
+Saunders County,2021-2022,valuation,4280582118.00,4280582118,,state_value_confirmed,"General valuation, restated as prior year in the 2022-23 filing",https://auditors.nebraska.gov/Budgets_Filed/2022/Saunders_County_B2122.pdf
+Saunders County,2022-2023,valuation,4660999006.00,4660999066,1,corrected,Cover form general valuation. One wrong digit,https://auditors.nebraska.gov/Budgets_Filed/2023/Saunders_County_B2223.pdf
+Seward County,2015-2016,valuation,2875296279.00,2875296279,1,state_value_confirmed,Filed figure struck out and replaced,https://auditors.nebraska.gov/Budgets_Filed/2016/Seward_County_B1516.pdf
+Seward County,2022-2023,valuation,3368638947.00,3368638947,1,state_value_confirmed,Filed figure struck out and replaced,https://auditors.nebraska.gov/Budgets_Filed/2023/Seward_County_B2223.pdf
+Sioux County,2020-2021,valuation,660266440.00,660226440,1,corrected,Cover form. One wrong digit,https://auditors.nebraska.gov/Budgets_Filed/2021/Sioux_County_B2021.pdf
+Washington County,2024-2025,valuation,4681593258.00,4681593258,2,state_value_confirmed,,https://auditors.nebraska.gov/Budgets_Filed/2025/Washington_County_B2425.pdf
+Wheeler County,2020-2021,valuation,558172197.00,588172197,1,corrected,Cover form. Dataset has one wrong digit,https://auditors.nebraska.gov/Budgets_Filed/2021/Wheeler_County_B2021.pdf
