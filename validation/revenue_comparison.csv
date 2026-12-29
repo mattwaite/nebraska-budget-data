@@ -1006,7 +1006,7 @@ tax_year,finding,subdivision_type,county_name,auditor_name,revenue_name,matched_
 2024,agrees,Fire Districts,Garden County,Garden County Fire District 2,GARDEN CNTY / OSHKOSH 2 / GARDEN CNTY / OSHKOSH G2,name,495965985.0,496003208.0,-0.01,121380.0,121387.34,-0.01
 2024,agrees,Fire Districts,Garden County,Rackett Rural Fire District 4,RACKETT 4,name,40736810.0,40736810.0,0.0,7548.0,7139.95,5.72
 2024,agrees,Fire Districts,Garfield County,Burwell Rural Fire District 5,BURWELL RURAL FIRE DIST / BURWELL,name,673835861.0,674512536.0,-0.1,126613.0,126750.33,-0.11
-2024,agrees,Fire Districts,Gosper County,Elwood Rural Fire Protection District,GOSPER CNTY FIRE (ELWOOD),valuation,597400539.0,597530916.0,-0.02,89610.0,89629.97,-0.02
+2024,agrees,Fire Districts,Gosper County,Gosper County Rural Fire District 1,GOSPER CNTY FIRE (ELWOOD),name,597400539.0,597530916.0,-0.02,89610.0,89629.97,-0.02
 2024,agrees,Fire Districts,Grant County,Sandhills Fire Protection District,SANDHILLS / SANDHILLS 1,name,582748457.0,583313927.0,-0.1,64060.0,64123.96,-0.1
 2024,agrees,Fire Districts,Greeley County,Greeley Fire Protection District 2,GREELEY 2,name,316999908.0,316999908.0,0.0,66850.0,66849.34,0.0
 2024,agrees,Fire Districts,Greeley County,Scotia Rural Fire District 4,SCOTIA 4 / SCOTIA 10,name,333683298.0,333666648.0,0.0,58275.0,58271.67,0.01
@@ -1252,7 +1252,7 @@ tax_year,finding,subdivision_type,county_name,auditor_name,revenue_name,matched_
 2024,agrees,Historical Societies,Boone County,Boone County Historical Society,HISTORICAL SOCIETY,name,3175154689.0,3175371571.0,-0.01,56819.1,56807.13,0.02
 2024,agrees,Historical Societies,Chase County,Chase County Historical Society,HISTORICAL SOCIETY,name,1696135336.0,1696155596.0,-0.0,7000.0,6991.03,0.13
 2024,agrees,Historical Societies,Cherry County,Cherry County Historical Society,HISTORICAL SOCIETY,name,2792515228.0,2795250119.0,-0.1,12379.28,12383.03,-0.03
-2024,agrees,Historical Societies,Cheyenne County,Cheyenne County Historical Society,HISTORICAL SOCIETY,name,1529095267.0,1529559830.0,-0.03,27930.0,27945.21,-0.05
+2024,agrees,Historical Societies,Cheyenne County,Cheyenne County Historical Association,HISTORICAL SOCIETY,name,1529095267.0,1529559830.0,-0.03,27930.0,27945.21,-0.05
 2024,agrees,Historical Societies,Dakota County,Dakota County Historical Society,HISTORICAL SOCIETY,name,2712161771.0,2712636709.0,-0.02,49000.8,49017.6,-0.03
 2024,agrees,Historical Societies,Dundy County,Dundy County Historical Society,HISTORICAL SOCIETY,name,1008467409.0,1009668453.0,-0.12,2845.42,2846.95,-0.05
 2024,agrees,Historical Societies,Fillmore County,Fillmore County Historical Society,HISTORICAL SOCIETY,name,2800859692.0,2801575116.0,-0.03,15180.0,15184.28,-0.03

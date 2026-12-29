@@ -7,7 +7,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 This project bulk-downloads Nebraska local government budget data from the Nebraska Auditor of Public Accounts website and reshapes it into a tidy, analysis-ready CSV.
 
 - **Source**: `https://www.nebraska.gov/auditor/reports/index.cgi?budget=1` (CGI form, POST requests)
-- **Output**: `nebraska_budgets_all.csv` — 63,934 rows covering all ~94 counties and all subdivisions across 27 fiscal years (1999-2000 through 2025-2026)
+- **Output**: `nebraska_budgets_all.csv` — 63,945 rows covering all ~94 counties and all subdivisions across 27 fiscal years (1999-2000 through 2025-2026)
 
 ## Running the Downloader
 

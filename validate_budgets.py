@@ -53,6 +53,24 @@ CORE = ["valuation", "total_property_tax", "total_resources_available",
 # breaks in two.
 TYPE_ALIASES = {"Municipalities": "Cities and Villages"}
 
+# Governments the state renamed: same filing and amounts under both names.
+# Using the newest name for every year keeps each history in one piece.
+NAME_ALIASES = {
+    ("Gosper County", "Fire Districts",
+     "Elwood Rural Fire Protection District"):
+        "Gosper County Rural Fire District 1",
+    ("Cheyenne County", "Historical Societies",
+     "Cheyenne County Historical Society"):
+        "Cheyenne County Historical Association",
+}
+
+# Links the state broke, restored from its February 2026 file.
+LINK_REPAIRS = {
+    ("Gordon Rural Fire District", "2025-2026"):
+        "https://auditors.nebraska.gov/Budgets_Filed/2026/"
+        "Gordon_Rural_Fire_District_B2526.pdf",
+}
+
 SID = "Sanitary Improvement Districts"
 
 # From 2009-10 through 2016-17 these districts' main property tax was a common
@@ -91,7 +109,8 @@ def ratio(a: float, b: float) -> float:
 
 def entity(row: dict) -> tuple:
     kind = TYPE_ALIASES.get(row["subdivision_type"], row["subdivision_type"])
-    return row["county_name"], kind, row["subdivision_name"]
+    county, name = row["county_name"], row["subdivision_name"]
+    return county, kind, NAME_ALIASES.get((county, kind, name), name)
 
 
 def start_year(row: dict) -> int:
@@ -321,6 +340,8 @@ def main() -> None:
 
     corrected = defaultdict(list)
     for row in rows:
+        row["report_link"] = LINK_REPAIRS.get(
+            (row["subdivision_name"], row["fiscal_year"]), row["report_link"])
         key = tuple(row[c] for c in ID)
         for field in AMOUNTS:
             if key + (field,) in fixes:
@@ -354,6 +375,7 @@ def main() -> None:
                 row,
                 report_link=fix_link(row["report_link"]),
                 subdivision_type=entity(row)[1],
+                subdivision_name=entity(row)[2],
                 filing_status=filing_status(row),
                 open_flags=per_record[entity(row) + (row["fiscal_year"],)],
                 corrected_fields=";".join(corrected[key]),
