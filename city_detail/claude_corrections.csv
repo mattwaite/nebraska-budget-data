@@ -1,0 +1,278 @@
+file,read_from,table,column,item,category,amount
+Arcadia_B2526,scan_reader,receipts,2,Local: motor vehicle tax,,10500
+Arcadia_B2526,scan_reader,receipts,3,Local: in lieu of tax,,7500
+Bazile_Mills_B2526,scan_reader,receipts,3,State: municipal equalization aid,,61.46
+Broken_Bow_B2526,scan_reader,receipts,3,State: other,,50000
+Bruning_B2526,scan_reader,receipts,3,Local: motor vehicle tax,,11000
+Cody_B2526,scan_reader,receipts,3,Local: motor vehicle tax,,3500
+Cody_B2526,scan_reader,receipts,3,Local: in lieu of tax,,2000
+Cody_B2526,scan_reader,receipts,3,Local: other,,100000
+Cody_B2526,scan_reader,receipts,3,Balance forward / cash reserve,,204245.18
+Crab_Orchard_B2526,scan_reader,receipts,3,Local: other,,180000
+Danbury_B2526,scan_reader,receipts,2,Local: other,,39444.79
+Danbury_B2526,scan_reader,receipts,3,Local: other,,48150
+Dawson_B2526,scan_reader,receipts,2,State: municipal equalization aid,,23303
+Hamlet_B2526,scan_reader,receipts,3,Local: other,,500
+Milligan_B2526,scan_reader,receipts,2,Local: in lieu of tax,,49849
+Nelson_B2526,scan_reader,receipts,2,State: municipal equalization aid,,63432.29
+Prague_B2526,scan_reader,receipts,1,Total resources available,,1647900
+Prague_B2526,scan_reader,receipts,3,Balance forward / cash reserve,,329935
+Riverton_B2526,scan_reader,receipts,1,County treasurer's balance,,176.37
+Stockham_B2526,scan_reader,receipts,2,State: municipal equalization aid,,691.17
+Surprise_B2526,scan_reader,receipts,2,"Transfers in, other",,50000
+Surprise_B2526,scan_reader,receipts,3,State: municipal equalization aid,,2468
+Sutherland_B2526,scan_reader,receipts,2,State: municipal equalization aid,,99815.93
+Wilber_B2526,scan_reader,receipts,3,County treasurer's balance,,12124
+Wilber_B2526,scan_reader,receipts,3,Subtotal of beginning balances,,13165996
+Yutan_B2526,scan_reader,receipts,1,State: municipal equalization aid,,20226.37
+Yutan_B2526,scan_reader,receipts,1,State: other,,26432.66
+Auburn_B2526,scan_reader,receipts,3,Balance forward / cash reserve,,13828500.52
+Elwood_B2526,scan_reader,spending,3,Streets,improvements,148300
+Elwood_B2526,scan_reader,spending,3,Nursing home,improvements,63541
+Loup_City_B2526,scan_reader,spending,3,Total,total,4333061.25
+Yutan_B2526,scan_reader,spending,2,Total,transfers_out,509587
+Yutan_B2526,scan_reader,spending,2,Total,total,2545697
+Auburn_B2526,scan_reader,spending,3,Other business-type,other,0
+Auburn_B2526,scan_reader,spending,3,Other business-type,total,0
+Auburn_B2526,scan_reader,spending,3,Separate utility budgets,other,9408038
+Auburn_B2526,scan_reader,spending,3,Separate utility budgets,total,9408038
+Auburn_B2526,scan_reader,spending,3,Total,other,9408038
+Auburn_B2526,scan_reader,spending,3,Total,total,19868715.87
+Auburn_B2526,scan_reader,utilities,3,Water,spending,1753000
+Valley_B2526,scan_reader,spending,3,ALL,,0
+Valley_B2526,scan_reader,spending,3,General government,operating,1550333
+Valley_B2526,scan_reader,spending,3,General government,other_capital,15000
+Valley_B2526,scan_reader,spending,3,General government,debt_service,577961
+Valley_B2526,scan_reader,spending,3,General government,transfers_out,3643494
+Valley_B2526,scan_reader,spending,3,General government,total,5786788
+Valley_B2526,scan_reader,spending,3,Police,operating,895900
+Valley_B2526,scan_reader,spending,3,Police,other_capital,60000
+Valley_B2526,scan_reader,spending,3,Police,total,955900
+Valley_B2526,scan_reader,spending,3,Streets,operating,1184013
+Valley_B2526,scan_reader,spending,3,Streets,improvements,12755000
+Valley_B2526,scan_reader,spending,3,Streets,other_capital,50000
+Valley_B2526,scan_reader,spending,3,Streets,total,13989013
+Valley_B2526,scan_reader,spending,3,Culture and recreation,operating,316080
+Valley_B2526,scan_reader,spending,3,Culture and recreation,improvements,21340
+Valley_B2526,scan_reader,spending,3,Culture and recreation,total,337420
+Valley_B2526,scan_reader,spending,3,Community development,operating,300000
+Valley_B2526,scan_reader,spending,3,Community development,total,300000
+Valley_B2526,scan_reader,spending,3,Miscellaneous,operating,4000000
+Valley_B2526,scan_reader,spending,3,Miscellaneous,total,4000000
+Valley_B2526,scan_reader,spending,3,Nursing home,operating,500
+Valley_B2526,scan_reader,spending,3,Nursing home,improvements,1000000
+Valley_B2526,scan_reader,spending,3,Nursing home,debt_service,143100
+Valley_B2526,scan_reader,spending,3,Nursing home,total,1143600
+Valley_B2526,scan_reader,spending,3,Wastewater,operating,1686000
+Valley_B2526,scan_reader,spending,3,Wastewater,improvements,150000
+Valley_B2526,scan_reader,spending,3,Wastewater,other_capital,1000000
+Valley_B2526,scan_reader,spending,3,Wastewater,debt_service,539173
+Valley_B2526,scan_reader,spending,3,Wastewater,total,3375173
+Valley_B2526,scan_reader,spending,3,Water,operating,1566512
+Valley_B2526,scan_reader,spending,3,Water,improvements,9656520
+Valley_B2526,scan_reader,spending,3,Water,other_capital,4600000
+Valley_B2526,scan_reader,spending,3,Water,debt_service,304321
+Valley_B2526,scan_reader,spending,3,Water,total,16127353
+Valley_B2526,scan_reader,spending,3,Total,operating,11499338
+Valley_B2526,scan_reader,spending,3,Total,improvements,23582860
+Valley_B2526,scan_reader,spending,3,Total,other_capital,5725000
+Valley_B2526,scan_reader,spending,3,Total,debt_service,1564555
+Valley_B2526,scan_reader,spending,3,Total,transfers_out,3643494
+Valley_B2526,scan_reader,spending,3,Total,total,46015247
+Valley_B2526,scan_reader,spending,2,ALL,,0
+Valley_B2526,scan_reader,spending,2,General government,operating,1149076
+Valley_B2526,scan_reader,spending,2,General government,debt_service,318599
+Valley_B2526,scan_reader,spending,2,General government,transfers_out,817493
+Valley_B2526,scan_reader,spending,2,General government,total,2285168
+Valley_B2526,scan_reader,spending,2,Police,operating,775763
+Valley_B2526,scan_reader,spending,2,Police,other_capital,34228
+Valley_B2526,scan_reader,spending,2,Police,total,809991
+Valley_B2526,scan_reader,spending,2,Streets,operating,543530
+Valley_B2526,scan_reader,spending,2,Streets,improvements,3496877
+Valley_B2526,scan_reader,spending,2,Streets,other_capital,153994
+Valley_B2526,scan_reader,spending,2,Streets,total,4194401
+Valley_B2526,scan_reader,spending,2,Culture and recreation,operating,237218
+Valley_B2526,scan_reader,spending,2,Culture and recreation,other_capital,1308
+Valley_B2526,scan_reader,spending,2,Culture and recreation,total,238526
+Valley_B2526,scan_reader,spending,2,Community development,operating,150000
+Valley_B2526,scan_reader,spending,2,Community development,total,150000
+Valley_B2526,scan_reader,spending,2,Miscellaneous,operating,3913653
+Valley_B2526,scan_reader,spending,2,Miscellaneous,total,3913653
+Valley_B2526,scan_reader,spending,2,Nursing home,operating,385
+Valley_B2526,scan_reader,spending,2,Nursing home,debt_service,143100
+Valley_B2526,scan_reader,spending,2,Nursing home,total,143485
+Valley_B2526,scan_reader,spending,2,Wastewater,operating,1647717
+Valley_B2526,scan_reader,spending,2,Wastewater,other_capital,25498
+Valley_B2526,scan_reader,spending,2,Wastewater,debt_service,539005
+Valley_B2526,scan_reader,spending,2,Wastewater,total,2212220
+Valley_B2526,scan_reader,spending,2,Water,operating,1078368
+Valley_B2526,scan_reader,spending,2,Water,improvements,1058550
+Valley_B2526,scan_reader,spending,2,Water,other_capital,30000
+Valley_B2526,scan_reader,spending,2,Water,debt_service,272538
+Valley_B2526,scan_reader,spending,2,Water,total,2439456
+Valley_B2526,scan_reader,spending,2,Total,operating,9495710
+Valley_B2526,scan_reader,spending,2,Total,improvements,4555427
+Valley_B2526,scan_reader,spending,2,Total,other_capital,245028
+Valley_B2526,scan_reader,spending,2,Total,debt_service,1273242
+Valley_B2526,scan_reader,spending,2,Total,transfers_out,817493
+Valley_B2526,scan_reader,spending,2,Total,total,16386900
+Valley_B2526,scan_reader,spending,1,ALL,,0
+Valley_B2526,scan_reader,spending,1,General government,operating,981104
+Valley_B2526,scan_reader,spending,1,General government,other_capital,54340
+Valley_B2526,scan_reader,spending,1,General government,debt_service,413146
+Valley_B2526,scan_reader,spending,1,General government,transfers_out,1158758
+Valley_B2526,scan_reader,spending,1,General government,total,2607348
+Valley_B2526,scan_reader,spending,1,Police,operating,872645
+Valley_B2526,scan_reader,spending,1,Police,other_capital,67085
+Valley_B2526,scan_reader,spending,1,Police,total,939730
+Valley_B2526,scan_reader,spending,1,Streets,operating,1045096
+Valley_B2526,scan_reader,spending,1,Streets,improvements,1557247
+Valley_B2526,scan_reader,spending,1,Streets,total,2602343
+Valley_B2526,scan_reader,spending,1,Culture and recreation,operating,243264
+Valley_B2526,scan_reader,spending,1,Culture and recreation,other_capital,2779
+Valley_B2526,scan_reader,spending,1,Culture and recreation,total,246043
+Valley_B2526,scan_reader,spending,1,Community development,operating,14866
+Valley_B2526,scan_reader,spending,1,Community development,total,14866
+Valley_B2526,scan_reader,spending,1,Miscellaneous,operating,4354292
+Valley_B2526,scan_reader,spending,1,Miscellaneous,total,4354292
+Valley_B2526,scan_reader,spending,1,Nursing home,operating,420
+Valley_B2526,scan_reader,spending,1,Nursing home,debt_service,143100
+Valley_B2526,scan_reader,spending,1,Nursing home,total,143520
+Valley_B2526,scan_reader,spending,1,Wastewater,operating,1153983
+Valley_B2526,scan_reader,spending,1,Wastewater,debt_service,438901
+Valley_B2526,scan_reader,spending,1,Wastewater,total,1592884
+Valley_B2526,scan_reader,spending,1,Water,operating,796033
+Valley_B2526,scan_reader,spending,1,Water,improvements,4219950
+Valley_B2526,scan_reader,spending,1,Water,other_capital,156220
+Valley_B2526,scan_reader,spending,1,Water,debt_service,169060
+Valley_B2526,scan_reader,spending,1,Water,total,5341263
+Valley_B2526,scan_reader,spending,1,Total,operating,9461703
+Valley_B2526,scan_reader,spending,1,Total,improvements,5777197
+Valley_B2526,scan_reader,spending,1,Total,other_capital,280424
+Valley_B2526,scan_reader,spending,1,Total,debt_service,1164207
+Valley_B2526,scan_reader,spending,1,Total,transfers_out,1158758
+Valley_B2526,scan_reader,spending,1,Total,total,17842289
+Smithfield_B2526,scan_reader,spending,3,ALL,,0
+Smithfield_B2526,scan_reader,spending,3,General government,operating,7500
+Smithfield_B2526,scan_reader,spending,3,General government,transfers_out,2900
+Smithfield_B2526,scan_reader,spending,3,General government,total,10400
+Smithfield_B2526,scan_reader,spending,3,Streets,operating,9000
+Smithfield_B2526,scan_reader,spending,3,Streets,total,9000
+Smithfield_B2526,scan_reader,spending,3,Water,operating,4500
+Smithfield_B2526,scan_reader,spending,3,Water,debt_service,2676
+Smithfield_B2526,scan_reader,spending,3,Water,total,7176
+Smithfield_B2526,scan_reader,spending,3,Other business-type,operating,1080
+Smithfield_B2526,scan_reader,spending,3,Other business-type,debt_service,254
+Smithfield_B2526,scan_reader,spending,3,Other business-type,total,1334
+Smithfield_B2526,scan_reader,spending,3,Total,operating,22080
+Smithfield_B2526,scan_reader,spending,3,Total,debt_service,2930
+Smithfield_B2526,scan_reader,spending,3,Total,transfers_out,2900
+Smithfield_B2526,scan_reader,spending,3,Total,total,27910
+Smithfield_B2526,scan_reader,spending,2,ALL,,0
+Smithfield_B2526,scan_reader,spending,2,General government,operating,6278
+Smithfield_B2526,scan_reader,spending,2,General government,transfers_out,2710
+Smithfield_B2526,scan_reader,spending,2,General government,total,8988
+Smithfield_B2526,scan_reader,spending,2,Streets,operating,8366
+Smithfield_B2526,scan_reader,spending,2,Streets,total,8366
+Smithfield_B2526,scan_reader,spending,2,Water,operating,2676
+Smithfield_B2526,scan_reader,spending,2,Water,debt_service,2676
+Smithfield_B2526,scan_reader,spending,2,Water,total,5352
+Smithfield_B2526,scan_reader,spending,2,Other business-type,operating,1080
+Smithfield_B2526,scan_reader,spending,2,Other business-type,debt_service,254
+Smithfield_B2526,scan_reader,spending,2,Other business-type,total,1334
+Smithfield_B2526,scan_reader,spending,2,Total,operating,18400
+Smithfield_B2526,scan_reader,spending,2,Total,debt_service,2930
+Smithfield_B2526,scan_reader,spending,2,Total,transfers_out,2710
+Smithfield_B2526,scan_reader,spending,2,Total,total,24040
+Smithfield_B2526,scan_reader,spending,1,ALL,,0
+Smithfield_B2526,scan_reader,spending,1,General government,operating,6213
+Smithfield_B2526,scan_reader,spending,1,General government,transfers_out,2950
+Smithfield_B2526,scan_reader,spending,1,General government,total,9163
+Smithfield_B2526,scan_reader,spending,1,Streets,operating,5990
+Smithfield_B2526,scan_reader,spending,1,Streets,total,5990
+Smithfield_B2526,scan_reader,spending,1,Water,operating,8454
+Smithfield_B2526,scan_reader,spending,1,Water,debt_service,21576
+Smithfield_B2526,scan_reader,spending,1,Water,total,30030
+Smithfield_B2526,scan_reader,spending,1,Total,operating,20657
+Smithfield_B2526,scan_reader,spending,1,Total,debt_service,21576
+Smithfield_B2526,scan_reader,spending,1,Total,transfers_out,2950
+Smithfield_B2526,scan_reader,spending,1,Total,total,45183
+Smithfield_B2526,scan_reader,receipts,1,ALL,,0
+Smithfield_B2526,scan_reader,receipts,1,Net cash balance,,39687
+Smithfield_B2526,scan_reader,receipts,1,Investments,,50071
+Smithfield_B2526,scan_reader,receipts,1,County treasurer's balance,,79
+Smithfield_B2526,scan_reader,receipts,1,Subtotal of beginning balances,,89837
+Smithfield_B2526,scan_reader,receipts,1,Property tax,,6847
+Smithfield_B2526,scan_reader,receipts,1,State: motor vehicle pro-rate,,4
+Smithfield_B2526,scan_reader,receipts,1,State: highway allocation,,18038
+Smithfield_B2526,scan_reader,receipts,1,State: municipal equalization aid,,4256
+Smithfield_B2526,scan_reader,receipts,1,State: property tax credit,,299
+Smithfield_B2526,scan_reader,receipts,1,Local: motor vehicle tax,,1520
+Smithfield_B2526,scan_reader,receipts,1,Local: in lieu of tax,,874
+Smithfield_B2526,scan_reader,receipts,1,Local: other,,10273
+Smithfield_B2526,scan_reader,receipts,1,"Transfers in, other",,2950
+Smithfield_B2526,scan_reader,receipts,1,Total resources available,,134898
+Smithfield_B2526,scan_reader,receipts,1,Total disbursements and transfers,,45183
+Smithfield_B2526,scan_reader,receipts,1,Balance forward / cash reserve,,89715
+Smithfield_B2526,scan_reader,receipts,2,ALL,,0
+Smithfield_B2526,scan_reader,receipts,2,Net cash balance,,56662
+Smithfield_B2526,scan_reader,receipts,2,Investments,,32974
+Smithfield_B2526,scan_reader,receipts,2,County treasurer's balance,,90
+Smithfield_B2526,scan_reader,receipts,2,Subtotal of beginning balances,,89726
+Smithfield_B2526,scan_reader,receipts,2,Property tax,,6467
+Smithfield_B2526,scan_reader,receipts,2,State: motor vehicle pro-rate,,19
+Smithfield_B2526,scan_reader,receipts,2,State: highway allocation,,17874
+Smithfield_B2526,scan_reader,receipts,2,State: municipal equalization aid,,1832
+Smithfield_B2526,scan_reader,receipts,2,State: property tax credit,,648
+Smithfield_B2526,scan_reader,receipts,2,Local: motor vehicle tax,,1409
+Smithfield_B2526,scan_reader,receipts,2,Local: in lieu of tax,,948
+Smithfield_B2526,scan_reader,receipts,2,Local: other,,9250
+Smithfield_B2526,scan_reader,receipts,2,"Transfers in, other",,2710
+Smithfield_B2526,scan_reader,receipts,2,Total resources available,,130883
+Smithfield_B2526,scan_reader,receipts,2,Total disbursements and transfers,,24040
+Smithfield_B2526,scan_reader,receipts,2,Balance forward / cash reserve,,106843
+Smithfield_B2526,scan_reader,receipts,3,ALL,,0
+Smithfield_B2526,scan_reader,receipts,3,Net cash balance,,73314
+Smithfield_B2526,scan_reader,receipts,3,Investments,,33439
+Smithfield_B2526,scan_reader,receipts,3,County treasurer's balance,,95
+Smithfield_B2526,scan_reader,receipts,3,Subtotal of beginning balances,,106848
+Smithfield_B2526,scan_reader,receipts,3,Property tax,,7100
+Smithfield_B2526,scan_reader,receipts,3,State: motor vehicle pro-rate,,15
+Smithfield_B2526,scan_reader,receipts,3,State: highway allocation,,13940
+Smithfield_B2526,scan_reader,receipts,3,State: municipal equalization aid,,4889
+Smithfield_B2526,scan_reader,receipts,3,Local: motor vehicle tax,,1450
+Smithfield_B2526,scan_reader,receipts,3,Local: in lieu of tax,,950
+Smithfield_B2526,scan_reader,receipts,3,Local: other,,9500
+Smithfield_B2526,scan_reader,receipts,3,"Transfers in, other",,2900
+Smithfield_B2526,scan_reader,receipts,3,Total resources available,,147592
+Smithfield_B2526,scan_reader,receipts,3,Total disbursements and transfers,,27910
+Smithfield_B2526,scan_reader,receipts,3,Balance forward / cash reserve,,119682
+South_Bend_B2526,scan_reader,receipts,1,ALL,,0
+South_Bend_B2526,scan_reader,receipts,1,Net cash balance,,5810.54
+South_Bend_B2526,scan_reader,receipts,1,Investments,,15532.24
+South_Bend_B2526,scan_reader,receipts,1,Subtotal of beginning balances,,21342.78
+South_Bend_B2526,scan_reader,receipts,1,State: other,,6424.45
+South_Bend_B2526,scan_reader,receipts,1,Local: other,,5625.29
+South_Bend_B2526,scan_reader,receipts,1,Total resources available,,33392.52
+South_Bend_B2526,scan_reader,receipts,1,Total disbursements and transfers,,14221.08
+South_Bend_B2526,scan_reader,receipts,1,Balance forward / cash reserve,,19171.44
+South_Bend_B2526,scan_reader,receipts,2,ALL,,0
+South_Bend_B2526,scan_reader,receipts,2,Net cash balance,,3191.04
+South_Bend_B2526,scan_reader,receipts,2,Investments,,15980.4
+South_Bend_B2526,scan_reader,receipts,2,Subtotal of beginning balances,,19171.44
+South_Bend_B2526,scan_reader,receipts,2,State: other,,5609.98
+South_Bend_B2526,scan_reader,receipts,2,Local: sales tax,,172.31
+South_Bend_B2526,scan_reader,receipts,2,Local: other,,6124.79
+South_Bend_B2526,scan_reader,receipts,2,Total resources available,,31078.52
+South_Bend_B2526,scan_reader,receipts,2,Total disbursements and transfers,,9921.76
+South_Bend_B2526,scan_reader,receipts,2,Balance forward / cash reserve,,21156.76
+South_Bend_B2526,scan_reader,receipts,3,ALL,,0
+South_Bend_B2526,scan_reader,receipts,3,Net cash balance,,4766.76
+South_Bend_B2526,scan_reader,receipts,3,Investments,,16390
+South_Bend_B2526,scan_reader,receipts,3,Subtotal of beginning balances,,21156.76
+South_Bend_B2526,scan_reader,receipts,3,State: other,,5700
+South_Bend_B2526,scan_reader,receipts,3,Local: sales tax,,100
+South_Bend_B2526,scan_reader,receipts,3,Local: other,,6000
+South_Bend_B2526,scan_reader,receipts,3,Total resources available,,32956.76
+South_Bend_B2526,scan_reader,receipts,3,Total disbursements and transfers,,10500
+South_Bend_B2526,scan_reader,receipts,3,Balance forward / cash reserve,,22456.76
