@@ -1,0 +1,36 @@
+county_name,subdivision_type,subdivision_name,fiscal_year,field,original_value,corrected_value,pdf_page,evidence
+Custer County,Counties,Custer County,2020-2021,valuation,6986264.00,3477905743,1,Cover form. Dataset holds the total property tax request instead of the valuation
+Dakota County,Counties,Dakota County,2023-2024,valuation,0.00,2413264164,1,Cover form. Dataset holds zero
+Dawes County,Counties,Dawes County,2022-2023,valuation,1038586.53,1038586530,1,Cover form. Dataset is 1000 times too small
+Loup County,Counties,Loup County,2020-2021,valuation,31794520.00,314794520,1,Cover form. Dataset dropped a digit
+McPherson County,Counties,McPherson County,2016-2017,valuation,254869.00,254337869,1,Cover form. Dataset dropped three digits
+Wheeler County,Counties,Wheeler County,2020-2021,valuation,558172197.00,588172197,1,Cover form. Dataset has one wrong digit
+Douglas County,Counties,Douglas County,2015-2016,valuation,0.00,39038137635,3,Page A2-2. Valuation box is absent from this year's cover form. Tax request divided by levy agrees
+Douglas County,Counties,Douglas County,2016-2017,valuation,47962518660.00,40268944370,5,Page A2-2. Valuation box is absent from this year's cover form. Tax request divided by levy agrees
+Antelope County,Counties,Antelope County,2016-2017,valuation,2621684154.00,2621664154,1,Cover form. One wrong digit
+Chase County,Counties,Chase County,2016-2017,valuation,1564590787.00,1561590787,1,Cover form. One wrong digit
+Deuel County,Counties,Deuel County,2020-2021,valuation,407566801.00,407568801,1,Cover form. One wrong digit
+Hooker County,Counties,Hooker County,2016-2017,valuation,269533533.00,269533553,1,Cover form. One wrong digit
+Nuckolls County,Counties,Nuckolls County,2021-2022,valuation,1137005768.00,1137005766,1,Cover form. One wrong digit
+Saunders County,Counties,Saunders County,2022-2023,valuation,4660999006.00,4660999066,1,Cover form general valuation. One wrong digit
+Sioux County,Counties,Sioux County,2020-2021,valuation,660266440.00,660226440,1,Cover form. One wrong digit
+Gosper County,Counties,Gosper County,2020-2021,total_resources_available,10160407.88,12216390.64,5,Revised Summary of All Funds dated 10/16/2020. Dataset holds the crossed-out 9/15/2020 version (page 4)
+Saunders County,Counties,Saunders County,2018-2019,total_resources_available,66247695.38,73136631.29,4,Page marked Revised. Dataset holds the crossed-out version (page 3)
+Saunders County,Counties,Saunders County,2018-2019,total_disbursements,70941306.29,70986631.29,4,Page marked Revised. Dataset holds the crossed-out version (page 3)
+Johnson County,Counties,Johnson County,2022-2023,valuation,986247912.00,986162613,1,Cover form. Department of Revenue (986161225) supports the form
+Madison County,Agricultural Societies,Madison County Agricultural Society,2025-2026,valuation,0.00,6408772807,11,Form left blank. Figure is from the county assessor's certificate attached to the filing
+Otoe County,Agricultural Societies,Otoe County Agricultural Society,2025-2026,valuation,0.00,3497447178,9,Form left blank. Figure is from the county assessor's certificate attached to the filing
+Knox County,Airport Authorities,Bloomfield Airport Authority,2025-2026,valuation,0.00,62837945,12,Form left blank. Figure is from the county assessor's certificate attached to the filing
+Chase County,Cemetery Districts,Lamar Green Lawn Cemetery District,2025-2026,valuation,0.00,234197518,10,Form left blank. Figure is from the county assessor's certificate attached to the filing
+Seward County,Cemetery Districts,Pleasant Dale Cemetery District,2025-2026,valuation,0.00,235665111,7,Form left blank. Figure is from the county assessor's certificate attached to the filing
+Polk County,Cemetery Districts,Hackberry Cemetery District,2025-2026,valuation,0.00,305148792,2,"""Exempt"" is struck out on the form and the valuation typed beside it; the state recorded 0. Certificate on page 9 agrees"
+Clay County,Fire Districts,Harvard Rural Fire Protection District,2025-2026,valuation,0.00,486615161,2,Valuation is on the form; the state recorded 0. Certificates on pages 10 and 11 add up to it
+Chase County,Cemetery Districts,Crete Pleasant View Cemetery District,2025-2026,valuation,54155557.00,154155557,2,Handwritten; the state dropped the leading 1. Certificate on page 7 agrees
+Franklin County,Cemetery Districts,Upland Cemetery District,2025-2026,valuation,165614144.00,135614144,2,One wrong digit in the state data (165 for 135)
+Adams County,Fire Districts,Kenesaw Rural Fire District,2025-2026,valuation,554104583.00,470914073,3,State kept the figure from the crossed-out cover (page 2)
+Boyd County,Fire Districts,Butte Rural Fire District 1,2025-2026,valuation,14829069.00,148329069,2,State dropped a digit
+Holt County,Fire Districts,ONeill Rural Fire District 3,2025-2026,valuation,1485011080.00,742505540,4,"State kept the figure from the crossed-out cover (page 5), which counted the valuation twice. Certificate on page 18 agrees"
+Sheridan County,Fire Districts,Gordon Rural Fire District,2025-2026,valuation,68877313.00,688377313,2,State dropped a digit. The state link is broken; the filing was found at its usual address
+Clay County,Townships,Sheridan Township Clay County,2025-2026,valuation,122647283.00,142865859,2,State kept the figure from the crossed-out cover (page 3)
+Fillmore County,Townships,Bennett Township Fillmore County,2024-2025,valuation,0.00,149744639,2,Valuation is typed on the form; the state recorded 0. Revenue has the same figure
+York County,Cemetery Districts,Plainfield Cemetery District,2024-2025,valuation,184551306.00,,2,"Form left blank with no certificate attached. The state recorded 184551306, which is exactly Thayer Cemetery District's valuation. Set to blank; Revenue has 233509588"
