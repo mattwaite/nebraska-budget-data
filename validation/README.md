@@ -16,7 +16,7 @@ are flagged `common_levy_missing`. The repeal took effect July 1, 2017
 
 ## What is verified so far
 
-**Against filed PDFs:** county valuations from 2014-15 on, 1,115 of 63,934
+**Against filed PDFs:** county valuations from 2014-15 on, 1,115 of 63,945
 records. Most were compared by software; 44 were read by eye. Three county budget
 totals were also checked. So were 69 filings from other governments for
 2024-25 and 2025-26, for valuation and property tax only.
@@ -101,6 +101,33 @@ Still open: Fillmore 2012-13 valuation (looks like an extra digit, and causes th
 Fillmore 2013-14 flag), Webster 2013-14 disbursements, Merrick 2006-07 (zero
 property tax, no PDF), McPherson 2010-11 and Phelps 2009-10 valuations.
 
+## The 2025-26 refresh
+
+The state revises its files after budgets are first posted. The main dataset now uses
+its 2025-26 file as downloaded 2026-12-29, replacing the one from 2026-02-27. Both are
+in `raw/snapshots/`. No other year changed.
+
+- **Eleven more governments**, 2,377 in all. Among them are the Learning Community, and
+  the Homer, Walthill and Humboldt Table Rock Steinauer schools.
+- **No property tax or valuation changed** for a government in both files.
+- **50 governments have revised resources or spending.** We have not checked whether
+  these are amended budgets. The largest percentage change among schools is Louisville
+  Public Schools, whose spending went from $19.6 million to $55.1 million.
+- **Unused budget authority changed for 595 governments**, nearly every county and city.
+  February's file appears to hold the authority they started the year with; the new one
+  holds what is left for next year. In 45 of the 50 county filings with readable text,
+  the new figure is on the "available for future years" line. City filings were not
+  checked.
+- **That column has a new meaning.** The 2025-26 county form converts "restricted funds
+  authority" into "property tax request authority". Do not compare counties or cities
+  across 2024-25 and 2025-26.
+- **Two governments were renamed.** Elwood Rural Fire Protection District is now Gosper
+  County Rural Fire District 1, and Cheyenne County Historical Society is now Historical
+  Association. The checked file uses the new names for every year. The amounts and the
+  filing are the same under both names.
+- **One link was repaired.** The state's new link for Gordon Rural Fire District is
+  broken, so the checked file keeps the February one.
+
 ## Files
 
 | File | What it is |
@@ -150,9 +177,8 @@ The downloaded data in `raw/` and `nebraska_budgets_all.csv` is never edited.
    Staplehurst, Rock County ag society, Concord Township, Hooper Township, and the
    Decatur, Cook, Indianola and Avoca fire districts. Hooper's is probably the
    village-share adjustment, so call it last.
-2. **Merge the refresh.** `raw/snapshots/2026-12-29/` holds revised 2025-26 data and
-   2026-27 (partial: 81 of 93 counties). The comparison uses the 2025-26 snapshot,
-   but `nebraska_budgets_all.csv` and the checked file still hold February's.
+2. **Add 2026-27** once the state's file is complete. The copy in
+   `raw/snapshots/2026-12-29/` has 81 of 93 counties.
 3. **Extend back.** Revenue posts older yearly lists. They would allow the same
    government-by-government check before 2024 and supply the missing common levy.
 4. **Work the remaining flags**, high severity first.

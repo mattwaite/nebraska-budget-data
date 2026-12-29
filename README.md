@@ -6,10 +6,11 @@ Budgets for Nebraska's counties, cities, schools, fire districts and other local
 
 ## Before you publish
 
-- **Most records have not been checked.** Of 63,934 records, about 1,180 have had their valuation checked against the filing, mostly counties since 2014–15. For 2024–25 and 2025–26, valuations and property taxes were also compared with Department of Revenue figures wherever a government could be matched. Debt, resources and spending are almost entirely unchecked. Open the PDF in `report_link` before you publish a number.
+- **Most records have not been checked.** Of 63,945 records, about 1,180 have had their valuation checked against the filing, mostly counties since 2014–15. For 2024–25 and 2025–26, valuations and property taxes were also compared with Department of Revenue figures wherever a government could be matched. Debt, resources and spending are almost entirely unchecked. Open the PDF in `report_link` before you publish a number.
 - **Don't use Omaha-area school property taxes for 2009–10 through 2016–17.** The state's data leaves out the Learning Community's common levy for 11 districts in Douglas and Sarpy counties. Omaha Public Schools appears to drop from $226 million to $49 million, then rebound to $264 million. Statewide school and property tax trends that cross those years are wrong too.
 - **Property tax is the amount requested, not the amount levied.** The two are usually close, but not always.
 - **Zero or blank does not always mean $0.** It can mean the government filed no figures or the state's record is incomplete.
+- **Don't compare unused budget authority before and after 2025–26 for counties and cities.** The state switched from tracking restricted funds to tracking property tax requests, so the column now measures something different.
 - **A flag is a lead, not an error**, and a record with no flag has not necessarily been verified.
 
 [validation/README.md](validation/README.md) explains what was checked, what was found and what is left to do.
@@ -21,7 +22,7 @@ Budgets for Nebraska's counties, cities, schools, fire districts and other local
 | `nebraska_budgets_checked.csv` | The data with 35 documented corrections and four checking columns |
 | `nebraska_budgets_all.csv` | The state's data as downloaded, reshaped but never corrected |
 | `validation/` | Corrections with evidence, flags, coverage by county, and comparisons with the Department of Revenue |
-| `raw/` | The state's yearly files. `raw/snapshots/` holds newer downloads not yet merged |
+| `raw/` | The state's yearly files. `raw/snapshots/` holds dated copies, including a partial 2026–27 not yet merged |
 | `revenue/` | Department of Revenue spreadsheets used for comparison |
 
 ## Where the data comes from
@@ -41,13 +42,13 @@ Subdivision types include: Counties, Cities and Villages, School Districts, Fire
 
 ## Columns
 
-Both data files have one record per subdivision per fiscal year (63,934 rows):
+Both data files have one record per subdivision per fiscal year (63,945 rows):
 
 | Column | Description |
 |---|---|
 | `county_name` | Nebraska county the subdivision belongs to |
 | `subdivision_type` | Category (e.g. Counties, Cities and Villages, School Districts) |
-| `subdivision_name` | Name of the specific entity |
+| `subdivision_name` | Name of the specific entity. Two renamed governments carry their newest name in every year of the checked file |
 | `fiscal_year` | Fiscal year in `YYYY-YYYY` format |
 | `report_link` | URL to the PDF budget form filed with the state (if available) |
 | `property_tax_bonds` | Property tax requested for bond principal & interest |
@@ -95,7 +96,7 @@ Run the downloader:
 python3 download_nebraska_budgets.py
 ```
 
-The script fetches one fiscal year at a time (all counties in a single request per year), with a 2-second pause between requests. Raw per-year CSVs are cached in `raw/` so re-running skips already-downloaded years. To re-fetch a year, delete its file, such as `raw/2025-2026.csv`. Don't delete the whole `raw/` directory, which also holds the dated snapshots.
+The script fetches one fiscal year at a time (all counties in a single request per year), with a 2-second pause between requests. Raw per-year CSVs are cached in `raw/` so re-running skips already-downloaded years. To re-fetch a year, delete its file, such as `raw/2025-2026.csv`. The state revises recent years, so save the old file in a dated folder under `raw/snapshots/` first. Don't delete the whole `raw/` directory, which also holds the dated snapshots.
 
 Then rebuild the checked data and the comparison. Neither script needs any added packages:
 

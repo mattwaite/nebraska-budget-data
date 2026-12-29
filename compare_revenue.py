@@ -10,7 +10,6 @@ Reads:
     revenue/taxsubdiv_allcnty_compvtr_2024-2025.xlsx    every taxing subdivision
     revenue/histvt_subdiv_State_93cnties_2015-2025.xlsx totals since 2015
     nebraska_budgets_checked.csv                        run validate_budgets.py first
-    raw/snapshots/<date>/2025-2026.csv                  newest dated snapshot
 
 Writes, in validation/:
     revenue_comparison.csv          one row per government per tax year
@@ -37,7 +36,6 @@ from validate_budgets import CHECKED, OUT_DIR, TYPE_ALIASES, num, ratio
 
 LIST_XLSX = Path("revenue/taxsubdiv_allcnty_compvtr_2024-2025.xlsx")
 HISTORY_XLSX = Path("revenue/histvt_subdiv_State_93cnties_2015-2025.xlsx")
-SNAPSHOTS = Path("raw/snapshots")
 
 NS = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
 REL = "{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id"
@@ -103,41 +101,6 @@ def read_xlsx(path: Path) -> dict:
             rows[int(row.get("r"))] = cells
         sheets[sheet.get("name")] = rows
     return sheets
-
-
-def read_snapshot(path: Path) -> list:
-    """Read a raw state file, which has one column per government."""
-    with open(path, newline="", encoding="utf-8") as f:
-        table = {r[0].strip(): [v.strip() for v in r[1:]]
-                 for r in csv.reader(f) if r}
-    labels = {"county_name": "County Name",
-              "subdivision_type": "Type of Subdivision",
-              "subdivision_name": "Name of Subdivision",
-              "valuation": "Valuation",
-              "total_property_tax": "Total Property Tax Request"}
-    names = table[labels["subdivision_name"]]
-    return [{k: table[v][i] if i < len(table[v]) else ""
-             for k, v in labels.items()}
-            for i, name in enumerate(names) if name]
-
-
-def apply_corrections(rows: list) -> int:
-    """Use values already checked against the filing in the newest year."""
-    index = {(r["county_name"], r["subdivision_type"], r["subdivision_name"]):
-             r for r in rows}
-    done = 0
-    with open(OUT_DIR / "corrections.csv", newline="", encoding="utf-8") as f:
-        for c in csv.DictReader(f):
-            row = index.get((c["county_name"], c["subdivision_type"],
-                             c["subdivision_name"]))
-            if c["fiscal_year"] != "2025-2026" or row is None \
-                    or c["field"] not in row:
-                continue
-            if num(row[c["field"]]) != num(c["original_value"]):
-                raise SystemExit(f"Snapshot changed since correction: {c}")
-            row[c["field"]] = c["corrected_value"]
-            done += 1
-    return done
 
 
 def township_key(name: str) -> str:
@@ -492,10 +455,6 @@ def main() -> None:
     with open(CHECKED, newline="", encoding="utf-8") as f:
         for row in csv.DictReader(f):
             years[int(row["fiscal_year"][:4])].append(row)
-    newest = sorted(SNAPSHOTS.glob("*/2025-2026.csv"))[-1]
-    years[2025] = read_snapshot(newest)
-    print(f"2025-26 from {newest}, "
-          f"{apply_corrections(years[2025])} corrections applied")
     compare_governments(years)
     compare_history(years)
 
