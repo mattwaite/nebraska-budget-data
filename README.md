@@ -19,7 +19,7 @@ Budgets for Nebraska's counties, cities, schools, fire districts and other local
 
 | File | What it is |
 |---|---|
-| `nebraska_budgets_checked.csv` | The data with 63 documented corrections and four checking columns |
+| `nebraska_budgets_checked.csv` | The data with 66 documented corrections and four checking columns |
 | `nebraska_budgets_all.csv` | The state's data as downloaded, reshaped but never corrected |
 | `validation/` | Corrections with evidence, flags, coverage by county, and comparisons with the Department of Revenue |
 | `city_detail/` | Income, spending and debt detail read from the 2025–26 filings of every city and village |

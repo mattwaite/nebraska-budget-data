@@ -167,6 +167,22 @@ corrections (12 figures).
 Only 2025-26 was checked. Sandy Creek's 2024-25 debt ($232,072, then $2,320,504 a year
 later) may be missing a digit.
 
+## Statewide district budgets and debt checked against the filings
+
+All 47 filings from natural resources districts, community colleges and educational service units
+for 2025-26 were compared with the state's total budget, resources and bond debt. Results are in
+`district_filings_2025_check.csv`.
+
+- **All 47 match** on budget, resources and debt, apart from 50 cents of Lower Republican NRD's
+  interest.
+- **One correction in an earlier year.** The state has $0 for Upper Republican NRD's 2024-25 debt;
+  the filing says $28,820,673.80. Other earlier years were not checked.
+- **Some debts match the form but look doubtful.** Northeast Community College and South Platte NRD
+  report no bond debt but budget bond payments. Papio-Missouri River and Upper Republican NRDs list
+  too little interest for it to be all their future interest.
+- **How they were read:** Claude, an AI model, looked at images of every cover and totals page.
+  Software separately confirmed every budget and resources total. No person has checked them.
+
 ## Files
 
 | File | What it is |
@@ -178,6 +194,7 @@ later) may be missing a digit.
 | `revenue_statewide_taxes.csv` | Statewide property tax by type in both sources, 2015 on |
 | `lead_checks_2025-26.csv`, `lead_checks_2024-25.csv` | The 69 filings read by eye, with outcome, page and link |
 | `school_filings_2025_check.csv` | Every 2025-26 school filing: budget, debt and resources in both sources, with page and link |
+| `district_filings_2025_check.csv` | Every 2025-26 filing from the 47 statewide districts: the same comparison, with notes on doubtful debts |
 | `flags.csv` | Suspicious values to check, with the PDF link where there is one |
 | `coverage.csv` | Filings by county, type and year: reported, partial, no data, missing year |
 | `../nebraska_budgets_checked.csv` | Data with corrections applied, plus `filing_status`, `open_flags`, `corrected_fields`, `valuation_check`. Most records are `not_checked` |
