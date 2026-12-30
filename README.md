@@ -6,13 +6,15 @@ Budgets for Nebraska's counties, cities, schools, fire districts and other local
 
 ## Before you publish
 
-- **Most records have not been checked.** Of 63,945 records, about 1,940 have had their valuation checked against the filing, mostly counties since 2014–15, and SIDs and fire districts in 2025–26. (The `valuation_check` column does not yet reflect the SID and fire district checks.) For 2024–25 and 2025–26, valuations and property taxes were also compared with Department of Revenue figures wherever a government could be matched. Resources and spending were compared with the filings only for cities, villages, counties, school districts, the 47 statewide districts, five Omaha and Lincoln agencies, sanitary and improvement districts (SIDs), and fire districts, in 2025–26. Debt was too, except for cities, villages and counties. Everything else, including most other debt figures, is unchecked. Open the PDF in `report_link` before you publish a number.
+- **Most records have not been checked.** Of 63,945 records, about 2,390 have had their valuation checked against the filing, mostly counties since 2014–15, and SIDs, fire districts, townships, airports and agricultural societies in 2025–26. (The `valuation_check` column does not yet reflect those 2025–26 checks.) For 2024–25 and 2025–26, valuations and property taxes were also compared with Department of Revenue figures wherever a government could be matched. Resources and spending were compared with the filings only for cities, villages, counties, school districts, the 47 statewide districts, five Omaha and Lincoln agencies, sanitary and improvement districts (SIDs), fire districts, townships, airport authorities and county agricultural societies, in 2025–26. Debt was too, except for cities, villages and counties. Everything else, including most other debt figures, is unchecked. Open the PDF in `report_link` before you publish a number.
 - **Don't use Omaha-area school property taxes for 2009–10 through 2016–17.** The state's data leaves out the Learning Community's common levy for 11 districts in Douglas and Sarpy counties. Omaha Public Schools appears to drop from $226 million to $49 million, then rebound to $264 million. Statewide school and property tax trends that cross those years are wrong too.
 - **Property tax is the amount requested, not the amount levied.** The two are usually close, but not always.
 - **Zero or blank does not always mean $0.** It can mean the government filed no figures or the state's record is incomplete.
 - **Don't compare unused budget authority before and after 2025–26 for counties and cities.** The state switched from tracking restricted funds to tracking property tax requests, so the column now measures something different.
 - **SID debt includes warrants, which are IOUs, as well as bonds.** The 2014–15 forms asked only about bonds, and the forms since at least 2016–17 ask about warrants too. Don't compare SID debt across that change.
 - **Fire district debt counts bonds only.** The form doesn't ask what a district owes on bank loans. In 2025–26, 18 districts report no bond debt but budget payments on loans or other debt.
+- **Township, airport and agricultural society debt also counts bonds only.** In 2025–26, 78 of them report no bond debt but budget debt payments. The largest are the Antelope County Agricultural Society ($1,000,000), the Lancaster County Agricultural Society ($660,674) and the Cozad Airport Authority ($606,000).
+- **Not every township or airport is here.** Places with no 2025–26 record include 15 Harlan County townships that levied no tax and the Omaha, Beatrice, Crete, Gothenburg and Sargent airports.
 - **A flag is a lead, not an error**, and a record with no flag has not necessarily been verified.
 
 [validation/README.md](validation/README.md) explains what was checked, what was found and what is left to do.
@@ -21,7 +23,7 @@ Budgets for Nebraska's counties, cities, schools, fire districts and other local
 
 | File | What it is |
 |---|---|
-| `nebraska_budgets_checked.csv` | The data with 106 documented corrections and four checking columns |
+| `nebraska_budgets_checked.csv` | The data with 117 documented corrections and four checking columns |
 | `nebraska_budgets_all.csv` | The state's data as downloaded, reshaped but never corrected |
 | `validation/` | Corrections with evidence, flags, coverage by county, and comparisons with the Department of Revenue |
 | `city_detail/` | Income, spending and debt detail read from the 2025–26 filings of every city and village |
