@@ -51,8 +51,11 @@ split the years between them (10 scans, all placed as the form shows).
 | Ragan | 189,903.56 | 192,370.23 | 151,033.00 | same |
 | Steele City | 1,491,497.55 | 1,491,297.55 | 1,491,000.00 | same |
 
-In nine of the ten the state still has the crossed-out page. Steele City's is a $200
-difference in the state's figure. The main dataset has not been corrected.
+Beatrice, Chadron, Doniphan, Hampton, Hyannis and Lyons amended their budgets in September
+2026, and the state still has the original. Alliance, Hooper and Ragan replaced a page, and
+the state has the crossed-out one. Steele City's is a $200 difference in the state's figure.
+`nebraska_budgets_checked.csv` now uses the filed figures; `nebraska_budgets_all.csv` keeps
+the state's.
 
 The state has no totals for Burton, Gandy, Lorton, South Bend and Stockham, but all five
 filed budgets, and they are here.

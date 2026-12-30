@@ -129,6 +129,24 @@ in `raw/snapshots/`. No other year changed.
 - **One link was repaired.** The state's new link for Gordon Rural Fire District is
   broken, so the checked file keeps the February one.
 
+## City and county totals corrected to the filings
+
+Reading every 2025-26 city and county filing turned up 11 governments whose resources or
+spending differ from the state's data. The checked file now uses the filing for all 11
+(16 figures). They are not all state mistakes:
+
+- **Six amended their budgets in September 2026**, weeks before the year ended: Beatrice,
+  Chadron, Doniphan, Hampton, Hyannis and Lyons. The state still has the original budget.
+  We use the amended one because the state does so elsewhere, as with Papillion, Auburn
+  and 15 counties. For the budget as first adopted, use `original_value` in
+  `corrections.csv`, except Beatrice's resources: the original page says $102,086,478, and
+  the state has $102,186,478.
+- **Four replaced a page, with no amendment stamp:** Alliance, Hooper, Ragan and Pawnee
+  County. The state has the crossed-out page.
+- **Steele City** is $200 off in the state's data, with no crossed-out page.
+
+Property tax, valuation and debt on all 11 covers match the state.
+
 ## Files
 
 | File | What it is |
@@ -154,8 +172,9 @@ The downloaded data in `raw/` and `nebraska_budgets_all.csv` is never edited.
 
 - **A flag is a lead, not an error.** Governments do have unusual years.
 - **No flag does not mean verified.** Run `--backtest`: the rules catch 20 of the
-  35 corrected values. They miss every error of about 5% or less, which only an
-  outside source will catch. The county threshold was set with these errors in
+  51 corrected values: 20 of the first 35, and none of the 16 city and county totals
+  added later. Small errors, and plausible large ones, only show up against the filing
+  or another outside source. The county threshold was set with these errors in
   hand, so this is not an independent test, and it says nothing about other types.
 - **Zeros and blanks between real values** are the largest group: 562 high-severity
   flags, 309 of them valuations. Blank valuations concentrate in 2007-08 through
