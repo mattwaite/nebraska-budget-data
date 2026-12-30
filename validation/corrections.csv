@@ -65,3 +65,22 @@ Hamilton County,School Districts,Hampton Public Schools,2025-2026,total_resource
 Multiple Counties,Natural Resources Districts,Upper Republican NRD,2024-2025,outstanding_debt_principal,0.00,28790000.00,1,"The state recorded $0. The cover page lists the debt, and the years before and after also show it"
 Multiple Counties,Natural Resources Districts,Upper Republican NRD,2024-2025,outstanding_debt_interest,0.00,30673.80,1,"The state recorded $0. The cover page lists the debt, and the years before and after also show it"
 Multiple Counties,Natural Resources Districts,Upper Republican NRD,2024-2025,outstanding_debt_total,0.00,28820673.80,1,"The state recorded $0. The cover page lists the debt, and the years before and after also show it"
+Douglas County,Sanitary Improvement Districts,Douglas County SID 535,2025-2026,valuation,131409305.00,131409350.00,1,The state swapped the last two digits
+Douglas County,Sanitary Improvement Districts,Douglas County SID 559,2025-2026,total_disbursements,2370744.00,2369844.00,2,The spending lines on the form add up to its total
+Douglas County,Sanitary Improvement Districts,Douglas County SID 573,2025-2026,total_resources_available,988609.65,1069209.65,3,The state used a crossed-out page (page 2). Page 3 replaced it
+Douglas County,Sanitary Improvement Districts,Douglas County SID 573,2025-2026,total_disbursements,517509.00,598109.00,3,The state used a crossed-out page (page 2). Page 3 replaced it
+Sarpy County,Sanitary Improvement Districts,Sarpy County SID 264,2025-2026,total_disbursements,2649724.00,2949724.00,2,"The state is $300,000 lower than the form"
+Sarpy County,Sanitary Improvement Districts,Sarpy County SID 274,2025-2026,outstanding_debt_interest,28263.75,282963.75,1,The state dropped a digit
+Sarpy County,Sanitary Improvement Districts,Sarpy County SID 274,2025-2026,outstanding_debt_total,1203263.75,1457963.75,1,The state dropped a digit from the interest
+Sarpy County,Sanitary Improvement Districts,Sarpy County SID 317,2025-2026,total_resources_available,3038222.39,3003122.39,2,The lines on the form add up to its total
+Sarpy County,Sanitary Improvement Districts,Sarpy County SID 317,2025-2026,total_disbursements,1074914.00,1004714.00,2,The lines on the form add up to its total
+Sarpy County,Sanitary Improvement Districts,Sarpy County SID 34,2025-2026,outstanding_debt_interest,0.00,639576.00,2,The state recorded $0 in interest. The cover page lists it
+Sarpy County,Sanitary Improvement Districts,Sarpy County SID 34,2025-2026,outstanding_debt_total,1092816.67,1732392.67,2,The state recorded $0 in interest. The cover page lists it
+Douglas County,Sanitary Improvement Districts,Douglas County SID 540,2014-2015,outstanding_debt_principal,0.00,2703662.00,1,The state recorded $0. The figures are typed over a printed dash on the cover page
+Douglas County,Sanitary Improvement Districts,Douglas County SID 540,2014-2015,outstanding_debt_interest,0.00,72591.00,1,The state recorded $0. The figures are typed over a printed dash on the cover page
+Douglas County,Sanitary Improvement Districts,Douglas County SID 540,2014-2015,outstanding_debt_total,0.00,2776253.00,1,The state recorded $0. The figures are typed over a printed dash on the cover page
+Douglas County,Sanitary Improvement Districts,Douglas County SID 544,2014-2015,outstanding_debt_principal,0.00,3742273.00,1,The state recorded $0. The figures are typed over a printed dash on the cover page
+Douglas County,Sanitary Improvement Districts,Douglas County SID 544,2014-2015,outstanding_debt_interest,0.00,36445.00,1,The state recorded $0. The figures are typed over a printed dash on the cover page
+Douglas County,Sanitary Improvement Districts,Douglas County SID 544,2014-2015,outstanding_debt_total,0.00,3778718.00,1,The state recorded $0. The figures are typed over a printed dash on the cover page
+Sarpy County,Sanitary Improvement Districts,Sarpy County SID 65,2018-2019,outstanding_debt_principal,0.00,183000.00,1,The state recorded $0. The figure was typed onto the cover page in place of the printed one
+Sarpy County,Sanitary Improvement Districts,Sarpy County SID 65,2018-2019,outstanding_debt_total,0.00,183000.00,1,The state recorded $0. The figure was typed onto the cover page in place of the printed one
