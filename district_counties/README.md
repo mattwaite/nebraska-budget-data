@@ -3,8 +3,9 @@
 The auditor's data lists natural resources districts, community colleges and educational service
 units under "Multiple Counties". It lists each fire district, and almost every cemetery district,
 under one county even if it taxes several. `district_counties.csv` says which counties each one
-taxes: 1,164 rows for 538 districts. Of the 410 fire districts, 171 tax property in more than one
-county. So do 13 of the 82 cemetery districts that request property tax. Join it to
+taxes: 1,244 rows for 591 districts. Of the 410 fire districts, 171 tax property in more than one
+county. So do 13 of the 82 cemetery districts that request property tax. It also lists 53 hospital, historical, road, drainage and other special
+districts that request property tax. Join it to
 the budget data on `subdivision_type` and `subdivision_name`.
 
 | Column | Meaning |
@@ -31,6 +32,8 @@ the budget data on `subdivision_type` and `subdivision_name`.
   Table Rock's adds the village.
 - Cemetery districts don't cover the whole state, so there is no such check for them. Every cemetery
   district on the list that levies a tax matches one that filed a budget.
+- The 53 other special districts don't cover the whole state either. Counties often list them under
+  general names, such as "Historical Society", so each was matched by name and total taxable value.
 - Counties list the same fire
   district under different names, so its rows are joined by the state's code and name. All 641
   rows belong to a district that filed a budget.
@@ -49,6 +52,9 @@ the budget data on `subdivision_type` and `subdivision_name`.
 - **Taxes levied can differ from taxes requested** in the budget data.
 - The Educational Service Unit Coordinating Council and two cemetery districts, Plainfield and Union
   Lincoln Precinct, collect no property tax, so they aren't here.
-- Other kinds of districts that cross county lines, such as some hospital districts, aren't here.
+- Three special districts that request property tax aren't here. The Arapahoe and Beaver City redevelopment
+  authorities are counted with their cities, and Bell Creek Drainage District isn't on the state's list.
+- Public health departments aren't here. They collect no property tax.
+- SIDs, townships, airport authorities, agricultural societies and five Omaha and Lincoln agencies aren't here.
 
 `build_district_counties.py` rebuilds the file and repeats the checks.
