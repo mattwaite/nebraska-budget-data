@@ -110,8 +110,9 @@ in `raw/snapshots/`. No other year changed.
 - **Eleven more governments**, 2,377 in all. Among them are the Learning Community, and
   the Homer, Walthill and Humboldt Table Rock Steinauer schools.
 - **No property tax or valuation changed** for a government in both files.
-- **50 governments have revised resources or spending.** We have not checked whether
-  these are amended budgets. The largest percentage change among schools is Louisville
+- **50 governments have revised resources or spending.** The 14
+  counties among them filed amended budgets (see `county_detail/README.md`). We have not
+  checked the other 36. The largest percentage change among schools is Louisville
   Public Schools, whose spending went from $19.6 million to $55.1 million.
 - **Unused budget authority changed for 595 governments**, nearly every county and city.
   February's file appears to hold the authority they started the year with; the new one
