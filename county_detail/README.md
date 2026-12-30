@@ -13,8 +13,8 @@ totals by fund and by department (sheriff, jail, clerk) where they could be prov
   add up. The 13 are Seward's for 2024-25, where the county's own form is $10,000 off.
 - **92 of 93 match the state** on property tax, valuation, debt, resources and spending.
   Pawnee does not. The state has the crossed-out page (resources $11,586,084, spending
-  $11,136,084); the replacement says $11,888,722.77 and $11,438,722.77. The main dataset
-  has not been corrected.
+  $11,136,084); the replacement says $11,888,722.77 and $11,438,722.77. The checked
+  file now uses the replacement; `nebraska_budgets_all.csv` keeps the state's figures.
 - **Fund and department totals are partial:** 6,938 totals in `department_totals.csv`.
   A year is included only if its funds add up to the county's total, or its general-fund
   departments add up to the general fund.

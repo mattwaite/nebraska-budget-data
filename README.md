@@ -6,7 +6,7 @@ Budgets for Nebraska's counties, cities, schools, fire districts and other local
 
 ## Before you publish
 
-- **Most records have not been checked.** Of 63,945 records, about 1,180 have had their valuation checked against the filing, mostly counties since 2014–15. For 2024–25 and 2025–26, valuations and property taxes were also compared with Department of Revenue figures wherever a government could be matched. Debt, resources and spending are almost entirely unchecked. Open the PDF in `report_link` before you publish a number.
+- **Most records have not been checked.** Of 63,945 records, about 1,180 have had their valuation checked against the filing, mostly counties since 2014–15. For 2024–25 and 2025–26, valuations and property taxes were also compared with Department of Revenue figures wherever a government could be matched. Resources and spending were compared with the filings only for cities, villages and counties in 2025–26. Everything else, including most debt figures, is unchecked. Open the PDF in `report_link` before you publish a number.
 - **Don't use Omaha-area school property taxes for 2009–10 through 2016–17.** The state's data leaves out the Learning Community's common levy for 11 districts in Douglas and Sarpy counties. Omaha Public Schools appears to drop from $226 million to $49 million, then rebound to $264 million. Statewide school and property tax trends that cross those years are wrong too.
 - **Property tax is the amount requested, not the amount levied.** The two are usually close, but not always.
 - **Zero or blank does not always mean $0.** It can mean the government filed no figures or the state's record is incomplete.
@@ -19,7 +19,7 @@ Budgets for Nebraska's counties, cities, schools, fire districts and other local
 
 | File | What it is |
 |---|---|
-| `nebraska_budgets_checked.csv` | The data with 35 documented corrections and four checking columns |
+| `nebraska_budgets_checked.csv` | The data with 51 documented corrections and four checking columns |
 | `nebraska_budgets_all.csv` | The state's data as downloaded, reshaped but never corrected |
 | `validation/` | Corrections with evidence, flags, coverage by county, and comparisons with the Department of Revenue |
 | `city_detail/` | Income, spending and debt detail read from the 2025–26 filings of every city and village |
@@ -71,7 +71,7 @@ Both data files have one record per subdivision per fiscal year (63,945 rows):
 |---|---|
 | `filing_status` | `reported`, `partial` (a main figure is zero or blank) or `no_data` (every amount is zero or blank) |
 | `open_flags` | Number of unresolved warnings, listed in `validation/flags.csv` |
-| `corrected_fields` | Fields changed from the state's data, explained in `validation/corrections.csv` |
+| `corrected_fields` | Fields changed from the state's data, including six cities' later amendments, explained in `validation/corrections.csv` |
 | `valuation_check` | How the valuation was checked (below) |
 
 | `valuation_check` | Meaning |
