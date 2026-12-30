@@ -70,6 +70,16 @@ LINK_REPAIRS = {
         "https://auditors.nebraska.gov/Budgets_Filed/2026/"
         "Gordon_Rural_Fire_District_B2526.pdf",
 }
+# The state's links leave out the parentheses in these two file names
+for _name, _file, _ends in (
+        ("J Precinct Mt Pleasant Cemetery District",
+         "J_Precinct_(Mt_Pleasant)", (2018, 2021, 2023, 2024, 2025, 2026)),
+        ("Union Lincoln Precinct Cemetery District",
+         "Union_(Lincoln_Precinct)", (2022, 2023, 2024, 2025, 2026))):
+    for _y in _ends:
+        LINK_REPAIRS[_name, f"{_y - 1}-{_y}"] = (
+            f"https://auditors.nebraska.gov/Budgets_Filed/{_y}/{_file}"
+            f"_Cemetery_District_B{_y - 2001}{_y - 2000}.pdf")
 
 SID = "Sanitary Improvement Districts"
 

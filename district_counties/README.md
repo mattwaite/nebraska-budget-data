@@ -1,9 +1,10 @@
 # Counties taxed by districts that can cross county lines
 
 The auditor's data lists natural resources districts, community colleges and educational service
-units under "Multiple Counties", and lists each fire district under one county even if it taxes
-several. `district_counties.csv` says which counties each one taxes: 1,068 rows for 456 districts.
-Of the 410 fire districts, 171 tax property in more than one county. Join it to
+units under "Multiple Counties". It lists each fire district, and almost every cemetery district,
+under one county even if it taxes several. `district_counties.csv` says which counties each one
+taxes: 1,164 rows for 538 districts. Of the 410 fire districts, 171 tax property in more than one
+county. So do 13 of the 82 cemetery districts that request property tax. Join it to
 the budget data on `subdivision_type` and `subdivision_name`.
 
 | Column | Meaning |
@@ -28,6 +29,8 @@ the budget data on `subdivision_type` and `subdivision_name`.
 - Each district's counties add to within 2% of the taxable value in its own budget, except three
   fire districts. Crawford's budget leaves out Sioux County, Cairo's leaves out Howard County, and
   Table Rock's adds the village.
+- Cemetery districts don't cover the whole state, so there is no such check for them. Every cemetery
+  district on the list that levies a tax matches one that filed a budget.
 - Counties list the same fire
   district under different names, so its rows are joined by the state's code and name. All 641
   rows belong to a district that filed a budget.
@@ -44,7 +47,8 @@ the budget data on `subdivision_type` and `subdivision_name`.
   than in the others. The `note` column marks them. We don't know why.
 - **A district may tax only part of a county.** The file doesn't say which addresses.
 - **Taxes levied can differ from taxes requested** in the budget data.
-- The Educational Service Unit Coordinating Council collects no property tax, so it isn't here.
+- The Educational Service Unit Coordinating Council and two cemetery districts, Plainfield and Union
+  Lincoln Precinct, collect no property tax, so they aren't here.
 - Other kinds of districts that cross county lines, such as some hospital districts, aren't here.
 
 `build_district_counties.py` rebuilds the file and repeats the checks.
