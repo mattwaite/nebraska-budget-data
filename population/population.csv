@@ -1,0 +1,622 @@
+subdivision_type,county_name,subdivision_name,filed_2025_26_budget,census_name,census_geoid,census_counties,population_2020,population_2021,population_2022,population_2023,population_2024,population_2025
+Counties,Adams County,Adams County,yes,Adams County,31001,Adams County,31176,30975,31016,30908,31203,31071
+Counties,Antelope County,Antelope County,yes,Antelope County,31003,Antelope County,6287,6303,6300,6306,6370,6352
+Counties,Arthur County,Arthur County,yes,Arthur County,31005,Arthur County,430,433,426,412,417,396
+Counties,Banner County,Banner County,yes,Banner County,31007,Banner County,679,689,657,668,670,686
+Counties,Blaine County,Blaine County,yes,Blaine County,31009,Blaine County,429,465,448,437,459,458
+Counties,Boone County,Boone County,yes,Boone County,31011,Boone County,5361,5384,5370,5331,5390,5355
+Counties,Box Butte County,Box Butte County,yes,Box Butte County,31013,Box Butte County,10821,10663,10665,10705,10660,10494
+Counties,Boyd County,Boyd County,yes,Boyd County,31015,Boyd County,1810,1783,1736,1747,1718,1674
+Counties,Brown County,Brown County,yes,Brown County,31017,Brown County,2902,2921,2892,2863,2838,2826
+Counties,Buffalo County,Buffalo County,yes,Buffalo County,31019,Buffalo County,50197,50337,50553,50745,51126,51172
+Counties,Burt County,Burt County,yes,Burt County,31021,Burt County,6721,6709,6776,6710,6726,6678
+Counties,Butler County,Butler County,yes,Butler County,31023,Butler County,8355,8448,8433,8452,8467,8507
+Counties,Cass County,Cass County,yes,Cass County,31025,Cass County,26610,27084,27177,27463,27501,27657
+Counties,Cedar County,Cedar County,yes,Cedar County,31027,Cedar County,8373,8323,8351,8258,8344,8373
+Counties,Chase County,Chase County,yes,Chase County,31029,Chase County,3891,3830,3770,3746,3716,3718
+Counties,Cherry County,Cherry County,yes,Cherry County,31031,Cherry County,5457,5448,5492,5522,5574,5561
+Counties,Cheyenne County,Cheyenne County,yes,Cheyenne County,31033,Cheyenne County,9488,9497,9504,9521,9538,9528
+Counties,Clay County,Clay County,yes,Clay County,31035,Clay County,6101,6049,6050,6141,6114,6170
+Counties,Colfax County,Colfax County,yes,Colfax County,31037,Colfax County,10559,10484,10624,10721,10914,10934
+Counties,Cuming County,Cuming County,yes,Cuming County,31039,Cuming County,9011,8995,8972,8927,8911,8823
+Counties,Custer County,Custer County,yes,Custer County,31041,Custer County,10496,10500,10507,10609,10517,10500
+Counties,Dakota County,Dakota County,yes,Dakota County,31043,Dakota County,21544,21272,21227,21307,21494,21687
+Counties,Dawes County,Dawes County,yes,Dawes County,31045,Dawes County,8157,8146,8251,8148,8015,7858
+Counties,Dawson County,Dawson County,yes,Dawson County,31047,Dawson County,24083,23935,24082,24460,24527,24452
+Counties,Deuel County,Deuel County,yes,Deuel County,31049,Deuel County,1833,1848,1895,1861,1863,1862
+Counties,Dixon County,Dixon County,yes,Dixon County,31051,Dixon County,5581,5555,5557,5557,5581,5602
+Counties,Dodge County,Dodge County,yes,Dodge County,31053,Dodge County,37099,37127,37198,37521,37931,38057
+Counties,Douglas County,Douglas County,yes,Douglas County,31055,Douglas County,585428,585604,587963,593496,600903,606460
+Counties,Dundy County,Dundy County,yes,Dundy County,31057,Dundy County,1654,1630,1605,1559,1569,1568
+Counties,Fillmore County,Fillmore County,yes,Fillmore County,31059,Fillmore County,5567,5547,5529,5527,5466,5458
+Counties,Franklin County,Franklin County,yes,Franklin County,31061,Franklin County,2885,2875,2828,2829,2821,2795
+Counties,Frontier County,Frontier County,yes,Frontier County,31063,Frontier County,2506,2551,2632,2614,2605,2655
+Counties,Furnas County,Furnas County,yes,Furnas County,31065,Furnas County,4624,4605,4571,4548,4471,4524
+Counties,Gage County,Gage County,yes,Gage County,31067,Gage County,21661,21644,21559,21644,21688,21711
+Counties,Garden County,Garden County,yes,Garden County,31069,Garden County,1889,1843,1839,1812,1811,1804
+Counties,Garfield County,Garfield County,yes,Garfield County,31071,Garfield County,1807,1833,1783,1758,1699,1710
+Counties,Gosper County,Gosper County,yes,Gosper County,31073,Gosper County,1895,1830,1833,1845,1827,1803
+Counties,Grant County,Grant County,yes,Grant County,31075,Grant County,612,578,588,567,563,561
+Counties,Greeley County,Greeley County,yes,Greeley County,31077,Greeley County,2183,2185,2240,2217,2183,2154
+Counties,Hall County,Hall County,yes,Hall County,31079,Hall County,62767,62082,62555,63294,63891,63633
+Counties,Hamilton County,Hamilton County,yes,Hamilton County,31081,Hamilton County,9406,9393,9446,9557,9633,9678
+Counties,Harlan County,Harlan County,yes,Harlan County,31083,Harlan County,3058,3097,3024,3048,3014,3000
+Counties,Hayes County,Hayes County,yes,Hayes County,31085,Hayes County,848,841,857,834,838,821
+Counties,Hitchcock County,Hitchcock County,yes,Hitchcock County,31087,Hitchcock County,2623,2605,2615,2563,2485,2467
+Counties,Holt County,Holt County,yes,Holt County,31089,Holt County,10095,10050,10038,10119,10066,10067
+Counties,Hooker County,Hooker County,yes,Hooker County,31091,Hooker County,706,734,678,677,698,686
+Counties,Howard County,Howard County,yes,Howard County,31093,Howard County,6487,6532,6526,6548,6536,6538
+Counties,Jefferson County,Jefferson County,yes,Jefferson County,31095,Jefferson County,7260,7165,7162,7094,7150,7070
+Counties,Johnson County,Johnson County,yes,Johnson County,31097,Johnson County,5292,5312,5261,5202,5197,5218
+Counties,Kearney County,Kearney County,yes,Kearney County,31099,Kearney County,6690,6688,6687,6732,6763,6790
+Counties,Keith County,Keith County,yes,Keith County,31101,Keith County,8323,8256,8202,8164,8161,8100
+Counties,Keya Paha County,Keya Paha County,yes,Keya Paha County,31103,Keya Paha County,760,796,800,801,808,792
+Counties,Kimball County,Kimball County,yes,Kimball County,31105,Kimball County,3409,3407,3342,3313,3298,3391
+Counties,Knox County,Knox County,yes,Knox County,31107,Knox County,8377,8396,8325,8349,8374,8335
+Counties,Lancaster County,Lancaster County,yes,Lancaster County,31109,Lancaster County,323178,323504,325122,328128,331341,334049
+Counties,Lincoln County,Lincoln County,yes,Lincoln County,31111,Lincoln County,34534,34084,33629,33479,33285,33303
+Counties,Logan County,Logan County,yes,Logan County,31113,Logan County,712,683,686,654,683,669
+Counties,Loup County,Loup County,yes,Loup County,31115,Loup County,607,603,599,588,586,570
+Counties,Madison County,Madison County,yes,Madison County,31119,Madison County,35533,35406,35486,35841,35793,36106
+Counties,McPherson County,McPherson County,yes,McPherson County,31117,McPherson County,396,380,373,380,374,369
+Counties,Merrick County,Merrick County,yes,Merrick County,31121,Merrick County,7656,7661,7700,7760,7846,7905
+Counties,Morrill County,Morrill County,yes,Morrill County,31123,Morrill County,4554,4566,4520,4511,4447,4404
+Counties,Nance County,Nance County,yes,Nance County,31125,Nance County,3392,3376,3318,3274,3286,3290
+Counties,Nemaha County,Nemaha County,yes,Nemaha County,31127,Nemaha County,7086,7004,7024,7088,7104,7102
+Counties,Nuckolls County,Nuckolls County,yes,Nuckolls County,31129,Nuckolls County,4093,4072,4076,4100,4096,4100
+Counties,Otoe County,Otoe County,yes,Otoe County,31131,Otoe County,15904,16031,16235,16429,16472,16531
+Counties,Pawnee County,Pawnee County,yes,Pawnee County,31133,Pawnee County,2536,2534,2527,2497,2517,2510
+Counties,Perkins County,Perkins County,yes,Perkins County,31135,Perkins County,2859,2817,2838,2800,2807,2849
+Counties,Phelps County,Phelps County,yes,Phelps County,31137,Phelps County,8978,8923,9006,9102,9030,8994
+Counties,Pierce County,Pierce County,yes,Pierce County,31139,Pierce County,7344,7319,7314,7302,7349,7378
+Counties,Platte County,Platte County,yes,Platte County,31141,Platte County,34302,34307,34591,35239,35657,35649
+Counties,Polk County,Polk County,yes,Polk County,31143,Polk County,5214,5187,5229,5208,5287,5270
+Counties,Red Willow County,Red Willow County,yes,Red Willow County,31145,Red Willow County,10682,10621,10546,10495,10405,10307
+Counties,Richardson County,Richardson County,yes,Richardson County,31147,Richardson County,7862,7789,7738,7679,7593,7530
+Counties,Rock County,Rock County,yes,Rock County,31149,Rock County,1268,1277,1237,1263,1262,1259
+Counties,Saline County,Saline County,yes,Saline County,31151,Saline County,14716,14533,14693,14788,14980,14996
+Counties,Sarpy County,Sarpy County,yes,Sarpy County,31153,Sarpy County,191179,193908,196569,200215,204519,208303
+Counties,Saunders County,Saunders County,yes,Saunders County,31155,Saunders County,22365,22825,23152,23500,23444,23702
+Counties,Scotts Bluff County,Scotts Bluff County,yes,Scotts Bluff County,31157,Scotts Bluff County,36046,35901,35785,35701,35658,35586
+Counties,Seward County,Seward County,yes,Seward County,31159,Seward County,17624,17561,17628,17705,17890,18032
+Counties,Sheridan County,Sheridan County,yes,Sheridan County,31161,Sheridan County,5102,5080,5003,4929,4900,4809
+Counties,Sherman County,Sherman County,yes,Sherman County,31163,Sherman County,2960,2972,3006,2982,2953,2924
+Counties,Sioux County,Sioux County,yes,Sioux County,31165,Sioux County,1146,1155,1166,1200,1205,1188
+Counties,Stanton County,Stanton County,yes,Stanton County,31167,Stanton County,5823,5829,5753,5846,5783,5744
+Counties,Thayer County,Thayer County,yes,Thayer County,31169,Thayer County,5022,4890,4864,4854,4874,4842
+Counties,Thomas County,Thomas County,yes,Thomas County,31171,Thomas County,671,676,665,677,649,639
+Counties,Thurston County,Thurston County,yes,Thurston County,31173,Thurston County,6759,6594,6486,6501,6609,6752
+Counties,Valley County,Valley County,yes,Valley County,31175,Valley County,4058,4063,4063,4034,4065,4094
+Counties,Washington County,Washington County,yes,Washington County,31177,Washington County,20932,21004,21182,21211,21287,21302
+Counties,Wayne County,Wayne County,yes,Wayne County,31179,Wayne County,9705,9877,9940,9933,9900,10020
+Counties,Webster County,Webster County,yes,Webster County,31181,Webster County,3389,3393,3338,3341,3325,3336
+Counties,Wheeler County,Wheeler County,yes,Wheeler County,31183,Wheeler County,773,784,783,779,792,789
+Counties,York County,York County,yes,York County,31185,York County,14095,14226,14308,14402,14436,14564
+Cities and Villages,Butler County,Abie,yes,Abie village,3100205,Butler County,66,67,67,67,67,67
+Cities and Villages,Gage County,Adams,yes,Adams village,3100240,Gage County,599,614,610,615,618,623
+Cities and Villages,Brown County,Ainsworth,yes,Ainsworth city,3100415,Brown County,1620,1631,1615,1601,1588,1585
+Cities and Villages,Boone County,Albion,yes,Albion city,3100555,Boone County,1728,1742,1735,1722,1752,1735
+Cities and Villages,Hall County,Alda,yes,Alda village,3100625,Hall County,648,641,648,654,657,654
+Cities and Villages,Thayer County,Alexandria,yes,Alexandria village,3100730,Thayer County,145,142,141,140,141,140
+Cities and Villages,Dixon County,Allen,yes,Allen village,3100870,Dixon County,356,352,354,358,359,361
+Cities and Villages,Box Butte County,Alliance,yes,Alliance city,3100905,Box Butte County,8158,8040,8047,8080,8036,7914
+Cities and Villages,Harlan County,Alma,yes,Alma city,3100975,Harlan County,1032,1041,1019,1029,1013,1009
+Cities and Villages,Cass County,Alvo,yes,Alvo village,3101150,Cass County,122,123,124,124,125,125
+Cities and Villages,Buffalo County,Amherst,yes,Amherst village,3101290,Buffalo County,202,202,201,201,205,204
+Cities and Villages,Boyd County,Anoka,yes,Anoka village,3101465,Boyd County,10,10,10,10,9,9
+Cities and Villages,Custer County,Anselmo,yes,Anselmo village,3101500,Custer County,107,107,107,108,105,106
+Cities and Villages,Custer County,Ansley,yes,Ansley village,3101535,Custer County,459,463,462,465,458,456
+Cities and Villages,Furnas County,Arapahoe,yes,Arapahoe city,3101780,Furnas County,996,993,963,960,946,957
+Cities and Villages,Valley County,Arcadia,yes,Arcadia village,3101850,Valley County,278,281,280,278,280,282
+Cities and Villages,Washington County,Arlington,yes,Arlington village,3101990,Washington County,1308,1312,1318,1320,1327,1329
+Cities and Villages,Custer County,Arnold,yes,Arnold village,3102095,Custer County,589,591,588,592,592,591
+Cities and Villages,Arthur County,Arthur,yes,Arthur village,3102200,Arthur County,128,129,127,122,124,119
+Cities and Villages,Saunders County,Ashland,yes,Ashland city,3102305,Saunders County,3102,3192,3261,3380,3380,3483
+Cities and Villages,Sherman County,Ashton,yes,Ashton village,3102375,Sherman County,204,205,206,204,202,200
+Cities and Villages,Holt County,Atkinson,yes,Atkinson city,3102550,Holt County,1311,1306,1303,1319,1318,1316
+Cities and Villages,Phelps County,Atlanta,yes,Atlanta village,3102620,Phelps County,101,100,103,104,104,102
+Cities and Villages,Nemaha County,Auburn,yes,Auburn city,3102655,Nemaha County,3484,3471,3480,3502,3502,3498
+Cities and Villages,Hamilton County,Aurora,yes,Aurora city,3102690,Hamilton County,4680,4655,4669,4719,4759,4787
+Cities and Villages,Cass County,Avoca,yes,Avoca village,3102795,Cass County,182,185,184,186,185,187
+Cities and Villages,Kearney County,Axtell,yes,Axtell village,3102830,Kearney County,733,745,756,758,771,777
+Cities and Villages,Adams County,Ayr,yes,Ayr village,3102865,Adams County,87,86,86,87,86,84
+Cities and Villages,Cuming County,Bancroft,yes,Bancroft village,3103005,Cuming County,494,492,492,489,491,485
+Cities and Villages,Richardson County,Barada,yes,Barada village,3103040,Richardson County,20,20,20,19,19,19
+Cities and Villages,Gage County,Barneston,yes,Barneston village,3103075,Gage County,90,90,88,89,89,88
+Cities and Villages,Wheeler County,Bartlett,yes,Bartlett village,3103145,Wheeler County,107,108,107,106,108,107
+Cities and Villages,Red Willow County,Bartley,yes,Bartley village,3103180,Red Willow County,267,266,265,263,261,256
+Cities and Villages,Rock County,Bassett,yes,Bassett city,3103215,Rock County,544,546,529,542,539,536
+Cities and Villages,Madison County,Battle Creek,yes,Battle Creek city,3103250,Madison County,1190,1170,1174,1188,1185,1188
+Cities and Villages,Morrill County,Bayard,yes,Bayard city,3103285,Morrill County,1131,1134,1118,1119,1100,1087
+Cities and Villages,Knox County,Bazile Mills,yes,Bazile Mills village,3103355,Knox County,21,21,21,21,21,21
+Cities and Villages,Gage County,Beatrice,yes,Beatrice city,3103390,Gage County,12228,12200,12206,12260,12290,12318
+Cities and Villages,Furnas County,Beaver City,yes,Beaver City city,3103495,Furnas County,535,533,527,530,520,523
+Cities and Villages,Seward County,Beaver Crossing,yes,Beaver Crossing village,3103530,Seward County,372,373,375,372,371,368
+Cities and Villages,Seward County,Bee,yes,Bee village,3103600,Seward County,171,170,168,167,167,168
+Cities and Villages,Cuming County,Beemer,yes,Beemer village,3103635,Cuming County,629,652,646,642,650,643
+Cities and Villages,Cedar County,Belden,yes,Belden village,3103775,Cedar County,112,111,111,110,111,111
+Cities and Villages,Nance County,Belgrade,yes,Belgrade village,3103810,Nance County,112,111,109,108,108,108
+Cities and Villages,Sarpy County,Bellevue,yes,Bellevue city,3103950,Sarpy County,65172,64782,63950,64108,64768,64863
+Cities and Villages,Butler County,Bellwood,yes,Bellwood village,3104020,Butler County,405,410,410,411,414,414
+Cities and Villages,Thayer County,Belvidere,yes,Belvidere village,3104160,Thayer County,56,54,54,54,54,54
+Cities and Villages,York County,Benedict,yes,Benedict village,3104195,York County,200,202,203,204,204,205
+Cities and Villages,Dundy County,Benkelman,yes,Benkelman city,3104230,Dundy County,824,805,795,771,776,771
+Cities and Villages,Lancaster County,Bennet,yes,Bennet village,3104300,Lancaster County,1084,1091,1086,1089,1086,1104
+Cities and Villages,Douglas County,Bennington,yes,Bennington city,3104405,Douglas County,2020,2003,1985,1975,1981,1968
+Cities and Villages,Phelps County,Bertrand,yes,Bertrand village,3104615,Phelps County,711,702,710,715,704,698
+Cities and Villages,Custer County,Berwyn,yes,Berwyn village,3104650,Custer County,73,74,74,75,74,73
+Cities and Villages,Deuel County,Big Springs,yes,Big Springs village,3104895,Deuel County,397,400,410,400,400,397
+Cities and Villages,Webster County,Bladen,yes,Bladen village,3105140,Webster County,205,205,201,203,203,201
+Cities and Villages,Washington County,Blair,yes,Blair city,3105350,Washington County,7824,7855,7970,7990,8009,7997
+Cities and Villages,Knox County,Bloomfield,yes,Bloomfield city,3105455,Knox County,984,975,964,958,952,941
+Cities and Villages,Franklin County,Bloomington,yes,Bloomington village,3105490,Franklin County,109,110,108,108,109,108
+Cities and Villages,Webster County,Blue Hill,yes,Blue Hill city,3105560,Webster County,801,794,791,788,783,789
+Cities and Villages,Gage County,Blue Springs,yes,Blue Springs city,3105630,Gage County,279,278,277,277,277,278
+Cities and Villages,Howard County,Boelus,yes,Howard City (Boelus) village,3123270,Howard County,172,173,175,177,176,175
+Cities and Villages,Douglas County,Boys Town,yes,Boys Town village,3106015,Douglas County,420,556,571,621,654,616
+Cities and Villages,York County,Bradshaw,yes,Bradshaw village,3106050,York County,272,277,278,279,283,282
+Cities and Villages,Lincoln County,Brady,yes,Brady village,3106085,Lincoln County,385,380,373,370,365,365
+Cities and Villages,Butler County,Brainard,yes,Brainard village,3106120,Butler County,337,342,351,351,353,353
+Cities and Villages,Blaine County,Brewster,yes,Brewster village,3106260,Blaine County,8,9,8,8,9,9
+Cities and Villages,Morrill County,Bridgeport,yes,Bridgeport city,3106295,Morrill County,1461,1465,1455,1452,1432,1421
+Cities and Villages,Boyd County,Bristow,yes,Bristow village,3106400,Boyd County,75,74,72,72,71,69
+Cities and Villages,Morrill County,Broadwater,yes,Broadwater village,3106470,Morrill County,100,100,99,99,98,97
+Cities and Villages,Nemaha County,Brock,yes,Brock village,3106505,Nemaha County,122,122,122,123,121,120
+Cities and Villages,Custer County,Broken Bow,yes,Broken Bow city,3106610,Custer County,3521,3515,3517,3556,3509,3507
+Cities and Villages,Nemaha County,Brownville,yes,Brownville village,3106750,Nemaha County,141,141,142,142,141,141
+Cities and Villages,Keith County,Brule,yes,Brule village,3106785,Keith County,329,325,320,314,308,304
+Cities and Villages,Thayer County,Bruning,yes,Bruning village,3106820,Thayer County,292,287,283,283,282,282
+Cities and Villages,Butler County,Bruno,yes,Bruno village,3106855,Butler County,95,96,96,94,94,95
+Cities and Villages,Antelope County,Brunswick,yes,Brunswick village,3106890,Antelope County,153,155,156,156,159,159
+Cities and Villages,Pawnee County,Burchard,yes,Burchard village,3107065,Pawnee County,77,76,76,75,76,75
+Cities and Villages,Otoe County,Burr,yes,Burr village,3107205,Otoe County,53,53,54,54,54,55
+Cities and Villages,Keya Paha County,Burton,yes,Burton village,3107310,Keya Paha County,11,11,12,11,12,11
+Cities and Villages,Garfield County,Burwell,yes,Burwell city,3107345,Garfield County,1086,1097,1068,1051,1014,1018
+Cities and Villages,Kimball County,Bushnell,yes,Bushnell village,3107415,Kimball County,110,110,108,107,107,108
+Cities and Villages,Boyd County,Butte,yes,Butte village,3107485,Boyd County,276,270,263,268,264,257
+Cities and Villages,Thayer County,Byron,yes,Byron village,3107555,Thayer County,90,87,87,86,87,86
+Cities and Villages,Hall County,Cairo,yes,Cairo village,3107625,Hall County,829,819,822,829,832,824
+Cities and Villages,Custer County,Callaway,yes,Callaway village,3107660,Custer County,559,562,562,569,566,561
+Cities and Villages,Furnas County,Cambridge,yes,Cambridge city,3107730,Furnas County,1070,1069,1077,1070,1051,1066
+Cities and Villages,Franklin County,Campbell,yes,Campbell village,3107870,Franklin County,270,269,264,262,261,258
+Cities and Villages,Thayer County,Carleton,yes,Carleton village,3107975,Thayer County,94,91,91,90,91,90
+Cities and Villages,Wayne County,Carroll,yes,Carroll village,3108010,Wayne County,186,187,188,186,180,181
+Cities and Villages,Saunders County,Cedar Bluffs,yes,Cedar Bluffs village,3108150,Saunders County,614,621,621,623,612,615
+Cities and Villages,Cass County,Cedar Creek,yes,Cedar Creek village,3108185,Cass County,464,470,471,475,474,476
+Cities and Villages,Boone County,Cedar Rapids,yes,Cedar Rapids village,3108220,Boone County,379,381,379,376,380,379
+Cities and Villages,Knox County,Center,yes,Center village,3108360,Knox County,73,73,72,72,71,71
+Cities and Villages,Merrick County,Central City,yes,Central City city,3108535,Merrick County,3015,3018,3053,3082,3147,3184
+Cities and Villages,Saunders County,Ceresco,yes,Ceresco village,3108570,Saunders County,918,936,964,980,975,982
+Cities and Villages,Dawes County,Chadron,yes,Chadron city,3108605,Dawes County,5180,5164,5225,5149,5100,4975
+Cities and Villages,Holt County,Chambers,yes,Chambers village,3108675,Holt County,289,288,287,289,287,287
+Cities and Villages,Merrick County,Chapman,yes,Chapman village,3108780,Merrick County,259,260,261,262,263,265
+Cities and Villages,Deuel County,Chappell,yes,Chappell city,3108885,Deuel County,840,845,865,848,848,839
+Cities and Villages,Thayer County,Chester,yes,Chester village,3109095,Thayer County,221,216,214,213,214,212
+Cities and Villages,Merrick County,Clarks,yes,Clarks village,3109165,Merrick County,341,339,336,337,339,338
+Cities and Villages,Colfax County,Clarkson,yes,Clarkson city,3109200,Colfax County,639,631,640,641,643,630
+Cities and Villages,Gage County,Clatonia,yes,Clatonia village,3109270,Gage County,262,264,262,261,261,260
+Cities and Villages,Clay County,Clay Center,yes,Clay Center city,3109375,Clay County,722,720,717,727,726,730
+Cities and Villages,Antelope County,Clearwater,yes,Clearwater village,3109445,Antelope County,318,321,323,324,328,327
+Cities and Villages,Sheridan County,Clinton,yes,Clinton village,3109655,Sheridan County,41,41,40,39,39,38
+Cities and Villages,Cherry County,Cody,yes,Cody village,3109760,Cherry County,166,167,168,168,170,171
+Cities and Villages,Cedar County,Coleridge,yes,Coleridge village,3109865,Cedar County,537,519,528,516,522,522
+Cities and Villages,Saunders County,Colon,yes,Colon village,3110005,Saunders County,110,117,117,118,120,120
+Cities and Villages,Platte County,Columbus,yes,Columbus city,3110110,Platte County,24088,24142,24396,24897,25220,25248
+Cities and Villages,Custer County,Comstock,yes,Comstock village,3110180,Custer County,73,73,72,75,73,73
+Cities and Villages,Dixon County,Concord,yes,Concord village,3110250,Dixon County,125,124,124,124,124,125
+Cities and Villages,Johnson County,Cook,yes,Cook village,3110390,Johnson County,320,323,316,312,312,314
+Cities and Villages,Seward County,Cordova,yes,Cordova village,3110495,Seward County,96,96,99,99,99,100
+Cities and Villages,Platte County,Cornlea,yes,Cornlea village,3110600,Platte County,34,34,34,34,34,34
+Cities and Villages,Gage County,Cortland,yes,Cortland village,3110635,Gage County,515,515,511,514,515,515
+Cities and Villages,Howard County,Cotesfield,yes,Cotesfield village,3110740,Howard County,30,30,30,30,31,31
+Cities and Villages,Webster County,Cowles,yes,Cowles village,3110985,Webster County,21,21,20,21,21,21
+Cities and Villages,Dawson County,Cozad,yes,Cozad city,3111020,Dawson County,3979,3913,3922,3994,3947,3924
+Cities and Villages,Johnson County,Crab Orchard,yes,Crab Orchard village,3111055,Johnson County,46,46,46,45,45,45
+Cities and Villages,Burt County,Craig,yes,Craig village,3111090,Burt County,200,199,203,200,200,200
+Cities and Villages,Dawes County,Crawford,yes,Crawford city,3111195,Dawes County,835,825,838,822,794,780
+Cities and Villages,Knox County,Creighton,yes,Creighton city,3111230,Knox County,1149,1146,1126,1122,1126,1113
+Cities and Villages,Platte County,Creston,yes,Creston village,3111300,Platte County,174,173,173,174,175,174
+Cities and Villages,Saline County,Crete,yes,Crete city,3111370,Saline County,7574,7469,7557,7608,7703,7747
+Cities and Villages,Knox County,Crofton,yes,Crofton city,3111440,Knox County,752,768,762,759,763,761
+Cities and Villages,Cherry County,Crookston,yes,Crookston village,3111475,Cherry County,71,70,73,73,73,75
+Cities and Villages,Hitchcock County,Culbertson,yes,Culbertson village,3111615,Hitchcock County,539,536,536,527,516,511
+Cities and Villages,Frontier County,Curtis,yes,Curtis city,3111825,Frontier County,807,818,839,832,830,843
+Cities and Villages,Howard County,Cushing,yes,Cushing village,3111860,Howard County,34,34,34,34,36,36
+Cities and Villages,Dakota County,Dakota City,yes,Dakota City city,3112000,Dakota County,2081,2052,2042,2051,2066,2080
+Cities and Villages,Cheyenne County,Dalton,yes,Dalton village,3112070,Cheyenne County,282,282,284,285,285,285
+Cities and Villages,Red Willow County,Danbury,yes,Danbury village,3112105,Red Willow County,75,74,74,74,73,72
+Cities and Villages,Howard County,Dannebrog,yes,Dannebrog village,3112140,Howard County,270,273,271,274,272,273
+Cities and Villages,Thayer County,Davenport,yes,Davenport village,3112245,Thayer County,318,310,308,306,308,307
+Cities and Villages,Lancaster County,Davey,yes,Davey village,3112280,Lancaster County,130,129,128,126,126,124
+Cities and Villages,Butler County,David City,yes,David City city,3112315,Butler County,3000,3029,3018,3020,3036,3068
+Cities and Villages,Richardson County,Dawson,yes,Dawson village,3112420,Richardson County,144,143,142,141,138,137
+Cities and Villages,Jefferson County,Daykin,yes,Daykin village,3112455,Jefferson County,156,155,155,153,153,153
+Cities and Villages,Saline County,DeWitt,yes,De Witt village,3113015,Saline County,523,515,516,517,524,520
+Cities and Villages,Burt County,Decatur,yes,Decatur village,3112525,Burt County,410,410,416,410,411,411
+Cities and Villages,Lancaster County,Denton,yes,Denton village,3112770,Lancaster County,187,185,183,189,189,188
+Cities and Villages,Thayer County,Deshler,yes,Deshler city,3112840,Thayer County,748,729,725,740,747,739
+Cities and Villages,Clay County,Deweese,yes,Deweese village,3112945,Clay County,43,43,43,43,43,43
+Cities and Villages,Jefferson County,Diller,yes,Diller village,3113085,Jefferson County,249,263,263,258,266,267
+Cities and Villages,Kimball County,Dix,yes,Dix village,3113190,Kimball County,194,196,192,190,191,195
+Cities and Villages,Dixon County,Dixon,yes,Dixon village,3113225,Dixon County,77,76,76,77,77,77
+Cities and Villages,Dodge County,Dodge,yes,Dodge village,3113295,Dodge County,607,594,591,581,585,585
+Cities and Villages,Hall County,Doniphan,yes,Doniphan village,3113365,Hall County,823,813,816,825,825,819
+Cities and Villages,Saline County,Dorchester,yes,Dorchester village,3113435,Saline County,617,611,615,619,628,625
+Cities and Villages,Otoe County,Douglas,yes,Douglas village,3113505,Otoe County,170,170,171,173,177,179
+Cities and Villages,Pawnee County,DuBois,yes,Du Bois village,3113750,Pawnee County,122,122,122,120,122,121
+Cities and Villages,Otoe County,Dunbar,yes,Dunbar village,3113855,Otoe County,164,164,167,169,169,169
+Cities and Villages,Platte County,Duncan,yes,Duncan village,3113890,Platte County,384,383,385,390,391,388
+Cities and Villages,Blaine County,Dunning,yes,Dunning village,3113960,Blaine County,80,86,84,81,85,85
+Cities and Villages,Butler County,Dwight,yes,Dwight village,3114065,Butler County,228,231,231,232,232,235
+Cities and Villages,Cass County,Eagle,yes,Eagle village,3114100,Cass County,1091,1145,1194,1210,1207,1206
+Cities and Villages,Dawson County,Eddyville,yes,Eddyville village,3114380,Dawson County,84,83,84,85,84,84
+Cities and Villages,Clay County,Edgar,yes,Edgar city,3114450,Clay County,426,426,424,429,428,431
+Cities and Villages,Furnas County,Edison,yes,Edison village,3114520,Furnas County,111,110,110,109,108,109
+Cities and Villages,Howard County,Elba,yes,Elba village,3114555,Howard County,195,198,196,197,198,199
+Cities and Villages,Antelope County,Elgin,yes,Elgin city,3114730,Antelope County,718,715,711,708,713,706
+Cities and Villages,Johnson County,Elk Creek,yes,Elk Creek village,3114975,Johnson County,68,68,67,66,67,67
+Cities and Villages,Buffalo County,Elm Creek,yes,Elm Creek village,3115360,Buffalo County,989,989,983,988,987,983
+Cities and Villages,Cass County,Elmwood,yes,Elmwood village,3115430,Cass County,668,678,679,682,682,684
+Cities and Villages,Perkins County,Elsie,yes,Elsie village,3115500,Perkins County,99,98,100,98,100,102
+Cities and Villages,Gosper County,Elwood,yes,Elwood village,3115570,Gosper County,658,633,632,635,627,615
+Cities and Villages,Valley County,Elyria,yes,Elyria village,3115605,Valley County,50,50,50,50,50,50
+Cities and Villages,Dixon County,Emerson,yes,Emerson village,3115710,Dixon County; Dakota County; Thurston County,830,812,810,814,823,825
+Cities and Villages,Holt County,Emmet,yes,Emmet village,3115815,Holt County,46,46,46,46,46,45
+Cities and Villages,Jefferson County,Endicott,yes,Endicott village,3115920,Jefferson County,112,111,111,111,112,110
+Cities and Villages,Wheeler County,Ericson,yes,Ericson village,3116025,Wheeler County,88,90,90,89,90,90
+Cities and Villages,Frontier County,Eustis,yes,Eustis village,3116165,Frontier County,390,397,414,408,410,418
+Cities and Villages,Holt County,Ewing,yes,Ewing village,3116270,Holt County,377,373,372,373,375,373
+Cities and Villages,Fillmore County,Exeter,yes,Exeter village,3116340,Fillmore County,522,522,515,518,513,511
+Cities and Villages,Jefferson County,Fairbury,yes,Fairbury city,3116410,Jefferson County,3973,3901,3893,3852,3868,3812
+Cities and Villages,Clay County,Fairfield,yes,Fairfield city,3116445,Clay County,332,332,331,334,334,337
+Cities and Villages,Fillmore County,Fairmont,yes,Fairmont village,3116550,Fillmore County,588,580,579,581,574,575
+Cities and Villages,Richardson County,Falls City,yes,Falls City city,3116655,Richardson County,4131,4088,4067,4042,4009,3988
+Cities and Villages,Dawson County,Farnam,yes,Farnam village,3116725,Dawson County,179,178,177,179,179,178
+Cities and Villages,Howard County,Farwell,yes,Farwell village,3116760,Howard County,134,134,134,133,130,130
+Cities and Villages,Gage County,Filley,yes,Filley village,3116830,Gage County,123,122,121,121,121,121
+Cities and Villages,Lancaster County,Firth,yes,Firth village,3116935,Lancaster County,654,658,655,650,646,644
+Cities and Villages,Cedar County,Fordyce,yes,Fordyce village,3117110,Cedar County,132,131,131,130,131,131
+Cities and Villages,Washington County,Fort Calhoun,yes,Fort Calhoun city,3117145,Washington County,1091,1099,1100,1101,1103,1108
+Cities and Villages,Pierce County,Foster,yes,Foster village,3117320,Pierce County,45,45,45,44,45,46
+Cities and Villages,Franklin County,Franklin,yes,Franklin city,3117530,Franklin County,925,919,901,900,896,883
+Cities and Villages,Dodge County,Fremont,yes,Fremont city,3117670,Dodge County,27111,27338,27466,27858,28237,28350
+Cities and Villages,Saline County,Friend,yes,Friend city,3117775,Saline County,948,930,937,944,954,950
+Cities and Villages,Nance County,Fullerton,yes,Fullerton city,3117810,Nance County,1256,1251,1236,1218,1226,1228
+Cities and Villages,Phelps County,Funk,yes,Funk village,3117880,Phelps County,175,174,175,176,172,171
+Cities and Villages,Logan County,Gandy,yes,Gandy village,3117950,Logan County,31,30,30,28,29,29
+Cities and Villages,Seward County,Garland,yes,Garland village,3118230,Seward County,210,208,209,205,208,210
+Cities and Villages,Butler County,Garrison,yes,Garrison village,3118300,Butler County,55,56,55,56,56,56
+Cities and Villages,Fillmore County,Geneva,yes,Geneva city,3118405,Fillmore County,2141,2139,2148,2128,2110,2100
+Cities and Villages,Nance County,Genoa,yes,Genoa city,3118475,Nance County,900,894,876,869,868,868
+Cities and Villages,Scotts Bluff County,Gering,yes,Gering city,3118580,Scotts Bluff County,8612,8553,8520,8526,8536,8535
+Cities and Villages,Buffalo County,Gibbon,yes,Gibbon city,3118615,Buffalo County,1882,1886,1902,1916,1917,1913
+Cities and Villages,Thayer County,Gilead,yes,Gilead village,3118720,Thayer County,31,30,30,30,30,30
+Cities and Villages,Hamilton County,Giltner,yes,Giltner village,3118825,Hamilton County,405,406,411,416,420,421
+Cities and Villages,Clay County,Glenvil,yes,Glenvil village,3119070,Clay County,266,265,265,269,267,269
+Cities and Villages,Seward County,Goehner,yes,Goehner village,3119245,Seward County,184,182,181,180,180,177
+Cities and Villages,Sheridan County,Gordon,yes,Gordon city,3119350,Sheridan County,1506,1498,1475,1454,1440,1417
+Cities and Villages,Dawson County,Gothenburg,yes,Gothenburg city,3119385,Dawson County,3475,3419,3430,3479,3442,3430
+Cities and Villages,Fillmore County,Grafton,yes,Grafton village,3119455,Fillmore County,109,109,109,110,108,108
+Cities and Villages,Hall County,Grand Island,yes,Grand Island city,3119595,Hall County,53016,52459,52891,53539,54121,53943
+Cities and Villages,Perkins County,Grant,yes,Grant city,3119910,Perkins County,1201,1172,1175,1144,1141,1158
+Cities and Villages,Greeley County,Greeley,yes,Greeley Center village,3120050,Greeley County,397,396,403,402,395,386
+Cities and Villages,Cass County,Greenwood,yes,Greenwood village,3120190,Cass County,596,606,607,613,613,616
+Cities and Villages,York County,Gresham,yes,Gresham village,3120225,York County,220,222,223,222,222,225
+Cities and Villages,Sarpy County,Gretna,yes,Gretna city,3120260,Sarpy County,9312,9240,9081,9082,9200,9207
+Cities and Villages,Boyd County,Gross,yes,Gross village,3120295,Boyd County,3,3,3,3,3,3
+Cities and Villages,Webster County,Guide Rock,yes,Guide Rock village,3120365,Webster County,202,202,198,200,199,199
+Cities and Villages,Cheyenne County,Gurley,yes,Gurley village,3120435,Cheyenne County,185,186,188,188,188,190
+Cities and Villages,Pierce County,Hadar,yes,Hadar village,3120470,Pierce County,284,288,291,290,291,291
+Cities and Villages,Dundy County,Haigler,yes,Haigler village,3120540,Dundy County,145,144,141,138,138,139
+Cities and Villages,Lancaster County,Hallam,yes,Hallam village,3120610,Lancaster County,271,275,287,294,313,320
+Cities and Villages,Thomas County,Halsey,yes,Halsey village,3120680,Thomas County; Blaine County,66,66,65,66,63,62
+Cities and Villages,Hayes County,Hamlet,yes,Hamlet village,3120750,Hayes County,27,27,27,26,27,26
+Cities and Villages,Hamilton County,Hampton,yes,Hampton village,3120785,Hamilton County,433,433,435,442,444,446
+Cities and Villages,Jefferson County,Harbine,yes,Harbine village,3120960,Jefferson County,53,52,52,52,52,52
+Cities and Villages,Nuckolls County,Hardy,yes,Hardy village,3120995,Nuckolls County,93,93,92,93,91,92
+Cities and Villages,Sioux County,Harrison,yes,Harrison village,3121240,Sioux County,239,241,243,249,250,247
+Cities and Villages,Cedar County,Hartington,yes,Hartington city,3121275,Cedar County,1515,1512,1512,1499,1516,1530
+Cities and Villages,Clay County,Harvard,yes,Harvard city,3121345,Clay County,946,924,927,946,943,952
+Cities and Villages,Adams County,Hastings,yes,Hastings city,3121415,Adams County,25137,24955,24972,24907,25166,25121
+Cities and Villages,Sheridan County,Hay Springs,yes,Hay Springs village,3121730,Sheridan County,597,588,578,571,567,555
+Cities and Villages,Hayes County,Hayes Center,yes,Hayes Center village,3121660,Hayes County,224,222,228,221,222,218
+Cities and Villages,Sherman County,Hazard,yes,Hazard village,3121765,Sherman County,60,60,61,60,59,59
+Cities and Villages,Kearney County,Heartwell,yes,Heartwell village,3121835,Kearney County,80,79,79,82,82,82
+Cities and Villages,Thayer County,Hebron,yes,Hebron city,3121905,Thayer County,1452,1408,1401,1391,1395,1384
+Cities and Villages,Box Butte County,Hemingford,yes,Hemingford village,3122045,Box Butte County,770,757,752,751,760,746
+Cities and Villages,York County,Henderson,yes,Henderson city,3122080,York County,1081,1090,1092,1089,1096,1097
+Cities and Villages,Furnas County,Hendley,yes,Hendley village,3122115,Furnas County,22,22,22,22,21,22
+Cities and Villages,Scotts Bluff County,Henry,yes,Henry village,3122150,Scotts Bluff County,131,130,130,129,129,131
+Cities and Villages,Washington County,Herman,yes,Herman village,3122185,Washington County,224,223,223,219,219,217
+Cities and Villages,Lincoln County,Hershey,yes,Hershey village,3122290,Lincoln County,652,645,633,629,620,617
+Cities and Villages,Lancaster County,Hickman,yes,Hickman city,3122325,Lancaster County,2655,2865,3050,3201,3284,3663
+Cities and Villages,Franklin County,Hildreth,yes,Hildreth village,3122430,Franklin County,383,381,374,371,369,366
+Cities and Villages,Furnas County,Holbrook,yes,Holbrook village,3122605,Furnas County,201,201,200,197,194,197
+Cities and Villages,Phelps County,Holdrege,yes,Holdrege city,3122640,Phelps County,5552,5510,5550,5604,5565,5555
+Cities and Villages,Adams County,Holstein,yes,Holstein village,3122815,Adams County,186,185,187,185,185,182
+Cities and Villages,Dakota County,Homer,yes,Homer village,3122920,Dakota County,531,523,519,520,522,523
+Cities and Villages,Dodge County,Hooper,yes,Hooper city,3123025,Dodge County,859,831,798,790,793,793
+Cities and Villages,Hamilton County,Hordville,yes,Hordville village,3123200,Hamilton County,131,133,133,135,135,137
+Cities and Villages,Wayne County,Hoskins,yes,Hoskins village,3123235,Wayne County,264,266,269,273,269,273
+Cities and Villages,Colfax County,Howells,yes,Howells village,3123340,Colfax County,558,552,560,569,575,573
+Cities and Villages,Dakota County,Hubbard,yes,Hubbard village,3123375,Dakota County,158,167,168,169,170,170
+Cities and Villages,Thayer County,Hubbell,yes,Hubbell village,3123410,Thayer County,69,67,67,66,66,66
+Cities and Villages,Richardson County,Humboldt,yes,Humboldt city,3123445,Richardson County,801,801,796,787,777,768
+Cities and Villages,Platte County,Humphrey,yes,Humphrey city,3123480,Platte County,847,844,851,867,880,875
+Cities and Villages,Harlan County,Huntley,no,Huntley village,3123550,Harlan County,33,33,32,32,32,32
+Cities and Villages,Grant County,Hyannis,yes,Hyannis village,3123655,Grant County,162,153,156,151,149,148
+Cities and Villages,Chase County,Imperial,yes,Imperial city,3123690,Chase County,2065,2031,1995,1987,1951,1962
+Cities and Villages,Red Willow County,Indianola,yes,Indianola city,3123830,Red Willow County,524,520,522,518,513,505
+Cities and Villages,Dodge County,Inglewood,yes,Inglewood village,3123970,Dodge County,381,373,372,368,369,369
+Cities and Villages,Holt County,Inman,yes,Inman village,3124075,Holt County,100,99,99,100,99,99
+Cities and Villages,Saunders County,Ithaca,yes,Ithaca village,3124285,Saunders County,158,160,159,160,158,156
+Cities and Villages,Dakota County,Jackson,yes,Jackson village,3124355,Dakota County,207,205,204,204,218,227
+Cities and Villages,Jefferson County,Jansen,yes,Jansen village,3124530,Jefferson County,102,101,101,100,102,101
+Cities and Villages,Nemaha County,Johnson,yes,Johnson village,3124670,Nemaha County,306,306,305,306,305,305
+Cities and Villages,Brown County,Johnstown,yes,Johnstown village,3124740,Brown County,45,45,45,45,44,44
+Cities and Villages,Nemaha County,Julian,yes,Julian village,3124915,Nemaha County,46,46,46,46,46,46
+Cities and Villages,Adams County,Juniata,yes,Juniata village,3124950,Adams County,747,747,748,742,748,736
+Cities and Villages,Buffalo County,Kearney,yes,Kearney city,3125055,Buffalo County,33914,34040,34308,34432,34759,34782
+Cities and Villages,Adams County,Kenesaw,yes,Kenesaw village,3125160,Adams County,905,899,912,912,918,905
+Cities and Villages,Washington County,Kennard,yes,Kennard village,3125230,Washington County,379,379,376,374,371,370
+Cities and Villages,Cherry County,Kilgore,yes,Kilgore village,3125405,Cherry County,66,66,66,66,69,68
+Cities and Villages,Kimball County,Kimball,yes,Kimball city,3125475,Kimball County,2278,2274,2231,2213,2201,2271
+Cities and Villages,Sarpy County,LaVista,yes,La Vista city,3126385,Sarpy County,16777,16682,16399,16383,16517,16543
+Cities and Villages,Chase County,Lamar,no,Lamar village,3126175,Chase County,26,26,25,25,24,24
+Cities and Villages,Cedar County,Laurel,yes,Laurel city,3126350,Cedar County,975,963,968,951,958,961
+Cities and Villages,Nuckolls County,Lawrence,yes,Lawrence village,3126420,Nuckolls County,277,276,276,278,275,275
+Cities and Villages,Red Willow County,Lebanon,yes,Lebanon village,3126455,Red Willow County,48,48,48,47,47,46
+Cities and Villages,Colfax County,Leigh,yes,Leigh village,3126560,Colfax County,436,432,438,447,458,462
+Cities and Villages,Saunders County,Leshara,yes,Leshara village,3126630,Saunders County,106,109,111,111,112,114
+Cities and Villages,Garden County,Lewellen,yes,Lewellen village,3126805,Garden County,179,175,174,170,170,168
+Cities and Villages,Pawnee County,Lewiston,yes,Lewiston village,3126875,Pawnee County,59,59,58,60,58,60
+Cities and Villages,Dawson County,Lexington,yes,Lexington city,3126910,Dawson County,10684,10706,10834,11007,11217,11176
+Cities and Villages,Gage County,Liberty,yes,Liberty village,3126980,Gage County,33,33,32,32,32,32
+Cities and Villages,Lancaster County,Lincoln,yes,Lincoln city,3128000,Lancaster County,291852,291790,293202,296221,299265,301522
+Cities and Villages,Platte County,Lindsay,yes,Lindsay village,3128105,Platte County,279,284,283,287,294,331
+Cities and Villages,Butler County,Linwood,yes,Linwood village,3128245,Butler County,92,93,93,93,93,93
+Cities and Villages,Sherman County,Litchfield,yes,Litchfield village,3128350,Sherman County,216,220,221,217,215,213
+Cities and Villages,Cheyenne County,Lodgepole,yes,Lodgepole village,3128420,Cheyenne County,311,312,313,316,315,315
+Cities and Villages,Brown County,Long Pine,yes,Long Pine city,3129050,Brown County,302,305,300,297,293,291
+Cities and Villages,Phelps County,Loomis,yes,Loomis village,3129085,Phelps County,393,391,390,393,390,387
+Cities and Villages,Otoe County,Lorton,yes,Lorton village,3129175,Otoe County,35,35,35,36,36,38
+Cities and Villages,Cass County,Louisville,yes,Louisville city,3129260,Cass County,1348,1391,1394,1420,1408,1419
+Cities and Villages,Sherman County,Loup City,yes,Loup City city,3129470,Sherman County,1049,1043,1060,1059,1041,1026
+Cities and Villages,York County,Lushton,yes,Lushton village,3129645,York County,25,25,25,25,25,27
+Cities and Villages,Scotts Bluff County,Lyman,yes,Lyman village,3129715,Scotts Bluff County,256,254,253,251,250,249
+Cities and Villages,Boyd County,Lynch,yes,Lynch village,3129750,Boyd County,197,195,189,190,187,183
+Cities and Villages,Burt County,Lyons,yes,Lyons city,3129855,Burt County,821,815,822,811,812,805
+Cities and Villages,Madison County,Madison,yes,Madison city,3130240,Madison County,2267,2214,2194,2199,2179,2162
+Cities and Villages,Perkins County,Madrid,yes,Madrid village,3130275,Perkins County,240,237,238,235,234,238
+Cities and Villages,Cedar County,Magnet,yes,Magnet village,3130310,Cedar County,46,46,46,45,46,46
+Cities and Villages,Lancaster County,Malcolm,yes,Malcolm village,3130345,Lancaster County,459,474,479,474,482,486
+Cities and Villages,Saunders County,Malmo,yes,Malmo village,3130380,Saunders County,95,96,96,96,95,93
+Cities and Villages,Cass County,Manley,yes,Manley village,3130415,Cass County,169,172,171,174,172,174
+Cities and Villages,Hamilton County,Marquette,yes,Marquette village,3130730,Hamilton County,229,230,233,234,236,237
+Cities and Villages,Dixon County,Martinsburg,yes,Martinsburg village,3130940,Dixon County,81,80,80,80,81,81
+Cities and Villages,Dixon County,Maskell,yes,Maskell village,3131045,Dixon County,58,58,58,58,58,58
+Cities and Villages,Custer County,Mason City,yes,Mason City village,3131115,Custer County,147,149,148,149,148,149
+Cities and Villages,Lincoln County,Maxwell,yes,Maxwell village,3131220,Lincoln County,254,252,250,250,244,248
+Cities and Villages,Frontier County,Maywood,yes,Maywood village,3131325,Frontier County,263,268,275,273,270,275
+Cities and Villages,Red Willow County,McCook,yes,McCook city,3129925,Red Willow County,7414,7374,7305,7278,7213,7157
+Cities and Villages,York County,McCool Junction,yes,McCool Junction village,3129960,York County,454,464,478,478,485,486
+Cities and Villages,Scotts Bluff County,McGrew,yes,McGrew village,3130030,Scotts Bluff County,70,70,69,69,69,68
+Cities and Villages,Pierce County,McLean,yes,McLean village,3130065,Pierce County,38,38,38,38,38,38
+Cities and Villages,Saunders County,Mead,yes,Mead village,3131395,Saunders County,622,627,629,634,626,628
+Cities and Villages,Madison County,Meadow Grove,yes,Meadow Grove village,3131465,Madison County,281,274,272,272,270,267
+Cities and Villages,Scotts Bluff County,Melbeta,yes,Melbeta village,3131570,Scotts Bluff County,110,109,109,108,108,108
+Cities and Villages,Saunders County,Memphis,yes,Memphis village,3131640,Saunders County,104,105,105,105,104,106
+Cities and Villages,Custer County,Merna,yes,Merna village,3131780,Custer County,343,345,346,348,346,344
+Cities and Villages,Cherry County,Merriman,yes,Merriman village,3131815,Cherry County,87,88,89,90,90,91
+Cities and Villages,Seward County,Milford,yes,Milford city,3132060,Seward County,2155,2155,2202,2220,2235,2286
+Cities and Villages,Buffalo County,Miller,yes,Miller village,3132130,Buffalo County,130,130,129,129,129,129
+Cities and Villages,Fillmore County,Milligan,yes,Milligan village,3132200,Fillmore County,250,248,246,248,245,244
+Cities and Villages,Scotts Bluff County,Minatare,yes,Minatare city,3132305,Scotts Bluff County,713,708,705,702,699,696
+Cities and Villages,Kearney County,Minden,yes,Minden city,3132340,Kearney County,3124,3116,3097,3119,3122,3133
+Cities and Villages,Scotts Bluff County,Mitchell,yes,Mitchell city,3132410,Scotts Bluff County,1543,1532,1532,1526,1517,1513
+Cities and Villages,Boyd County,Monowi,yes,Monowi village,3132550,Boyd County,1,1,1,1,1,1
+Cities and Villages,Platte County,Monroe,yes,Monroe village,3132585,Platte County,289,288,288,290,293,291
+Cities and Villages,Frontier County,Moorefield,yes,Moorefield village,3132760,Frontier County,26,26,27,27,27,27
+Cities and Villages,Scotts Bluff County,Morrill,yes,Morrill village,3132830,Scotts Bluff County,936,931,928,924,922,918
+Cities and Villages,Saunders County,Morse Bluff,yes,Morse Bluff village,3132865,Saunders County,116,119,121,123,122,124
+Cities and Villages,Hooker County,Mullen,yes,Mullen village,3133250,Hooker County,494,510,461,456,466,457
+Cities and Villages,Cass County,Murdock,yes,Murdock village,3133320,Cass County,269,273,274,276,274,276
+Cities and Villages,Cass County,Murray,yes,Murray village,3133425,Cass County,487,496,496,501,500,502
+Cities and Villages,Boyd County,Naper,yes,Naper village,3133530,Boyd County,89,87,85,86,84,82
+Cities and Villages,Franklin County,Naponee,yes,Naponee village,3133565,Franklin County,85,86,84,84,84,84
+Cities and Villages,Otoe County,Nebraska City,yes,Nebraska City city,3133705,Otoe County,7216,7290,7373,7466,7481,7512
+Cities and Villages,Cass County,Nehawka,yes,Nehawka village,3133740,Cass County,174,177,178,178,178,178
+Cities and Villages,Antelope County,Neligh,yes,Neligh city,3133775,Antelope County,1557,1550,1540,1539,1553,1551
+Cities and Villages,Nuckolls County,Nelson,yes,Nelson city,3133880,Nuckolls County,460,459,459,461,460,462
+Cities and Villages,Nemaha County,Nemaha,yes,Nemaha village,3133950,Nemaha County,112,112,112,113,112,112
+Cities and Villages,Cherry County,Nenzel,yes,Nenzel village,3133985,Cherry County,18,18,18,18,18,18
+Cities and Villages,Dixon County,Newcastle,yes,Newcastle village,3134090,Dixon County,269,270,271,274,278,279
+Cities and Villages,Madison County,Newman Grove,yes,Newman Grove city,3134230,Madison County; Platte County,659,644,640,644,637,632
+Cities and Villages,Rock County,Newport,yes,Newport village,3134265,Rock County,70,71,68,69,69,69
+Cities and Villages,Dodge County,Nickerson,yes,Nickerson village,3134300,Dodge County,310,303,304,301,302,307
+Cities and Villages,Knox County,Niobrara,yes,Niobrara village,3134370,Knox County,365,367,365,365,365,362
+Cities and Villages,Nuckolls County,Nora,yes,Nora village,3134545,Nuckolls County,21,21,21,21,21,21
+Cities and Villages,Madison County,Norfolk,yes,Norfolk city,3134615,Madison County,25896,25958,26025,26320,26324,26677
+Cities and Villages,Kearney County,Norman,yes,Norman village,3134650,Kearney County,35,35,35,35,36,35
+Cities and Villages,Dodge County,North Bend,yes,North Bend city,3134720,Dodge County,1272,1260,1262,1252,1259,1263
+Cities and Villages,Valley County,North Loup,yes,North Loup village,3134825,Valley County,257,258,258,256,258,260
+Cities and Villages,Lincoln County,North Platte,yes,North Platte city,3135000,Lincoln County,23305,22981,22695,22592,22524,22524
+Cities and Villages,Holt County,ONeill,yes,O'Neill city,3137105,Holt County,3569,3555,3559,3580,3558,3567
+Cities and Villages,Nuckolls County,Oak,yes,Oak village,3135245,Nuckolls County,50,50,50,50,50,50
+Cities and Villages,Antelope County,Oakdale,yes,Oakdale village,3135385,Antelope County,273,272,270,268,270,268
+Cities and Villages,Burt County,Oakland,yes,Oakland city,3135490,Burt County,1373,1366,1376,1357,1354,1337
+Cities and Villages,Cedar County,Obert,yes,Obert village,3135560,Cedar County,22,22,22,22,22,22
+Cities and Villages,Custer County,Oconto,yes,Oconto village,3135665,Custer County,141,141,141,142,142,141
+Cities and Villages,Butler County,Octavia,yes,Octavia village,3135700,Butler County,107,108,108,108,106,107
+Cities and Villages,Gage County,Odell,yes,Odell village,3135735,Gage County,262,262,258,259,257,258
+Cities and Villages,Keith County,Ogallala,yes,Ogallala city,3135980,Keith County,4869,4817,4756,4709,4755,4698
+Cities and Villages,Fillmore County,Ohiowa,yes,Ohiowa village,3136015,Fillmore County,124,122,121,122,120,122
+Cities and Villages,Douglas County,Omaha,yes,Omaha city,3137000,Douglas County,492766,488812,486791,486784,489247,488797
+Cities and Villages,Clay County,Ong,yes,Ong village,3137140,Clay County,49,49,48,49,49,49
+Cities and Villages,Antelope County,Orchard,yes,Orchard village,3137210,Antelope County,359,357,353,353,355,351
+Cities and Villages,Valley County,Ord,yes,Ord city,3137280,Valley County,2110,2111,2105,2088,2105,2121
+Cities and Villages,Harlan County,Orleans,yes,Orleans village,3137420,Harlan County,342,345,333,334,329,327
+Cities and Villages,Polk County,Osceola,yes,Osceola city,3137525,Polk County,872,866,866,873,892,883
+Cities and Villages,Garden County,Oshkosh,yes,Oshkosh city,3137560,Garden County,813,791,787,775,772,775
+Cities and Villages,Pierce County,Osmond,yes,Osmond city,3137595,Pierce County,794,801,799,795,801,803
+Cities and Villages,Otoe County,Otoe,yes,Otoe village,3137630,Otoe County,166,166,167,169,169,169
+Cities and Villages,Dawson County,Overton,yes,Overton village,3137770,Dawson County,605,597,595,601,595,594
+Cities and Villages,Furnas County,Oxford,yes,Oxford village,3137910,Furnas County; Harlan County,719,717,710,708,695,701
+Cities and Villages,Holt County,Page,yes,Page village,3138085,Holt County,168,168,167,168,167,165
+Cities and Villages,Hitchcock County,Palisade,yes,Palisade village,3138130,Hitchcock County; Hayes County,292,291,290,285,280,277
+Cities and Villages,Merrick County,Palmer,yes,Palmer village,3138160,Merrick County,438,437,436,438,442,443
+Cities and Villages,Otoe County,Palmyra,yes,Palmyra village,3138190,Otoe County,523,547,559,564,564,565
+Cities and Villages,Lancaster County,Panama,yes,Panama village,3138225,Lancaster County,238,237,234,232,231,230
+Cities and Villages,Sarpy County,Papillion,yes,Papillion city,3138295,Sarpy County,25487,25312,24906,24921,25143,25127
+Cities and Villages,Pawnee County,Pawnee City,yes,Pawnee City city,3138575,Pawnee County,862,854,852,837,843,836
+Cities and Villages,Keith County,Paxton,yes,Paxton village,3138610,Keith County,513,507,510,515,508,502
+Cities and Villages,Thurston County,Pender,yes,Pender village,3138750,Thurston County,1128,1094,1067,1064,1085,1106
+Cities and Villages,Nemaha County,Peru,yes,Peru city,3138960,Nemaha County,679,615,620,652,686,696
+Cities and Villages,Boone County,Petersburg,yes,Petersburg village,3138995,Boone County,329,331,329,326,330,329
+Cities and Villages,Hamilton County,Phillips,yes,Phillips village,3139030,Hamilton County,321,321,326,331,333,333
+Cities and Villages,Gage County,Pickrell,yes,Pickrell village,3139065,Gage County,189,189,187,189,189,189
+Cities and Villages,Pierce County,Pierce,yes,Pierce city,3139100,Pierce County,1858,1846,1834,1830,1846,1849
+Cities and Villages,Stanton County,Pilger,yes,Pilger village,3139135,Stanton County,237,239,235,236,233,230
+Cities and Villages,Pierce County,Plainview,yes,Plainview city,3139170,Pierce County,1289,1269,1279,1273,1278,1284
+Cities and Villages,Platte County,Platte Center,yes,Platte Center village,3139310,Platte County,335,333,334,339,342,339
+Cities and Villages,Cass County,Plattsmouth,yes,Plattsmouth city,3139345,Cass County,6593,6693,6706,6809,6885,6955
+Cities and Villages,Seward County,Pleasant Dale,yes,Pleasant Dale village,3139380,Seward County,223,221,219,216,216,214
+Cities and Villages,Buffalo County,Pleasanton,yes,Pleasanton village,3139450,Buffalo County,360,362,366,375,376,377
+Cities and Villages,Jefferson County,Plymouth,yes,Plymouth village,3139590,Jefferson County,363,358,361,359,363,359
+Cities and Villages,Polk County,Polk,yes,Polk village,3139660,Polk County,346,344,346,342,345,341
+Cities and Villages,Dixon County,Ponca,yes,Ponca city,3139695,Dixon County,910,912,910,913,924,933
+Cities and Villages,Cheyenne County,Potter,yes,Potter village,3139870,Cheyenne County,342,343,341,341,342,343
+Cities and Villages,Saunders County,Prague,yes,Prague village,3139975,Saunders County,292,293,293,297,292,292
+Cities and Villages,Boone County,Primrose,yes,Primrose village,3140360,Boone County,57,57,57,57,57,57
+Cities and Villages,Adams County,Prosser,yes,Prosser village,3140430,Adams County,79,78,78,79,79,78
+Cities and Villages,Harlan County,Ragan,yes,Ragan village,3140570,Harlan County,22,22,21,21,21,21
+Cities and Villages,Douglas County,Ralston,yes,Ralston city,3140605,Douglas County,6483,6478,6444,6443,6440,6382
+Cities and Villages,Cedar County,Randolph,yes,Randolph city,3140675,Cedar County; Pierce County,885,881,886,878,890,892
+Cities and Villages,Buffalo County,Ravenna,yes,Ravenna city,3140710,Buffalo County,1443,1428,1385,1381,1380,1397
+Cities and Villages,Lancaster County,Raymond,yes,Raymond village,3140780,Lancaster County,159,158,156,154,154,153
+Cities and Villages,Webster County,Red Cloud,yes,Red Cloud city,3140920,Webster County,966,970,951,946,937,946
+Cities and Villages,Harlan County,Republican City,yes,Republican City village,3141130,Harlan County,133,136,134,137,139,138
+Cities and Villages,Jefferson County,Reynolds,yes,Reynolds village,3141235,Jefferson County,62,61,61,60,61,62
+Cities and Villages,Colfax County,Richland,yes,Richland village,3141375,Colfax County,75,74,75,75,83,83
+Cities and Villages,Butler County,Rising City,yes,Rising City village,3141480,Butler County,358,361,360,361,362,362
+Cities and Villages,Buffalo County,Riverdale,yes,Riverdale village,3141515,Buffalo County,248,248,246,243,244,243
+Cities and Villages,Franklin County,Riverton,yes,Riverton village,3141760,Franklin County,57,57,55,55,55,57
+Cities and Villages,Lancaster County,Roca,yes,Roca village,3141830,Lancaster County,206,212,215,212,211,213
+Cities and Villages,Sherman County,Rockville,yes,Rockville village,3142075,Sherman County,89,89,90,89,88,88
+Cities and Villages,Colfax County,Rogers,yes,Rogers village,3142145,Colfax County,81,80,81,82,85,84
+Cities and Villages,Thurston County,Rosalie,yes,Rosalie village,3142250,Thurston County,156,152,150,151,152,156
+Cities and Villages,Adams County,Roseland,yes,Roseland village,3142355,Adams County,261,262,262,258,260,258
+Cities and Villages,Antelope County,Royal,yes,Royal village,3142495,Antelope County,56,55,55,55,55,55
+Cities and Villages,Richardson County,Rulo,yes,Rulo village,3142670,Richardson County,146,145,143,142,146,145
+Cities and Villages,Sheridan County,Rushville,yes,Rushville city,3142775,Sheridan County,818,815,800,788,787,767
+Cities and Villages,Nuckolls County,Ruskin,yes,Ruskin village,3142810,Nuckolls County,108,107,107,108,108,108
+Cities and Villages,Richardson County,Salem,yes,Salem village,3143370,Richardson County,84,83,83,82,81,80
+Cities and Villages,Knox County,Santee,no,Santee village,3143475,Knox County,422,423,425,428,430,429
+Cities and Villages,Custer County,Sargent,yes,Sargent city,3143685,Custer County,492,491,487,489,484,480
+Cities and Villages,Clay County,Saronville,yes,Saronville village,3143755,Clay County,37,37,37,37,37,37
+Cities and Villages,Colfax County,Schuyler,yes,Schuyler city,3144035,Colfax County,6521,6480,6560,6620,6758,6800
+Cities and Villages,Greeley County,Scotia,yes,Scotia village,3144070,Greeley County,297,296,299,295,290,284
+Cities and Villages,Scotts Bluff County,Scottsbluff,yes,Scottsbluff city,3144245,Scotts Bluff County,14438,14420,14372,14329,14305,14259
+Cities and Villages,Dodge County,Scribner,yes,Scribner city,3144280,Dodge County,842,823,819,817,817,814
+Cities and Villages,Seward County,Seward,yes,Seward city,3144420,Seward County,7699,7636,7636,7688,7807,7892
+Cities and Villages,Polk County,Shelby,yes,Shelby village,3144595,Polk County,718,719,733,732,743,739
+Cities and Villages,Buffalo County,Shelton,yes,Shelton village,3144700,Buffalo County; Hall County,1042,1047,1042,1048,1046,1042
+Cities and Villages,Fillmore County,Shickley,yes,Shickley village,3145085,Fillmore County,348,346,343,346,341,340
+Cities and Villages,Wayne County,Sholes,yes,Sholes village,3145190,Wayne County,17,17,17,17,17,17
+Cities and Villages,Richardson County,Shubert,yes,Shubert village,3145225,Richardson County,162,160,159,158,156,152
+Cities and Villages,Cheyenne County,Sidney,yes,Sidney city,3145295,Cheyenne County,6412,6418,6415,6425,6440,6432
+Cities and Villages,Merrick County,Silver Creek,yes,Silver Creek village,3145400,Merrick County,317,317,318,319,322,323
+Cities and Villages,Gosper County,Smithfield,yes,Smithfield village,3145575,Gosper County,60,59,59,59,60,59
+Cities and Villages,Dodge County,Snyder,yes,Snyder village,3145610,Dodge County,253,248,247,244,244,244
+Cities and Villages,Cass County,South Bend,yes,South Bend village,3145680,Cass County,90,91,92,94,94,94
+Cities and Villages,Dakota County,South Sioux City,yes,South Sioux City city,3146030,Dakota County,14027,13854,13834,13884,14012,14158
+Cities and Villages,Greeley County,Spalding,yes,Spalding village,3146135,Greeley County,407,413,431,426,419,411
+Cities and Villages,Boyd County,Spencer,yes,Spencer village,3146275,Boyd County,403,396,386,388,380,371
+Cities and Villages,Lancaster County,Sprague,yes,Sprague village,3146380,Lancaster County,137,136,136,135,134,134
+Cities and Villages,Sarpy County,Springfield,yes,Springfield city,3146520,Sarpy County,1511,1513,1505,1516,1529,1529
+Cities and Villages,Keya Paha County,Springview,yes,Springview village,3146625,Keya Paha County,232,243,244,245,245,241
+Cities and Villages,Boone County,St Edward,yes,St. Edward city,3143055,Boone County,719,714,716,715,718,714
+Cities and Villages,Cedar County,St Helena,yes,St. Helena village,3143090,Cedar County,88,87,87,87,87,87
+Cities and Villages,Howard County,St Paul,yes,St. Paul city,3143265,Howard County,2423,2430,2436,2436,2427,2416
+Cities and Villages,Harlan County,Stamford,yes,Stamford village,3146695,Harlan County,159,160,155,156,154,153
+Cities and Villages,Stanton County,Stanton,yes,Stanton city,3146800,Stanton County,1519,1515,1499,1525,1514,1506
+Cities and Villages,Seward County,Staplehurst,yes,Staplehurst village,3146835,Seward County,237,236,234,230,230,229
+Cities and Villages,Logan County,Stapleton,yes,Stapleton village,3146870,Logan County,269,259,259,248,259,252
+Cities and Villages,Jefferson County,Steele City,yes,Steele City village,3147010,Jefferson County,52,51,51,51,51,51
+Cities and Villages,Pawnee County,Steinauer,yes,Steinauer village,3147080,Pawnee County,58,58,58,57,57,57
+Cities and Villages,Richardson County,Stella,yes,Stella village,3147115,Richardson County,149,147,146,144,141,140
+Cities and Villages,Johnson County,Sterling,yes,Sterling village,3147150,Johnson County,482,483,480,472,481,481
+Cities and Villages,Hamilton County,Stockham,yes,Stockham village,3147220,Hamilton County,33,33,33,33,35,34
+Cities and Villages,Frontier County,Stockville,yes,Stockville village,3147290,Frontier County,22,22,23,23,22,23
+Cities and Villages,Fillmore County,Strang,yes,Strang village,3147360,Fillmore County,34,34,33,34,33,33
+Cities and Villages,Hitchcock County,Stratton,yes,Stratton village,3147395,Hitchcock County,319,317,320,312,306,304
+Cities and Villages,Polk County,Stromsburg,yes,Stromsburg city,3147465,Polk County,1144,1138,1156,1147,1163,1159
+Cities and Villages,Holt County,Stuart,yes,Stuart village,3147500,Holt County,487,485,491,503,502,506
+Cities and Villages,Dawson County,Sumner,yes,Sumner village,3147675,Dawson County,252,249,248,250,245,244
+Cities and Villages,Nuckolls County,Superior,yes,Superior city,3147815,Nuckolls County,1808,1796,1801,1812,1819,1821
+Cities and Villages,Butler County,Surprise,yes,Surprise village,3147850,Butler County,39,39,39,40,40,40
+Cities and Villages,Lincoln County,Sutherland,yes,Sutherland village,3147920,Lincoln County,1299,1277,1251,1235,1227,1225
+Cities and Villages,Clay County,Sutton,yes,Sutton city,3147955,Clay County,1449,1433,1440,1458,1443,1466
+Cities and Villages,Saline County,Swanton,yes,Swanton village,3148060,Saline County,78,76,77,77,78,78
+Cities and Villages,Otoe County,Syracuse,yes,Syracuse city,3148235,Otoe County,1943,1939,1963,1990,2000,2006
+Cities and Villages,Pawnee County,Table Rock,yes,Table Rock village,3148270,Pawnee County,234,235,235,232,234,234
+Cities and Villages,Otoe County,Talmage,yes,Talmage village,3148305,Otoe County,201,202,204,206,206,206
+Cities and Villages,Platte County,Tarnov,yes,Tarnov village,3148410,Platte County,47,46,47,47,48,47
+Cities and Villages,Loup County,Taylor,yes,Taylor village,3148445,Loup County,140,140,139,136,136,132
+Cities and Villages,Johnson County,Tecumseh,yes,Tecumseh city,3148480,Johnson County,1722,1729,1709,1688,1691,1695
+Cities and Villages,Burt County,Tekamah,yes,Tekamah city,3148515,Burt County,1708,1706,1722,1706,1717,1705
+Cities and Villages,Scotts Bluff County,Terrytown,yes,Terrytown city,3148585,Scotts Bluff County,1058,1052,1048,1047,1044,1040
+Cities and Villages,York County,Thayer,yes,Thayer village,3148690,York County,49,51,51,51,51,52
+Cities and Villages,Thomas County,Thedford,yes,Thedford village,3148760,Thomas County,210,212,209,212,203,200
+Cities and Villages,Thurston County,Thurston,yes,Thurston village,3148900,Thurston County,117,114,112,114,115,118
+Cities and Villages,Madison County,Tilden,yes,Tilden city,3148935,Madison County; Antelope County,990,977,986,991,988,982
+Cities and Villages,Saline County,Tobias,yes,Tobias village,3149005,Saline County,117,115,116,117,116,115
+Cities and Villages,Hitchcock County,Trenton,yes,Trenton village,3149145,Hitchcock County,516,512,515,503,468,465
+Cities and Villages,Clay County,Trumbull,yes,Trumbull village,3149285,Clay County; Adams County,197,196,198,200,199,200
+Cities and Villages,Dodge County,Uehling,yes,Uehling village,3149425,Dodge County,237,232,231,227,227,227
+Cities and Villages,Butler County,Ulysses,yes,Ulysses village,3149460,Butler County,189,191,189,190,190,190
+Cities and Villages,Otoe County,Unadilla,yes,Unadilla village,3149530,Otoe County,294,296,299,302,304,305
+Cities and Villages,Cass County,Union,yes,Union village,3149635,Cass County,195,199,197,200,198,200
+Cities and Villages,Franklin County,Upland,yes,Upland village,3149880,Franklin County,126,125,123,123,123,121
+Cities and Villages,Seward County,Utica,yes,Utica village,3149915,Seward County,837,831,827,832,833,831
+Cities and Villages,Cherry County,Valentine,yes,Valentine city,3149950,Cherry County,2629,2613,2621,2644,2650,2635
+Cities and Villages,Douglas County,Valley,yes,Valley city,3150020,Douglas County,3047,3087,3153,3262,3339,3412
+Cities and Villages,Saunders County,Valparaiso,yes,Valparaiso village,3150125,Saunders County,599,601,601,605,602,608
+Cities and Villages,Perkins County,Venango,yes,Venango village,3150230,Perkins County,155,153,153,152,149,151
+Cities and Villages,Knox County,Verdel,yes,Verdel village,3150335,Knox County,40,40,40,41,41,41
+Cities and Villages,Knox County,Verdigre,yes,Verdigre village,3150370,Knox County,546,549,534,541,538,532
+Cities and Villages,Richardson County,Verdon,yes,Verdon village,3150510,Richardson County,163,162,159,158,156,156
+Cities and Villages,Gage County,Virginia,yes,Virginia village,3150790,Gage County,72,72,71,71,71,71
+Cities and Villages,York County,Waco,yes,Waco village,3150895,York County,294,298,299,309,309,312
+Cities and Villages,Saunders County,Wahoo,yes,Wahoo city,3150965,Saunders County,4819,4892,4936,4986,4974,5023
+Cities and Villages,Dixon County,Wakefield,yes,Wakefield city,3151070,Dixon County; Wayne County,1523,1525,1529,1521,1523,1527
+Cities and Villages,Lincoln County,Wallace,yes,Wallace village,3151175,Lincoln County,317,313,307,304,299,299
+Cities and Villages,Thurston County,Walthill,yes,Walthill village,3151245,Thurston County,702,691,677,686,697,713
+Cities and Villages,Washington County,Washington,yes,Washington village,3151595,Washington County,129,129,131,130,132,131
+Cities and Villages,Dixon County,Waterbury,yes,Waterbury village,3151630,Dixon County,72,72,71,72,72,72
+Cities and Villages,Douglas County,Waterloo,yes,Waterloo village,3151665,Douglas County,938,929,922,920,923,917
+Cities and Villages,Chase County,Wauneta,yes,Wauneta village,3151700,Chase County,550,539,531,523,522,515
+Cities and Villages,Knox County,Wausa,yes,Wausa village,3151735,Knox County,587,588,580,579,583,579
+Cities and Villages,Lancaster County,Waverly,yes,Waverly city,3151770,Lancaster County,4291,4396,4468,4475,4519,4533
+Cities and Villages,Wayne County,Wayne,yes,Wayne city,3151840,Wayne County,5978,6113,6171,6197,6245,6338
+Cities and Villages,Cass County,Weeping Water,yes,Weeping Water city,3152015,Cass County,1037,1052,1053,1060,1058,1061
+Cities and Villages,Lincoln County,Wellfleet,yes,Wellfleet village,3152085,Lincoln County,75,74,72,74,72,72
+Cities and Villages,Cuming County,West Point,yes,West Point city,3152575,Cuming County,3503,3479,3475,3460,3443,3411
+Cities and Villages,Saline County,Western,yes,Western village,3152295,Saline County,229,227,228,227,230,229
+Cities and Villages,Saunders County,Weston,yes,Weston village,3152540,Saunders County,250,252,252,251,248,250
+Cities and Villages,Dawes County,Whitney,yes,Whitney village,3152925,Dawes County,61,61,61,60,58,57
+Cities and Villages,Saline County,Wilber,yes,Wilber city,3152960,Saline County,1970,1945,1953,1965,1988,1978
+Cities and Villages,Kearney County,Wilcox,yes,Wilcox village,3152995,Kearney County,330,328,327,326,326,327
+Cities and Villages,Furnas County,Wilsonville,yes,Wilsonville village,3153240,Furnas County,75,74,74,74,73,73
+Cities and Villages,Thurston County,Winnebago,yes,Winnebago village,3153275,Thurston County,914,890,874,877,886,909
+Cities and Villages,Knox County,Winnetoon,yes,Winnetoon village,3153345,Knox County,53,53,52,52,54,53
+Cities and Villages,Wayne County,Winside,yes,Winside village,3153380,Wayne County,377,380,379,375,366,367
+Cities and Villages,Dodge County,Winslow,no,Winslow village,3153415,Dodge County,21,21,20,20,20,20
+Cities and Villages,Cuming County,Wisner,yes,Wisner city,3153450,Cuming County,1240,1250,1245,1232,1230,1224
+Cities and Villages,Greeley County,Wolbach,yes,Wolbach village,3153520,Greeley County,231,231,238,234,229,237
+Cities and Villages,Cherry County,Wood Lake,yes,Wood Lake village,3153555,Cherry County,49,49,49,49,51,50
+Cities and Villages,Hall County,Wood River,yes,Wood River city,3153660,Hall County,1178,1161,1167,1177,1180,1169
+Cities and Villages,Gage County,Wymore,yes,Wymore city,3153835,Gage County,1372,1367,1346,1347,1345,1341
+Cities and Villages,Cedar County,Wynot,yes,Wynot village,3153905,Cedar County,218,217,219,216,220,221
+Cities and Villages,York County,York,yes,York city,3154045,York County,8054,8121,8152,8204,8215,8284
+Cities and Villages,Saunders County,Yutan,yes,Yutan city,3154115,Saunders County,1355,1388,1407,1423,1446,1451
