@@ -6,7 +6,7 @@ Budgets for Nebraska's counties, cities, schools, fire districts and other local
 
 ## Before you publish
 
-- **Most records have not been checked.** Of 63,945 records, about 2,500 have had their valuation checked against the filing, mostly counties since 2014–15, and SIDs, fire districts, townships, airports, agricultural societies and cemetery districts in 2025–26. (The `valuation_check` column does not yet reflect those 2025–26 checks.) For 2024–25 and 2025–26, valuations and property taxes were also compared with Department of Revenue figures wherever a government could be matched. Resources and spending were compared with the filings only for cities, villages, counties, school districts, the 47 statewide districts, five Omaha and Lincoln agencies, sanitary and improvement districts (SIDs), fire districts, townships, airport authorities, county agricultural societies and cemetery districts, in 2025–26. Debt was too, except for cities, villages and counties. Everything else, including most other debt figures, is unchecked. Open the PDF in `report_link` before you publish a number.
+- **Most records have not been checked.** Of 63,945 records, about 2,500 have had their valuation checked against the filing, mostly counties since 2014–15, and SIDs, fire districts, townships, airports, agricultural societies, cemetery districts and other special districts in 2025–26. (The `valuation_check` column does not yet reflect those 2025–26 checks.) For 2024–25 and 2025–26, valuations and property taxes were also compared with Department of Revenue figures wherever a government could be matched. Resources and spending were compared with the filings only for cities, villages, counties, school districts, the 47 statewide districts, five Omaha and Lincoln agencies, sanitary and improvement districts (SIDs), fire districts, townships, airport authorities, county agricultural societies, cemetery districts and 76 other special districts (hospital districts, public health departments, historical societies, redevelopment authorities, and road, drainage and similar districts), in 2025–26. Debt was too, except for cities, villages and counties. Everything else, including most other debt figures, is unchecked. Open the PDF in `report_link` before you publish a number.
 - **Don't use Omaha-area school property taxes for 2009–10 through 2016–17.** The state's data leaves out the Learning Community's common levy for 11 districts in Douglas and Sarpy counties. Omaha Public Schools appears to drop from $226 million to $49 million, then rebound to $264 million. Statewide school and property tax trends that cross those years are wrong too.
 - **Property tax is the amount requested, not the amount levied.** The two are usually close, but not always.
 - **Zero or blank does not always mean $0.** It can mean the government filed no figures or the state's record is incomplete.
@@ -16,6 +16,9 @@ Budgets for Nebraska's counties, cities, schools, fire districts and other local
 - **Township, airport and agricultural society debt also counts bonds only.** In 2025–26, 78 of them report no bond debt but budget debt payments. The largest are the Antelope County Agricultural Society ($1,000,000), the Lancaster County Agricultural Society ($660,674) and the Cozad Airport Authority ($606,000).
 - **Not every township or airport is here.** Places with no 2025–26 record include 15 Harlan County townships that levied no tax and the Omaha, Beatrice, Crete, Gothenburg and Sargent airports.
 - **Three cemetery districts have tax rates above the usual legal limit for cemetery upkeep** in 2025–26, by our calculation: Bayard, Morning View and Tekamah. State law lets a county board or voters allow more, so ask before calling it a violation.
+- **Public health departments' forms have no line for property tax, taxable value or debt.** A $0 or blank there does not mean the department reported none.
+- **Hospital and other special district debt counts bonds only.** In 2025–26, 12 of them report no bond debt but budget debt payments. The largest are the Community Memorial ($1,894,644), Pender Community ($1,498,400) and Gothenburg ($1,368,049) hospital districts and the Hastings redevelopment authority ($1,204,968).
+- **Don't treat Bell Creek Drainage District's figures as property tax.** Its 2024–25 form says the charge is a special assessment, and its "taxable value" of 1,211 since 2023–24 counts units of benefit, not dollars.
 - **A flag is a lead, not an error**, and a record with no flag has not necessarily been verified.
 
 [validation/README.md](validation/README.md) explains what was checked, what was found and what is left to do.
@@ -24,7 +27,7 @@ Budgets for Nebraska's counties, cities, schools, fire districts and other local
 
 | File | What it is |
 |---|---|
-| `nebraska_budgets_checked.csv` | The data with 142 documented corrections and four checking columns |
+| `nebraska_budgets_checked.csv` | The data with 190 documented corrections and four checking columns |
 | `nebraska_budgets_all.csv` | The state's data as downloaded, reshaped but never corrected |
 | `validation/` | Corrections with evidence, flags, coverage by county, and comparisons with the Department of Revenue |
 | `city_detail/` | Income, spending and debt detail read from the 2025–26 filings of every city and village |
@@ -32,7 +35,7 @@ Budgets for Nebraska's counties, cities, schools, fire districts and other local
 | `school_detail/` | Spending by fund for 244 school districts and the Learning Community, special education's share, and spending by purpose for the 28 whose filings were found to list it |
 | `school_income/` | Where 244 school districts get General Fund money: actual income by source for two years from the Department of Education, and state aid in the 2025–26 budgets |
 | `population/` | Census population estimates for every city, village and county, 2020 to 2025, for per-resident figures |
-| `district_counties/` | Which counties each natural resources district, community college, educational service unit, fire district and cemetery district taxes, from the Department of Revenue |
+| `district_counties/` | Which counties each natural resources district, community college, educational service unit, fire district, cemetery district and other special district taxes, from the Department of Revenue |
 | `sid_names/` | Subdivision names for the 160 Sarpy County SIDs that filed for 2025–26, from the county |
 | `enrollment/` | Students in 244 school districts by grade, 2001–02 to 2025–26, from the Department of Education, for per-student figures |
 | `raw/` | The state's yearly files. `raw/snapshots/` holds dated copies, including a partial 2026–27 not yet merged |

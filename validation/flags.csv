@@ -96,7 +96,6 @@ Cass County,Community Redevelopment Author,Louisville CRA,2007-2008,valuation,,5
 Cass County,Community Redevelopment Author,Louisville CRA,2008-2009,valuation,,28160570.0,zero_or_blank_between_values,high,
 Cass County,Community Redevelopment Author,Louisville CRA,2010-2011,valuation,1105830,54865917.5,spike_and_return,high,
 Cass County,Community Redevelopment Author,Louisville CRA,2012-2013,valuation,0.00,27811177.5,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2013/Louisville_CRA_B1213.pdf
-Cass County,Community Redevelopment Author,Louisville CRA,2015-2016,total_disbursements,0.00,75887.5,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2016/Louisville_CRA_B1516.pdf
 Cass County,Fire Districts,Nehawka Rural Fire District,2022-2023,valuation,34222096.00,324214956.5,spike_and_return,high,https://auditors.nebraska.gov/Budgets_Filed/2023/Nehawka_Rural_Fire_District_B2223.pdf
 Cass County,School Districts,Plattsmouth Community Schools,2012-2013,total_resources_available,150238711.00,25009555.0,spike_and_return,high,https://auditors.nebraska.gov/Budgets_Filed/2013/Plattsmouth_Community_Schools_Cass_SD_13-0001_B1213.pdf
 Cass County,School Districts,Weeping Water Public Schools,2013-2014,total_disbursements,15280197.00,9418307.0,spends_more_than_available,high,http://auditors.nebraska.gov/Budgets_Filed/2014/Weeping_Water_Public_Schools_District_13-0022_B1314.pdf
@@ -198,7 +197,6 @@ Dawes County,School Districts,Table Center Public School,2000-2001,total_propert
 Dawes County,School Districts,Table Center Public School,2005-2006,total_property_tax,0.00,22438.27,zero_or_blank_between_values,high,
 Dawson County,Airport Authorities,Cozad Airport Authority,2009-2010,valuation,,154690438.0,zero_or_blank_between_values,high,
 Dawson County,Health Care Facilities,Cozad Hospital District 2,2010-2011,valuation,,479057717.5,zero_or_blank_between_values,high,
-Dawson County,Health Care Facilities,Cozad Hospital District 2,2018-2019,valuation,0.00,881212818.5,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2019/Cozad_Hospital_District_2_B1819.pdf
 Dawson County,Fire Districts,Cozad Rural Fire District 7,2022-2023,total_property_tax,0.00,83252.55,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2023/Cozad_Rural_Fire_District_7_B2223.pdf
 Dawson County,Agricultural Societies,Dawson County Agricultural Society,2009-2010,valuation,,1693209218.5,zero_or_blank_between_values,high,
 Dawson County,Agricultural Societies,Dawson County Agricultural Society,2012-2013,valuation,0.00,2156454766.0,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2013/Dawson_County_Agricultural_Society_B1213.pdf
@@ -230,10 +228,8 @@ Dodge County,Townships,Cuming Township Dodge County,2023-2024,valuation,19785224
 Dodge County,Cities and Villages,Fremont,2014-2015,valuation,0.00,1331714801.0,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2014/Fremont_B1314.pdf
 Dodge County,Townships,Maple Township Dodge County,2009-2010,valuation,,67053296.0,zero_or_blank_between_values,high,
 Dodge County,School Districts,North Bend Central Public Schools,2013-2014,total_disbursements,19058359.00,13998999.0,spends_more_than_available,high,http://auditors.nebraska.gov/Budgets_Filed/2014/North_Bend_Central_Public_Schools_District_27-0595_B1314.pdf
-Dodge County,Water Districts,North Bend Drainage District,2018-2019,total_property_tax,0.00,30000.0,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2019/North_Bend_Drainage_District_B1819.pdf
 Dodge County,Water Districts,North Bend Drainage District,2021-2022,total_resources_available,714301.00,99302.5,spike_and_return,high,https://auditors.nebraska.gov/Budgets_Filed/2022/North_Bend_Drainage_District_B2122.pdf
 Dodge County,Water Districts,North Bend Drainage District,2021-2022,total_disbursements,704527.00,92500.0,spike_and_return,high,https://auditors.nebraska.gov/Budgets_Filed/2022/North_Bend_Drainage_District_B2122.pdf
-Dodge County,Water Districts,North Bend Drainage District,2022-2023,total_property_tax,0.00,31500.0,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2023/North_Bend_Drainage_District_B2223.pdf
 Dodge County,Townships,Pebble Township Dodge County,2021-2022,total_property_tax,169.18,103790.0,spike_and_return,high,https://auditors.nebraska.gov/Budgets_Filed/2022/Pebble_Township_Dodge_County_B2122.pdf
 Dodge County,Fire Districts,Uehling Fire District 6,2023-2024,total_disbursements,2963226.00,455125.0,spike_and_return,high,https://auditors.nebraska.gov/Budgets_Filed/2024/Uehling_Fire_District_6_B2324.pdf
 Dodge County,Fire Districts,Winslow Rural Fire District 7,2007-2008,total_disbursements,296000.00,49295.845,spike_and_return,high,
@@ -485,10 +481,8 @@ Knox County,Cities and Villages,Winnetoon,2004-2005,total_property_tax,0.00,4974
 Lancaster County,School Districts,Haines Branch Public School,2000-2001,total_property_tax,0.00,26992.0,zero_or_blank_between_values,high,
 Lancaster County,Fire Districts,Hallam Rural Fire Protection District,2005-2006,valuation,,79005384.5,zero_or_blank_between_values,high,
 Lancaster County,Fire Districts,Hallam Rural Fire Protection District,2010-2011,valuation,,130382828.0,zero_or_blank_between_values,high,
-Lancaster County,Miscellaneous Districts,Lancaster County Correctional Facility Joint Publi,2012-2013,valuation,0.00,19940612289.5,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2013/Lancaster_County_Correctional_Facility_Joint_Public_Agency_B1213.pdf
 Lancaster County,Miscellaneous Districts,Lancaster County Fairgrounds Joint Public Agency,2007-2008,total_resources_available,9619628.33,1360596.24,spike_and_return,high,
 Lancaster County,Miscellaneous Districts,Lancaster County Fairgrounds Joint Public Agency,2007-2008,total_disbursements,9039906.00,1328518.0,spike_and_return,high,
-Lancaster County,Miscellaneous Districts,Lancaster County Fairgrounds Joint Public Agency,2023-2024,valuation,4100922978.00,38360395601.0,spike_and_return,high,https://auditors.nebraska.gov/Budgets_Filed/2024/Lancaster_County_Fairgrounds_Joint_Public_Agency_B2324.pdf
 Lancaster County,School Districts,Middle Creek Public School,2001-2002,total_property_tax,0.00,27615.0,zero_or_blank_between_values,high,
 Lancaster County,School Districts,Rokeby Public School,2000-2001,total_property_tax,0.00,2544.0,zero_or_blank_between_values,high,
 Lancaster County,Cities and Villages,Waverly,2004-2005,total_resources_available,27408629.99,4846637.0,spike_and_return,high,
@@ -572,9 +566,6 @@ Morrill County,Fire Districts,Broadwater Rural Fire District 4,2004-2005,total_d
 Multiple Counties,Natural Resources Districts,Middle Republican NRD,2010-2011,total_property_tax,0.00,960808.0,zero_or_blank_between_values,high,
 Multiple Counties,Natural Resources Districts,Middle Republican NRD,2013-2014,total_resources_available,67066093.00,7696650.5,spike_and_return,high,https://auditors.nebraska.gov/Budgets_Filed/2014/Middle_Republican_NRD_B1314.pdf
 Multiple Counties,Natural Resources Districts,Middle Republican NRD,2013-2014,total_disbursements,66803093.00,7433650.5,spike_and_return,high,https://auditors.nebraska.gov/Budgets_Filed/2014/Middle_Republican_NRD_B1314.pdf
-Multiple Counties,Miscellaneous Districts,Twin Loups Reclamation District,2016-2017,valuation,0.00,530443088.5,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2017/Twin_Loups_Reclamation_District_B1617.pdf
-Multiple Counties,Miscellaneous Districts,Twin Loups Reclamation District,2017-2018,valuation,0.00,838177967.0,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2018/Twin_Loups_Reclamation_District_B1718.pdf
-Multiple Counties,Miscellaneous Districts,Twin Loups Reclamation District,2018-2019,valuation,0.00,818010682.5,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2019/Twin_Loups_Reclamation_District_B1819.pdf
 Multiple Counties,Natural Resources Districts,Upper Republican NRD,2010-2011,total_property_tax,0.00,1155786.16,zero_or_blank_between_values,high,
 Nance County,Townships,Beaver Township Nance County,2014-2015,total_property_tax,0.00,17638.0,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2015/Beaver_Township_Nance_County_B1415.pdf
 Nance County,Townships,Beaver Township Nance County,2015-2016,total_property_tax,0.00,10000.0,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2016/Beaver_Township_Nance_County_B1516.pdf
@@ -610,8 +601,6 @@ Nuckolls County,Fire Districts,Ruskin Rural Fire District,2022-2023,valuation,0.
 Nuckolls County,Airport Authorities,Superior Airport Authority,2010-2011,total_resources_available,2480856.00,224089.5,spike_and_return,high,
 Nuckolls County,Airport Authorities,Superior Airport Authority,2010-2011,total_disbursements,2477582.00,222018.0,spike_and_return,high,
 Otoe County,Health Care Facilities,Community Memorial Hospital District,2012-2013,valuation,0.00,836886244.5,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2013/Community_Memorial_Hospital_District_B1213.pdf
-Otoe County,Health Care Facilities,Community Memorial Hospital District,2018-2019,valuation,0.00,1244422236.0,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2019/Community_Memorial_Hospital_District_B1819.pdf
-Otoe County,Health Care Facilities,Community Memorial Hospital District,2022-2023,valuation,0.00,1420530858.5,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2023/Community_Memorial_Hospital_District_B2223.pdf
 Otoe County,Fire Districts,Dunbar Rural Fire District,2021-2022,valuation,0.00,151443497.0,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2022/Dunbar_Rural_Fire_District_B2122.pdf
 Otoe County,Cities and Villages,Lorton,2015-2016,valuation,0.00,921287.0,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2016/Lorton_B1516.pdf
 Otoe County,Cities and Villages,Lorton,2025-2026,total_resources_available,0.00,520554.205,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2026/Lorton_B2526.pdf
@@ -634,7 +623,6 @@ Pawnee County,Airport Authorities,Pawnee City Airport Authority,2003-2004,total_
 Pawnee County,Cities and Villages,Steinauer,2014-2015,valuation,0.00,1480630.0,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2015/Steinauer_B1415.pdf
 Pawnee County,Fire Districts,Table Rock Fire District,2020-2021,total_disbursements,129500.00,17750.0,spike_and_return,high,https://auditors.nebraska.gov/Budgets_Filed/2021/Table_Rock_Fire_District_B2021.pdf
 Perkins County,Fire Districts,Grant Suburban Fire Protection District,2005-2006,valuation,,130723279.0,zero_or_blank_between_values,high,
-Perkins County,Health Care Facilities,Perkins County Hospital District,2018-2019,valuation,0.00,1279254086.0,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2019/Perkins_County_Hospital_District_B1819.pdf
 Perkins County,School Districts,Perkins County Schools,2014-2015,total_property_tax,,6664902.57,parts_do_not_sum,high,https://auditors.nebraska.gov/Budgets_Filed/2015/Perkins_County_Schools_B1415.pdf
 Perkins County,School Districts,Perkins County Schools,2014-2015,total_property_tax,,6197675.27,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2015/Perkins_County_Schools_B1415.pdf
 Perkins County,Fire Districts,Venango Rural Fire District,2004-2005,total_disbursements,34847.23,33192.2,spends_more_than_available,high,
@@ -699,7 +687,6 @@ Rock County,Fire Districts,Newport Rural Fire District,2011-2012,total_disbursem
 Rock County,Fire Districts,Newport Rural Fire District,2012-2013,valuation,4990308.00,86431045.5,spike_and_return,high,https://auditors.nebraska.gov/Budgets_Filed/2013/Newport_Rural_Fire_District_B1213.pdf
 Rock County,Fire Districts,Newport Rural Fire District,2012-2013,total_disbursements,22948.59,213435.2,spike_and_return,high,https://auditors.nebraska.gov/Budgets_Filed/2013/Newport_Rural_Fire_District_B1213.pdf
 Saline County,Airport Authorities,Crete Airport Authority,2022-2023,total_property_tax,0.00,25137.5,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2023/Crete_Airport_Authority_B2223.pdf
-Saline County,Historical Societies,Saline County Historical Society,2017-2018,valuation,0.00,2307284913.5,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2018/Saline_County_Historical_Society_B1718.pdf
 Sarpy County,School Districts,Bellevue Public Schools,2009-2010,total_property_tax,2165588.10,,common_levy_missing,high,
 Sarpy County,School Districts,Bellevue Public Schools,2010-2011,total_property_tax,2412115.66,,common_levy_missing,high,
 Sarpy County,School Districts,Bellevue Public Schools,2011-2012,total_property_tax,2410504.10,,common_levy_missing,high,
@@ -753,7 +740,6 @@ Scotts Bluff County,Cemetery Districts,High Butte Cemetery District,2012-2013,to
 Scotts Bluff County,Cemetery Districts,High Butte Cemetery District,2013-2014,total_disbursements,1500.00,12150.0,spike_and_return,high,https://auditors.nebraska.gov/Budgets_Filed/2014/High_Butte_Cemetery_District_B1314.pdf
 Scotts Bluff County,Fire Districts,McGrew Rural Fire District,2009-2010,valuation,,20723540.5,zero_or_blank_between_values,high,
 Scotts Bluff County,Cities and Villages,Melbeta,2009-2010,total_disbursements,755147.00,92056.5,spike_and_return,high,
-Scotts Bluff County,Water Districts,Minatare Drainage District,2012-2013,valuation,0.00,31673869.5,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2013/Minatare_Drainage_District_B1213.pdf
 Scotts Bluff County,School Districts,Morrill Public Schools,2013-2014,total_disbursements,8510137.78,6575551.81,spends_more_than_available,high,https://auditors.nebraska.gov/Budgets_Filed/2014/Morrill_Public_Schools_B1314.pdf
 Scotts Bluff County,School Districts,Scottsbluff Public Schools,2013-2014,total_disbursements,59735188.00,54174214.0,spends_more_than_available,high,https://auditors.nebraska.gov/Budgets_Filed/2014/Scottsbluff_Public_Schools_B1314.pdf
 Scotts Bluff County,Fire Districts,Scottsbluff Rural Fire Protection District,2009-2010,valuation,,281015775.0,zero_or_blank_between_values,high,
@@ -789,16 +775,11 @@ Sheridan County,Airport Authorities,Rushville Airport Authority,2005-2006,total_
 Sheridan County,Airport Authorities,Rushville Airport Authority,2008-2009,total_resources_available,1555584.06,230927.44,spike_and_return,high,
 Sheridan County,Airport Authorities,Rushville Airport Authority,2008-2009,total_disbursements,1552623.65,208590.41,spike_and_return,high,
 Sheridan County,Agricultural Societies,Sheridan County Agricultural Society,2019-2020,valuation,0.00,1099055923.0,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2020/Sheridan_County_Agricultural_Society_B1920.pdf
-Sheridan County,Historical Societies,Sheridan County Historical Society,2016-2017,valuation,1024438.00,996966697.5,spike_and_return,high,https://auditors.nebraska.gov/Budgets_Filed/2017/Sheridan_County_Historical_Society_B1617.pdf
-Sheridan County,Historical Societies,Sheridan County Historical Society,2021-2022,valuation,0.00,1140864087.0,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2022/Sheridan_County_Historical_Society_B2122.pdf
 Sheridan County,Road Improvement Districts,Sheridan County Road Improvement District 43,2007-2008,total_property_tax,0.00,5512.0,zero_or_blank_between_values,high,
 Sheridan County,School Districts,Strasburger Public School,2003-2004,total_property_tax,0.00,30860.0,zero_or_blank_between_values,high,
 Sheridan County,School Districts,Strasburger Public School,2004-2005,total_property_tax,0.00,41201.0,zero_or_blank_between_values,high,
 Sioux County,Fire Districts,Harrison Rural Fire Protection District,2014-2015,valuation,0.00,203488390.5,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2015/Harrison_Rural_Fire_Protection_District_B1415.pdf
 Stanton County,School Districts,Duffy Public School,2001-2002,total_property_tax,0.00,17492.5,zero_or_blank_between_values,high,
-Thayer County,Miscellaneous Districts,Belvidere Community Building District,2017-2018,valuation,17933037.00,171337931.5,spike_and_return,high,https://auditors.nebraska.gov/Budgets_Filed/2018/Belvidere_Community_Building_District_B1718.pdf
-Thayer County,Miscellaneous Districts,Byron Community Building District,2020-2021,valuation,0.00,15588731.0,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2021/Byron_Community_Building_District_B2021.pdf
-Thayer County,Miscellaneous Districts,Byron Community Building District,2022-2023,valuation,0.00,144335830.0,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2023/Byron_Community_Building_District_B2223.pdf
 Thayer County,Miscellaneous Districts,Byron Community Building District,2025-2026,valuation,0.00,157883280.0,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2026/Byron_Community_Building_District_B2526.pdf
 Thomas County,School Districts,Thedford Public Schools,2013-2014,total_disbursements,5572307.00,3797437.0,spends_more_than_available,high,http://auditors.nebraska.gov/Budgets_Filed/2014/Thedford_Public_Schools_District_86-0001_B1314.pdf
 Thomas County,Airport Authorities,Thomas County Airport Authority,2015-2016,total_resources_available,45135.52,1003572.985,spike_and_return,high,https://auditors.nebraska.gov/Budgets_Filed/2016/Thomas_County_Airport_Authority_B1516.pdf
@@ -1085,9 +1066,6 @@ Knox County,Townships,Peoria Township Knox County,2021-2022,total_property_tax/v
 Lancaster County,Fire Districts,Hallam Rural Fire Protection District,2007-2008,total_disbursements,518777.64,99613.0,spike_and_return,review,
 Lancaster County,Agricultural Societies,Lancaster County Agricultural Society,2000-2001,total_property_tax/valuation,0.0073,0.0015,unusual_implied_levy,review,
 Lancaster County,Miscellaneous Districts,Lancaster County Correctional Facility Joint Publi,2009-2010,valuation,34387590490,18792877559.0,spike_and_return,review,
-Lancaster County,Miscellaneous Districts,Lancaster County Correctional Facility Joint Publi,2021-2022,valuation,32551521803.00,60010449502.0,spike_and_return,review,https://auditors.nebraska.gov/Budgets_Filed/2022/Lancaster_County_Correctional_Facility_Joint_Public_Agency_B2122.pdf
-Lancaster County,Miscellaneous Districts,Lancaster County Correctional Facility Joint Publi,2022-2023,valuation,66715846079.00,36926222390.5,spike_and_return,review,https://auditors.nebraska.gov/Budgets_Filed/2023/Lancaster_County_Correctional_Facility_Joint_Public_Agency_B2223.pdf
-Lancaster County,Miscellaneous Districts,Lancaster County Fairgrounds Joint Public Agency,2023-2024,total_property_tax/valuation,0.0169,0.0035,unusual_implied_levy,review,https://auditors.nebraska.gov/Budgets_Filed/2024/Lancaster_County_Fairgrounds_Joint_Public_Agency_B2324.pdf
 Lancaster County,Sanitary Improvement Districts,Lancaster County SID 5,2011-2012,total_property_tax,0.00,18768.0,zero_or_blank_between_values,review,
 Lancaster County,Cities and Villages,Raymond,2000-2001,total_property_tax/valuation,0.1608,0.0241,unusual_implied_levy,review,
 Lancaster County,Cities and Villages,Raymond,2001-2002,total_property_tax/valuation,0.1683,0.0241,unusual_implied_levy,review,
@@ -1135,7 +1113,6 @@ Multiple Counties,Community Colleges,Metropolitan Community College,2024-2025,to
 Multiple Counties,Community Colleges,Metropolitan Community College,2025-2026,total_property_tax/valuation,0.02,0.085,unusual_implied_levy,review,https://auditors.nebraska.gov/Budgets_Filed/2026/Metropolitan_Community_College_B2526.pdf
 Multiple Counties,Community Colleges,Northeast Community College,2024-2025,total_property_tax/valuation,0.02,0.0911,unusual_implied_levy,review,https://auditors.nebraska.gov/Budgets_Filed/2025/Northeast_Community_College_B2425.pdf
 Multiple Counties,Community Colleges,Northeast Community College,2025-2026,total_property_tax/valuation,0.02,0.0911,unusual_implied_levy,review,https://auditors.nebraska.gov/Budgets_Filed/2026/Northeast_Community_College_B2526.pdf
-Multiple Counties,Miscellaneous Districts,Twin Loups Reclamation District,2019-2020,total_property_tax/valuation,0.0028,0.0126,unusual_implied_levy,review,https://auditors.nebraska.gov/Budgets_Filed/2020/Twin_Loups_Reclamation_District_B1920.pdf
 Multiple Counties,Community Colleges,Western Community College,2024-2025,total_property_tax/valuation,0.0211,0.1004,unusual_implied_levy,review,https://auditors.nebraska.gov/Budgets_Filed/2025/Western_Community_College_B2425.pdf
 Multiple Counties,Community Colleges,Western Community College,2025-2026,total_property_tax/valuation,0.021,0.1004,unusual_implied_levy,review,https://auditors.nebraska.gov/Budgets_Filed/2026/Western_Community_College_B2526.pdf
 Nance County,Townships,Beaver Township Nance County,2022-2023,total_property_tax/valuation,1.8414,0.0262,unusual_implied_levy,review,https://auditors.nebraska.gov/Budgets_Filed/2023/Beaver_Township_Nance_County_B2223.pdf
@@ -1240,11 +1217,9 @@ Seward County,Cemetery Districts,J Precinct Mt Pleasant Cemetery District,2003-2
 Seward County,Airport Authorities,Seward Airport Authority,2025-2026,total_disbursements,549750.00,4510547.0,newest_year_jump,review,https://auditors.nebraska.gov/Budgets_Filed/2026/Seward_Airport_Authority_B2526.pdf
 Sheridan County,Fire Districts,Gordon Rural Fire District,2005-2006,valuation,80602731,201177907.5,spike_and_return,review,
 Sheridan County,Fire Districts,Gordon Rural Fire District,2013-2014,valuation,178534765.00,315959718.5,spike_and_return,review,https://auditors.nebraska.gov/Budgets_Filed/2014/Gordon_Rural_Fire_District_B1314.pdf
-Sheridan County,Historical Societies,Sheridan County Historical Society,2016-2017,total_property_tax/valuation,0.6374,0.0011,unusual_implied_levy,review,https://auditors.nebraska.gov/Budgets_Filed/2017/Sheridan_County_Historical_Society_B1617.pdf
 Sheridan County,Historical Societies,Sheridan County Historical Society,2024-2025,total_disbursements,625000.00,85102.5,spike_and_return,review,https://auditors.nebraska.gov/Budgets_Filed/2025/Sheridan_County_Historical_Society_B2425.pdf
 Sioux County,School Districts,Curly Public School,2005-2006,total_property_tax,879.98,15877.16,newest_year_jump,review,
 Stanton County,School Districts,Duffy Public School,2005-2006,total_property_tax,2394.71,22646.22,newest_year_jump,review,
-Thayer County,Miscellaneous Districts,Belvidere Community Building District,2017-2018,total_property_tax/valuation,0.0245,0.0036,unusual_implied_levy,review,https://auditors.nebraska.gov/Budgets_Filed/2018/Belvidere_Community_Building_District_B1718.pdf
 Thayer County,Cemetery Districts,Chester Cemetery District,2021-2022,total_property_tax,4066.49,21000.0,spike_and_return,review,https://auditors.nebraska.gov/Budgets_Filed/2022/Chester_Cemetery_District_B2122.pdf
 Thayer County,Cemetery Districts,Chester Cemetery District,2021-2022,total_property_tax/valuation,0.0031,0.0168,unusual_implied_levy,review,https://auditors.nebraska.gov/Budgets_Filed/2022/Chester_Cemetery_District_B2122.pdf
 Thayer County,Fire Districts,Chester Rural Fire District 7,2002-2003,total_property_tax/valuation,0.131,0.025,unusual_implied_levy,review,
@@ -1259,8 +1234,6 @@ Thurston County,Cities and Villages,Walthill,2003-2004,total_property_tax/valuat
 Valley County,Fire Districts,Arcadia Rural Fire District 4,2013-2014,total_disbursements,1067946.00,194512.5,spike_and_return,review,https://auditors.nebraska.gov/Budgets_Filed/2014/Arcadia_Rural_Fire_District_4_B1314.pdf
 Valley County,Townships,North Loup Township Valley County,2002-2003,total_property_tax/valuation,0.0011,0.0183,unusual_implied_levy,review,
 Valley County,Fire Districts,Ord Rural Fire District 2,2014-2015,total_disbursements,1498529.00,338589.0,spike_and_return,review,https://auditors.nebraska.gov/Budgets_Filed/2015/Ord_Rural_Fire_District_2_B1415.pdf
-Washington County,Water Districts,Bell Creek Drainage District,2011-2012,total_property_tax/valuation,0.0015,101.9579,unusual_implied_levy,review,https://auditors.nebraska.gov/Budgets_Filed/Bell_Creek_Drainage_District_B1112.pdf
-Washington County,Water Districts,Bell Creek Drainage District,2020-2021,total_property_tax/valuation,2.8014,101.9579,unusual_implied_levy,review,https://auditors.nebraska.gov/Budgets_Filed/2021/Bell_Creek_Drainage_District_B2021.pdf
 Washington County,Townships,DeSoto Township 2 Washington County,2025-2026,total_property_tax/valuation,0.0021,0.013,unusual_implied_levy,review,https://auditors.nebraska.gov/Budgets_Filed/2026/DeSoto_Township_2_Washington_County_B2526.pdf
 Washington County,Fire Districts,Fort Calhoun Rural Fire District,2009-2010,total_disbursements,1373332.00,267684.5,spike_and_return,review,
 Washington County,Cemetery Districts,Herman Cemetery District,2010-2011,total_property_tax/valuation,0.08,0.0083,unusual_implied_levy,review,

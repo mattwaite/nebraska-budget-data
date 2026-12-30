@@ -20,8 +20,8 @@ are flagged `common_levy_missing`. The repeal took effect July 1, 2017
 records. Most were compared by software; 44 were read by eye. Three county budget
 totals were also checked. So were 69 filings from other governments for
 2024-25 and 2025-26, for valuation and property tax only, 363 sanitary and improvement
-districts, 408 fire districts, 447 townships, airports and agricultural societies, and 82 cemetery districts, for
-2025-26 (below). The `valuation_check` column does not reflect those last four checks.
+districts, 408 fire districts, 447 townships, airports and agricultural societies, 82 cemetery districts, and 56 other special districts, for
+2025-26 (below). The `valuation_check` column does not reflect those last five checks.
 
 **Against the Department of Revenue:** an independent source, built from what
 county officials certify as levied.
@@ -372,12 +372,69 @@ auditor's data. The Department of Revenue lists all four with no tax.
 **How it was read.** Claude, an AI model, looked at the cover and totals page of every 2025-26 filing. No person
 has checked them.
 
+## Hospital, public health and other special district filings
+
+These are the last kinds of local government in the state's data: health care facilities, historical societies,
+redevelopment authorities, road improvement districts, water districts and miscellaneous districts. All 139
+filings for 2025-26 were opened, and `special_filings_2025_check.csv` lists them. (The five Omaha and Lincoln
+agencies have their own file.)
+
+- **76 filed budgets.** 56 of them request $6,087,862 in property tax. Six report $17.2 million in bond debt,
+  counting future interest.
+- **63 filed one-page waivers.**
+- **74 budgets match the state's data, and two were corrected.** The Gage County Historical Society's budget is
+  $884,470, not $688,270. Gothenburg Hospital District's resources were 20 cents off.
+- **Four forms leave taxable value blank:** Byron Community Building District, Central City CRA, and the Cotterell
+  and North Bend drainage districts. Byron is the only one of them that requests property tax.
+- **Health departments' forms** have no line for property tax, taxable value or debt.
+
+**Older years.** Filings were opened where a figure was zero or far out of line with the years around it.
+Smaller errors would not have been caught. That led to corrections for 36 district-years:
+
+| What was wrong | Districts |
+|---|---|
+| Lincoln counted twice in the taxable value | Lancaster County's jail agency (8 years) |
+| State recorded 0, form or attached certificates have the figure | Twin Loups (2 years), Saline and Sheridan County historical societies; Lancaster fairgrounds debt, 2017-18 |
+| Dropped digits | Belvidere, Lancaster fairgrounds, and Sheridan County Historical Society |
+| Blank on the form, figure is in an attached county document | Byron (2), Community Memorial Hospital (2), Cozad and Perkins County hospitals, Lancaster County's jail agency, Minatare and Twin Loups |
+| Only one of two counties recorded | Byron (3) |
+| Every county counted twice | Twin Loups, 2019-20 |
+| Special assessment recorded as property tax or taxable value | North Bend (3) and Cotterell (2) drainage districts |
+| Another place's taxable value | Bell Creek Drainage District, 2011-12: exactly Bell Creek Township's. Set to blank |
+| Debt recorded as property tax | Louisville CRA, 2015-16 |
+
+**Unresolved.** Oxford CRA's 2013-14 to 2015-16 taxable values, and Byron's 2018-19 property tax ($4,212.60 on the
+cover, $4,130 in the hearing notice; the state has $4,130). `reviewed.csv` marks them `unresolved`, and the state's figures stand.
+
+**Questions the filings raise.**
+
+- Bell Creek Drainage District's $1,253.02 may not be a property tax, and may not have been charged. Its 2024-25 form
+  says the amount is "actually a special assessment - NOT a property tax levy" (page 2). A letter with that filing
+  says the assessor certifies no value because the district uses units of benefit (page 14), which explains the 1,211
+  on the taxable value line. The board voted in July 2025 for no levy in 2026 (2025-26 filing, page 10), but the form
+  still lists the amount. The state copied the forms correctly, so the figures stand. The Department of Revenue's
+  list doesn't include the district.
+- Gordon Memorial Hospital District's 2013-14 form leaves taxable value blank, but the state has $209,798,340. We
+  don't know where that came from.
+- Banner County Historical Society's rate is 0.302 cents per $100, by our calculation. The
+  [usual limit](https://nebraskalegislature.gov/laws/statutes.php?statute=23-355.01) is 0.3 cents, though the county
+  board or voters can allow more.
+- Callaway Hospital District's property tax fell from $311,100 to $40,800, all of it tax for bonds ($270,300 to $0).
+  The district still reports $440,000 in bond principal.
+- Twelve places report no bond debt but budget debt payments. The form doesn't say how much they owe.
+
+**Not here:** the Department of Revenue lists a Grand Island and Hall County redevelopment authority with
+$799,609 in property tax. The auditor's data has no record of it.
+
+**How it was read.** Claude, an AI model, and software read the filings. The `read_by_eye` column lists the figures
+the model read from page images. No person has checked them.
+
 ## Files
 
 | File | What it is |
 |---|---|
 | `corrections.csv` | Hand-verified fixes with PDF page. The script stops if the state's value has changed since |
-| `reviewed.csv` | Older filings read by eye: dataset value, filing value, page, outcome |
+| `reviewed.csv` | Older filings read by eye: dataset value, filing value, page, outcome. `unresolved` means the filing doesn't settle it |
 | `revenue_comparison.csv` | Every government in either source, tax years 2024 and 2025, with a `finding` |
 | `revenue_county_valuations.csv` | County valuations in both sources, 2015 on |
 | `revenue_statewide_taxes.csv` | Statewide property tax by type in both sources, 2015 on |
@@ -387,6 +444,7 @@ has checked them.
 | `sid_filings_2025_check.csv` | Every 2025-26 filing from the 370 sanitary and improvement districts: five figures in both sources, with pages, notes and link |
 | `fire_filings_2025_check.csv` | Every 2025-26 filing from the 410 fire districts: five figures in both sources, with pages, notes and link |
 | `cemetery_filings_2025_check.csv` | Every 2025-26 filing from 84 cemetery districts, in the same layout |
+| `special_filings_2025_check.csv` | Every 2025-26 filing from 76 hospital, public health, historical, redevelopment, road, drainage and other special districts, plus 63 waivers, in the same layout as townships |
 | `township_airport_fair_filings_2025_check.csv` | Every 2025-26 filing from 330 townships, 48 airports and 82 agricultural societies: five figures in both sources, budgeted debt payments, pages, notes and link |
 | `agency_filings_2025_check.csv` | The 2025-26 filings from five Omaha and Lincoln agencies: five figures in both sources, with notes and link |
 | `flags.csv` | Suspicious values to check, with the PDF link where there is one |
@@ -403,13 +461,13 @@ The downloaded data in `raw/` and `nebraska_budgets_all.csv` is never edited.
 ## Reading the results
 
 - **A flag is a lead, not an error.** Governments do have unusual years.
-- **No flag does not mean verified.** Run `--backtest`: the rules catch 20 of the
-  51 corrected values: 20 of the first 35, and none of the 16 city and county totals
-  added later. Small errors, and plausible large ones, only show up against the filing
+- **No flag does not mean verified.** Run `--backtest`: the rules catch 77 of the
+  190 corrected values. That overstates them, because many older errors were found by
+  following a flag. Small errors, and plausible large ones, only show up against the filing
   or another outside source. The county threshold was set with these errors in
   hand, so this is not an independent test, and it says nothing about other types.
-- **Zeros and blanks between real values** are the largest group: 562 high-severity
-  flags, 309 of them valuations. Blank valuations concentrate in 2007-08 through
+- **Zeros and blanks between real values** are the largest group: 527 high-severity
+  flags, 278 of them valuations. Blank valuations concentrate in 2007-08 through
   2010-11, which may be a gap in the state's export, not separate errors.
 - **`no_data` is not $0.** Every amount is zero or blank. These jump from about one
   a year to 74 or more a year starting in 2012-13. All 16
