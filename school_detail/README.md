@@ -18,7 +18,8 @@ actual or estimated, and the 2025-26 budget.
   software could not identify. A badly scanned one could still have been missed.
 
 Three districts left earlier years blank: Exeter-Milligan-Friend (2023-24 and 2024-25),
-Lawrence-Nelson (2023-24) and Sandy Creek (2023-24).
+Lawrence-Nelson (2023-24) and Sandy Creek (2023-24). The first merged from two districts for
+2025-26; the other two reported as one unified district until 2024.
 
 ## How accuracy was checked
 

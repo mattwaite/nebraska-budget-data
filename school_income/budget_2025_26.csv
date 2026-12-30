@@ -1,0 +1,245 @@
+county_name,subdivision_name,state_district_id,budget_year,property_tax,state_aid,motor_vehicle_taxes,official_state_aid_to_be_paid,official_state_aid_calculated,state_aid_matches_official,entered_by_claude,pdf_page,report_link
+Adams County,Adams Central Public Schools,01-0090-000,2025-2026,13365570.0,2307798,1150000,2307798,2295754,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Adams_Central_Public_Schools_B2526.pdf
+Adams County,Hastings Public Schools,01-0018-000,2025-2026,18620437.0,21665471,1700000,21665471,21583946,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Hastings_Public_Schools_B2526.pdf
+Adams County,Kenesaw Public Schools,01-0003-000,2025-2026,4103742.0,579558,197500,579558,584987,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Kenesaw_Public_Schools_B2526.pdf
+Adams County,Silver Lake Public Schools,01-0123-000,2025-2026,4085664.0,363127,155000,363127,352159,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Silver_Lake_Public_Schools_B2526.pdf
+Antelope County,Elgin Public Schools,02-0018-000,2025-2026,3591781.0,473712,180000,473712,474566,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Elgin_Public_Schools_B2526.pdf
+Antelope County,Neligh Oakdale Schools,02-0009-000,2025-2026,4416231.0,544276,210000,544276,543402,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Neligh_Oakdale_Schools_B2526.pdf
+Antelope County,Summerland Public Schools,02-0115-000,2025-2026,5950081.0,693949,300000,693949,697964,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Summerland_Public_Schools_B2526.pdf
+Arthur County,Arthur County Schools,03-0500-000,2025-2026,2375003.0,522994,30000,520817,522994,matches calculated aid,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Arthur_County_Schools_B2526.pdf
+Banner County,Banner County Public Schools,04-0001-000,2025-2026,3040545.0,494096,87500,494096,488502,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Banner_County_Public_Schools_B2526.pdf
+Blaine County,Sandhills Public Schools,05-0071-000,2025-2026,2870238.0,138954,56100,138954,138502,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Sandhills_Public_Schools_B2526.pdf
+Boone County,Boone Central Schools,06-0001-000,2025-2026,6605000.0,1462548,530000,1462548,1442949,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Boone_Central_Schools_B2526.pdf
+Boone County,Riverside School District 75,06-0075-000,2025-2026,4849800.0,376906,192000,376906,376399,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Riverside_School_District_75_B2526.pdf
+Boone County,St Edward Public Schools,06-0017-000,2025-2026,3311948.0,254572,135000,254572,259873,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/St_Edward_Public_Schools_B2526.pdf
+Box Butte County,Alliance Public Schools,07-0006-000,2025-2026,11545333.0,1931161,800000,1931161,2080174,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Alliance_Public_Schools_B2526.pdf
+Box Butte County,Hemingford Public Schools,07-0010-000,2025-2026,6000000.0,1223985,165000,1223985,1219936,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Hemingford_Public_Schools_B2526.pdf
+Boyd County,Boyd County Public Schools,08-0051-000,2025-2026,4975200.0,470249,190000,470249,467468,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Boyd_County_Public_Schools_B2526.pdf
+Brown County,Ainsworth Community Schools,09-0010-000,2025-2026,5499640.0,603037,280000,603037,602056,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Ainsworth_Community_Schools_B2526.pdf
+Buffalo County,Amherst Public Schools,10-0119-000,2025-2026,3285000.0,1621720,125000,1621720,1620009,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Amherst_Public_Schools_B2526.pdf
+Buffalo County,Elm Creek Public Schools,10-0009-000,2025-2026,4675100.0,868725,150000,868725,842288,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Elm_Creek_Public_Schools_B2526.pdf
+Buffalo County,Gibbon Public Schools,10-0002-000,2025-2026,6782582.0,869361,300000,869361,884985,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Gibbon_Public_Schools_B2526.pdf
+Buffalo County,Kearney Public Schools,10-0007-000,2025-2026,44900000.0,9869846,3500000,9869846,9809483,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Kearney_Public_Schools_B2526.pdf
+Buffalo County,Pleasanton Public Schools,10-0105-000,2025-2026,4211419.0,638514,180000,638514,649375,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Pleasanton_Public_Schools_B2526.pdf
+Buffalo County,Ravenna Public Schools,10-0069-000,2025-2026,5777010.0,610226,250000,610226,612177,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Ravenna_Public_Schools_B2526.pdf
+Buffalo County,Shelton Public Schools,10-0019-000,2025-2026,4353500.0,413403,140000,413403,425930,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Shelton_Public_Schools_B2526.pdf
+Burt County,Lyons Decatur Northeast Public Schools,11-0020-000,2025-2026,4506500.0,442592,212000,442592,447238,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Lyons_Decatur_Northeast_Public_Schools_B2526.pdf
+Burt County,Oakland Craig Public Schools,11-0014-000,2025-2026,5230030.0,788087,218000,788087,786450,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Oakland_Craig_Public_Schools_B2526.pdf
+Burt County,Tekamah Herman Community School,11-0001-000,2025-2026,7467681.0,838220,430516,838220,842713,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Tekamah_Herman_Community_School_B2526.pdf
+Butler County,David City Public Schools,12-0056-000,2025-2026,10093615.0,1116929,586000,1116929,1129390,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/David_City_Public_Schools_B2526.pdf
+Butler County,East Butler Public Schools,12-0502-000,2025-2026,6542341.0,543718,275000,543718,533412,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/East_Butler_Public_Schools_B2526.pdf
+Cass County,Conestoga Public Schools,13-0056-000,2025-2026,8352136.0,1111893,600000,1111893,1116287,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Conestoga_Public_Schools_B2526.pdf
+Cass County,Elmwood Murdock Public School,13-0097-000,2025-2026,4457216.0,1396877,255000,1396877,1396283,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Elmwood_Murdock_Public_School_B2526.pdf
+Cass County,Louisville Public Schools,13-0032-000,2025-2026,7179320.0,1396791,480000,1396791,1397174,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Louisville_Public_Schools_B2526.pdf
+Cass County,Plattsmouth Community Schools,13-0001-000,2025-2026,11692269.0,4491772,750000,4491772,4497707,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Plattsmouth_Community_Schools_B2526.pdf
+Cass County,Weeping Water Public Schools,13-0022-000,2025-2026,4528812.0,434029,216210,434029,432375,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Weeping_Water_Public_Schools_B2526.pdf
+Cedar County,Hartington Newcastle Public Schools,14-0008-000,2025-2026,4908332.0,667168,450000,667168,671365,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Hartington_Newcastle_Public_Schools_B2526.pdf
+Cedar County,Laurel Concord Coleridge Public Schools,14-0054-000,2025-2026,7258605.0,645454,350000,645454,638912,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Laurel_Concord_Coleridge_Public_Schools_B2526.pdf
+Cedar County,Randolph Public Schools,14-0045-000,2025-2026,3444000.0,447551,185000,447551,442291,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Randolph_Public_Schools_B2526.pdf
+Cedar County,Wynot Public Schools,14-0101-000,2025-2026,2075667.16,1425903,70196,1425903,1430714,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Wynot_Public_Schools_B2526.pdf
+Chase County,Chase County Schools,15-0010-000,2025-2026,8114623.0,1328119,350000,1328119,1330213,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Chase_County_Schools_B2526.pdf
+Chase County,Wauneta Palisade Public School,15-0536-000,2025-2026,3555035.0,303887,120000,303887,302248,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Wauneta_Palisade_Public_School_B2526.pdf
+Cherry County,Cody Kilgore Public School,16-0030-000,2025-2026,1823000.0,942293,47250,942293,960428,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Cody_Kilgore_Public_School_B2526.pdf
+Cherry County,Valentine Community Schools,16-0006-000,2025-2026,8626849.0,994263,464421,994263,989664,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Valentine_Community_Schools_B2526.pdf
+Cheyenne County,Leyton Public Schools,17-0003-000,2025-2026,4145000.0,595429,75000,595420,590058,no,yes,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Leyton_Public_Schools_B2526.pdf
+Cheyenne County,Potter Dix Public Schools,17-0009-000,2025-2026,3047000.0,739344,98000,739344,745481,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Potter_Dix_Public_Schools_B2526.pdf
+Cheyenne County,Sidney Public Schools,17-0001-000,2025-2026,8465000.0,5313226,575000,5313226,5286452,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Sidney_Public_Schools_B2526.pdf
+Clay County,Harvard Public Schools,18-0011-000,2025-2026,3722542.0,291058,70000,291058,296715,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Harvard_Public_Schools_B2526.pdf
+Clay County,Sandy Creek Schools,18-0501-000,2025-2026,6581754.0,737985,,737985,737985,yes,yes,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Sandy_Creek_Schools_B2526.pdf
+Clay County,Sutton Public Schools,18-0002-000,2025-2026,5489566.0,932330,258000,932330,930977,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Sutton_Public_Schools_B2526.pdf
+Colfax County,Clarkson Public Schools,19-0058-000,2025-2026,3058528.53,333513,100000,333513,332409,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Clarkson_Public_Schools_B2526.pdf
+Colfax County,Howells Dodge Consolidated School District,19-0070-000,2025-2026,4327572.59,485065,240000,485065,486596,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Howells_Dodge_Consolidated_School_District_B2526.pdf
+Colfax County,Leigh Community Schools,19-0039-000,2025-2026,3736285.0,654589,170000,654589,657371,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Leigh_Community_Schools_B2526.pdf
+Colfax County,Schuyler Community Schools,19-0123-000,2025-2026,17812360.0,3804534,655960,3804534,3598272,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Schuyler_Community_Schools_B2526.pdf
+Cuming County,Bancroft Rosalie Community School,20-0020-000,2025-2026,2700000.0,957828,126000,957828,955732,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Bancroft_Rosalie_Community_School_B2526.pdf
+Cuming County,West Point Public Schools,20-0001-000,2025-2026,9097917.4,1223419,570000,1223419,1215301,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/West_Point_Public_Schools_B2526.pdf
+Cuming County,Wisner Pilger Public Schools,20-0030-000,2025-2026,5983991.0,1089578,350000,1089578,1083465,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Wisner_Pilger_Public_Schools_B2526.pdf
+Custer County,Anselmo Merna Public Schools,21-0015-000,2025-2026,3485743.0,823102,140000,823102,822709,yes,yes,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Anselmo_Merna_Public_Schools_B2526.pdf
+Custer County,Ansley Public Schools,21-0044-000,2025-2026,3160590.0,276089,90000,276089,286591,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Ansley_Public_Schools_B2526.pdf
+Custer County,Arnold Public Schools,21-0089-000,2025-2026,3083838.0,369817,90000,369817,367317,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Arnold_Public_Schools_B2526.pdf
+Custer County,Broken Bow Public Schools,21-0025-000,2025-2026,7159239.0,1318536,540000,1318536,1310003,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Broken_Bow_Public_Schools_B2526.pdf
+Custer County,Callaway Public Schools,21-0180-000,2025-2026,3497104.0,238983,120000,238983,247205,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Callaway_Public_Schools_B2526.pdf
+Custer County,Sargent Public Schools,21-0084-000,2025-2026,2890766.18,219214,72092,219214,223574,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Sargent_Public_Schools_B2526.pdf
+Dakota County,Homer Community Schools,22-0031-000,2025-2026,3136809.0,2189637,205500,2189637,2198788,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Homer_Community_Schools_B2526.pdf
+Dakota County,South Sioux City Community Schools,22-0011-000,2025-2026,12250077.76,31664093,1000000,31664093,31464205,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/South_Sioux_City_Community_Schools_B2526.pdf
+Dawes County,Chadron Public Schools,23-0002-000,2025-2026,7101140.0,4696380,390000,4696380,4713505,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Chadron_Public_Schools_B2526.pdf
+Dawes County,Crawford Public Schools,23-0071-000,2025-2026,3000000.0,420886,110000,420886,411005,yes,yes,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Crawford_Public_Schools_B2526.pdf
+Dawson County,Cozad Community Schools,24-0011-000,2025-2026,9805001.0,1941825,500000,1941825,1951949,yes,yes,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Cozad_Community_Schools_B2526.pdf
+Dawson County,Gothenburg Public Schools,24-0020-000,2025-2026,10400000.0,1433445,500000,1433445,1454618,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Gothenburg_Public_Schools_B2526.pdf
+Dawson County,Lexington Public Schools,24-0001-000,2025-2026,12575112.76,26948932,900000,26948932,26926601,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Lexington_Public_Schools_B2526.pdf
+Dawson County,Overton Public Schools,24-0004-000,2025-2026,3481495.0,892548,80000,891628,892548,matches calculated aid,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Overton_Public_Schools_B2526.pdf
+Dawson County,Sumner Eddyville Miller School,24-0101-000,2025-2026,3730840.0,565993,60000,565993,558700,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Sumner_Eddyville_Miller_School_B2526.pdf
+Deuel County,Creek Valley Public Schools,25-0025-000,2025-2026,3625200.0,293801,194000,293801,295748,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Creek_Valley_Public_Schools_B2526.pdf
+Deuel County,South Platte Public Schools,25-0095-000,2025-2026,3439695.0,734434,110000,734434,738293,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/South_Platte_Public_Schools_B2526.pdf
+Dixon County,Allen Consolidated Schools,26-0070-000,2025-2026,2673530.0,202146,100000,202146,204676,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Allen_Consolidated_Schools_B2526.pdf
+Dixon County,Emerson Hubbard Public Schools,26-0561-000,2025-2026,3557411.0,345759,211817,345759,358093,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Emerson_Hubbard_Public_Schools_B2526.pdf
+Dixon County,Ponca Public Schools,26-0001-000,2025-2026,5184833.0,1686814,204958,1686814,1688511,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Ponca_Public_Schools_B2526.pdf
+Dodge County,Fremont Public Schools,27-0001-000,2025-2026,35205699.0,19955987,2754000,19955987,20340393,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Fremont_Public_Schools_B2526.pdf
+Dodge County,Logan View Public Schools,27-0594-000,2025-2026,6419909.0,1286673,300000,1286673,1294189,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Logan_View_Public_Schools_B2526.pdf
+Dodge County,North Bend Central Public Schools,27-0595-000,2025-2026,7225296.11,1663516,370000,1663516,1666030,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/North_Bend_Central_Public_Schools_B2526.pdf
+Dodge County,Scribner Snyder Community School,27-0062-000,2025-2026,3061814.0,264650,195000,264650,268793,yes,yes,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Scribner_Snyder_Community_School_B2526.pdf
+Douglas County,Bennington Public Schools,28-0059-000,2025-2026,29886226.0,14069664,3150000,14069664,13798850,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Bennington_Public_Schools_B2526.pdf
+Douglas County,Douglas County West Community Schools,28-0015-000,2025-2026,10858740.0,2699629,1200000,2699629,2713366,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Douglas_County_West_Community_Schools_B2526.pdf
+Douglas County,Elkhorn Public Schools,28-0010-000,2025-2026,81196130.0,20906625,6080500,20906625,20882468,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Elkhorn_Public_Schools_B2526.pdf
+Douglas County,Millard Public Schools,28-0017-000,2025-2026,161023039.0,65398587,14500000,65398587,65500152,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Millard_Public_Schools_B2526.pdf
+Douglas County,Omaha Public Schools,28-0001-000,2025-2026,333111253.0,339402887,30342475,339402887,340246808,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Omaha_Public_Schools_B2526.pdf
+Douglas County,Ralston Public Schools,28-0054-000,2025-2026,23960814.0,9481955,3500000,9481955,9522596,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Ralston_Public_Schools_B2526.pdf
+Douglas County,Westside Community Schools,28-0066-000,2025-2026,40987772.27,29201514,3400000,29201514,29154022,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Westside_Community_Schools_B2526.pdf
+Dundy County,Dundy County Stratton Public Schools,29-0117-000,2025-2026,5572000.0,436816,300000,436816,430206,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Dundy_County_Stratton_Public_Schools_B2526.pdf
+Fillmore County,Exeter-Milligan-Friend Public Schools,30-0001-000; 76-0068-000,2025-2026,7517182.0,644789,375000,644789,642033,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Exeter-Milligan-Friend_Public_Schools_B2526.pdf
+Fillmore County,Fillmore County School District 25,30-0025-000,2025-2026,6708031.0,940926,420000,940926,948964,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Fillmore_County_School_District_25_B2526.pdf
+Fillmore County,Shickley Public Schools,30-0054-000,2025-2026,3885015.0,383841,128800,383341,381619,no,yes,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Shickley_Public_Schools_B2526.pdf
+Franklin County,Franklin Public Schools,31-0506-000,2025-2026,4347216.9,493850,150000,493850,496504,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Franklin_Public_Schools_B2526.pdf
+Frontier County,Eustis Farnam Public Schools,32-0095-000,2025-2026,3750000.0,276333,100000,276333,275341,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Eustis_Farnam_Public_Schools_B2526.pdf
+Frontier County,Maywood Public Schools,32-0046-000,2025-2026,3643359.0,753898,80000,753898,770557,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Maywood_Public_Schools_B2526.pdf
+Frontier County,Medicine Valley Public Schools,32-0125-000,2025-2026,4006236.0,560413,105000,560413,568598,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Medicine_Valley_Public_Schools_B2526.pdf
+Furnas County,Arapahoe Public Schools,33-0018-000,2025-2026,4067935.0,542769,200000,542769,532524,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Arapahoe_Public_Schools_B2526.pdf
+Furnas County,Cambridge Public Schools,33-0021-000,2025-2026,3684123.76,809853,200000,809853,804085,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Cambridge_Public_Schools_B2526.pdf
+Furnas County,Southern Valley Schools,33-0540-000,2025-2026,6707605.97,622643,246500,622643,616491,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Southern_Valley_Schools_B2526.pdf
+Gage County,Beatrice Public Schools,34-0015-000,2025-2026,14536120.0,4947581,1200000,4947581,4905844,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Beatrice_Public_Schools_B2526.pdf
+Gage County,Diller Odell Public Schools,34-0100-000,2025-2026,4009278.0,603470,170000,603470,603271,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Diller_Odell_Public_Schools_B2526.pdf
+Gage County,Freeman Public Schools,34-0034-000,2025-2026,4472166.0,1739810,295000,1739810,1742138,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Freeman_Public_Schools_B2526.pdf
+Gage County,Southern School District 1,34-0001-000,2025-2026,5038983.0,1848630,215000,1848630,1859913,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Southern_School_District_1_B2526.pdf
+Garden County,Garden County Schools,35-0001-000,2025-2026,3619988.21,358395,222000,345284,358395,matches calculated aid,yes,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Garden_County_Schools_B2526.pdf
+Garfield County,Burwell Public Schools,36-0100-000,2025-2026,4813060.0,587805,150000,587805,593951,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Burwell_Public_Schools_B2526.pdf
+Gosper County,Elwood Public Schools,37-0030-000,2025-2026,3417640.0,317962,225000,317962,329002,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Elwood_Public_Schools_B2526.pdf
+Grant County,Hyannis Area Schools,38-0011-000,2025-2026,2676350.0,376341,127000,381672,376341,matches calculated aid,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Hyannis_Area_Schools_B2526.pdf
+Greeley County,Central Valley School District 60,39-0060-000,2025-2026,7193244.43,491230,200000,491230,490162,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Central_Valley_School_District_60_B2526.pdf
+Hall County,Doniphan Trumbull Public Schools,40-0126-000,2025-2026,6618998.0,934618,320000,934618,929109,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Doniphan_Trumbull_Public_Schools_B2526.pdf
+Hall County,Grand Island Public Schools,40-0002-000,2025-2026,40906857.12,76845089,6000000,76845089,76090045,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Grand_Island_Public_Schools_B2526.pdf
+Hall County,Northwest Public Schools,40-0082-000,2025-2026,6628974.0,10372730,500000,10372730,10383962,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Northwest_Public_Schools_B2526.pdf
+Hall County,Wood River Rural Schools,40-0083-000,2025-2026,7700000.0,749337,270000,749337,751187,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Wood_River_Rural_Schools_B2526.pdf
+Hamilton County,Aurora Public Schools,41-0504-000,2025-2026,14890000.0,2000636,800000,2000636,2009250,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Aurora_Public_Schools_B2526.pdf
+Hamilton County,Giltner Public Schools,41-0002-000,2025-2026,2800000.0,1201807,95000,1201807,1205499,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Giltner_Public_Schools_B2526.pdf
+Hamilton County,Hampton Public Schools,41-0091-000,2025-2026,2577936.0,733246,90500,733246,730682,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Hampton_Public_Schools_B2526.pdf
+Harlan County,Alma Public Schools,42-0002-000,2025-2026,4124577.0,1285477,180000,1285477,1280828,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Alma_Public_Schools_B2526.pdf
+Hayes County,Hayes Center Public Schools,43-0079-000,2025-2026,2900090.0,228439,95000,228439,236514,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Hayes_Center_Public_Schools_B2526.pdf
+Hitchcock County,Hitchcock County Public Schools,44-0070-000,2025-2026,4160000.0,432275,195000,432275,431421,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Hitchcock_County_Public_Schools_B2526.pdf
+Holt County,Chambers Public Schools,45-0137-000,2025-2026,2523626.0,215623,68000,215623,218132,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Chambers_Public_Schools_B2526.pdf
+Holt County,ONeill Public Schools,45-0007-000,2025-2026,8899112.0,1268556,525000,1268556,1268553,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/ONeill_Public_Schools_B2526.pdf
+Holt County,Stuart Public Schools,45-0044-000,2025-2026,2041679.0,1590119,92000,1590119,1595121,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Stuart_Public_Schools_B2526.pdf
+Holt County,West Holt Public Schools,45-0239-000,2025-2026,5961210.0,674662,300000,674662,671661,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/West_Holt_Public_Schools_B2526.pdf
+Hooker County,Mullen Public Schools,46-0001-000,2025-2026,3097000.0,483691,95000,483691,483491,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Mullen_Public_Schools_B2526.pdf
+Howard County,Centura Public Schools,47-0100-000,2025-2026,6309401.0,909768,265000,909768,910911,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Centura_Public_Schools_B2526.pdf
+Howard County,Elba Public Schools,47-0103-000,2025-2026,1786922.0,1215576,42700,1215576,1218190,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Elba_Public_Schools_B2526.pdf
+Howard County,St Paul Public School,47-0001-000,2025-2026,7091000.0,1026713,320000,1026713,1045357,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/St_Paul_Public_School_B2526.pdf
+Jefferson County,Fairbury Public Schools,48-0008-000,2025-2026,10855362.0,1368748,450000,1368748,1369237,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Fairbury_Public_Schools_B2526.pdf
+Jefferson County,Meridian Public Schools,48-0303-000,2025-2026,2923846.0,1200023,10000,1200023,1205672,yes,yes,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Meridian_Public_Schools_B2526.pdf
+Jefferson County,TriCounty Public School,48-0300-000,2025-2026,5870340.0,1332544,270000,1332544,1325923,yes,yes,2,https://auditors.nebraska.gov/Budgets_Filed/2026/TriCounty_Public_School_B2526.pdf
+Johnson County,Johnson County Central Public Schools,49-0050-000,2025-2026,8267616.0,783924,320000,783924,792253,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Johnson_County_Central_Public_Schools_B2526.pdf
+Johnson County,Sterling Public Schools,49-0033-000,2025-2026,3156303.0,329868,110000,329868,333480,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Sterling_Public_Schools_B2526.pdf
+Kearney County,Axtell Community Schools,50-0501-000,2025-2026,4780257.0,850000,110000,991150,985216,no,yes,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Axtell_Community_Schools_B2526.pdf
+Kearney County,Minden Public Schools,50-0503-000,2025-2026,9498872.54,1320697,425000,1320697,1322144,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Minden_Public_Schools_B2526.pdf
+Kearney County,Wilcox-Hildreth Public Schools,50-0001-000,2025-2026,4950100.0,385173,136000,385173,383658,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Wilcox-Hildreth_Public_Schools_B2526.pdf
+Keith County,Ogallala Public Schools,51-0001-000,2025-2026,11010000.0,1239925,650000,1239925,1245808,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Ogallala_Public_Schools_B2526.pdf
+Keith County,Paxton Consolidated Schools,51-0006-000,2025-2026,3000000.0,722682,120000,722682,727323,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Paxton_Consolidated_Schools_B2526.pdf
+Keya Paha County,Keya Paha County Schools,52-0100-000,2025-2026,2791750.0,122612,80000,122612,134648,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Keya_Paha_County_Schools_B2526.pdf
+Kimball County,Kimball Public Schools,53-0001-000,2025-2026,6127120.0,605441,210000,605441,610900,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Kimball_Public_Schools_B2526.pdf
+Knox County,Bloomfield Community Schools,54-0586-000,2025-2026,4621248.0,455143,328109,455143,442412,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Bloomfield_Community_Schools_B2526.pdf
+Knox County,Creighton Community Public Schools,54-0013-000,2025-2026,4470707.0,584000,168000,584501,592016,no,yes,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Creighton_Community_Public_Schools_B2526.pdf
+Knox County,Crofton Community Schools,54-0096-000,2025-2026,5125245.0,916856,220000,916856,923938,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Crofton_Community_Schools_B2526.pdf
+Knox County,Isanti Community Schools,54-0505-000,2025-2026,81004.0,4016575,1500,4017143,4024358,no,yes,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Isanti_Community_Schools_B2526.pdf
+Knox County,Niobrara Public Schools,54-0501-000,2025-2026,1836000.0,1003750,77250,1003750,1009882,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Niobrara_Public_Schools_B2526.pdf
+Knox County,Verdigre Public School,54-0583-000,2025-2026,2720349.0,349000,110428,349000,347889,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Verdigre_Public_School_B2526.pdf
+Knox County,Wausa Public Schools,54-0576-000,2025-2026,3254863.0,402078,100000,402078,406253,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Wausa_Public_Schools_B2526.pdf
+Lancaster County,Lincoln Public Schools,55-0001-000,2025-2026,353750230.0,82566211,24000000,82566211,81039861,yes,yes,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Lincoln_Public_Schools_B2526.pdf
+Lancaster County,Malcolm Public Schools,55-0148-000,2025-2026,4000000.0,3023713,340000,3023713,3036592,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Malcolm_Public_Schools_B2526.pdf
+Lancaster County,Norris School District 160,55-0160-000,2025-2026,18000000.0,5147336,1621970,5147336,5156318,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Norris_School_District_160_B2526.pdf
+Lancaster County,Raymond Central School,55-0161-000,2025-2026,9026306.0,1197203,540000,1197203,1205678,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Raymond_Central_School_B2526.pdf
+Lancaster County,Waverly Public Schools,55-0145-000,2025-2026,20000000.0,3498433,1300000,3498433,3493515,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Waverly_Public_Schools_B2526.pdf
+Lincoln County,Brady Public Schools,56-0006-000,2025-2026,3111382.0,767749,90000,767746,759906,no,yes,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Brady_Public_Schools_B2526.pdf
+Lincoln County,Hershey Public Schools,56-0037-000,2025-2026,5289892.0,2835495,240030,2835495,2838705,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Hershey_Public_Schools_B2526.pdf
+Lincoln County,Maxwell Public Schools,56-0007-000,2025-2026,2248700.0,2091650,78000,2091650,2082202,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Maxwell_Public_Schools_B2526.pdf
+Lincoln County,North Platte Public Schools,56-0001-000,2025-2026,31045011.0,9115739,2310000,9115739,9598688,yes,yes,2,https://auditors.nebraska.gov/Budgets_Filed/2026/North_Platte_Public_Schools_B2526.pdf
+Lincoln County,Sutherland Public Schools,56-0055-000,2025-2026,4639846.0,445581,160000,445581,445327,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Sutherland_Public_Schools_B2526.pdf
+Lincoln County,Wallace Public School District 65 R,56-0565-000,2025-2026,4005698.0,275000,85000,303691,305779,no,yes,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Wallace_Public_School_District_65_R_B2526.pdf
+Logan County,Stapleton Public Schools,57-0501-000,2025-2026,2996077.0,390906,0,390906,390263,yes,yes,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Stapleton_Public_Schools_B2526.pdf
+Loup County,Loup County Public Schools,58-0025-000,2025-2026,2410383.0,135858,0,135858,134072,yes,yes,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Loup_County_Public_Schools_B2526.pdf
+Madison County,Battle Creek Public Schools,59-0005-000,2025-2026,5024321.0,1673337,290000,1673337,1678101,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Battle_Creek_Public_Schools_B2526.pdf
+Madison County,Elkhorn Valley Schools,59-0080-000,2025-2026,5707724.0,787099,200000,787099,793887,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Elkhorn_Valley_Schools_B2526.pdf
+Madison County,Madison Public Schools,59-0001-000,2025-2026,6614381.0,912597,300000,912597,910565,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Madison_Public_Schools_B2526.pdf
+Madison County,Newman Grove Public Schools,59-0013-000,2025-2026,3285341.0,329295,165000,329295,335082,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Newman_Grove_Public_Schools_B2526.pdf
+Madison County,Norfolk Public Schools,59-0002-000,2025-2026,35558146.0,7618897,2800000,7618897,7961292,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Norfolk_Public_Schools_B2526.pdf
+McPherson County,McPherson County Schools,60-0090-000,2025-2026,2651898.0,147909,42000,149276,147909,matches calculated aid,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/McPherson_County_Schools_B2526.pdf
+Merrick County,Central City Public Schools,61-0004-000,2025-2026,9138000.0,1260211,450000,1260211,1253419,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Central_City_Public_Schools_B2526.pdf
+Merrick County,Palmer Public Schools,61-0049-000,2025-2026,2983143.0,1654077,96000,1654072,1664151,no,yes,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Palmer_Public_Schools_B2526.pdf
+Morrill County,Bayard Public Schools,62-0021-000,2025-2026,4285000.0,1585166,180000,1585166,1594384,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Bayard_Public_Schools_B2526.pdf
+Morrill County,Bridgeport Public Schools,62-0063-000,2025-2026,7034966.0,1668707,300000,1668707,1664489,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Bridgeport_Public_Schools_B2526.pdf
+Nance County,Fullerton Public Schools,63-0001-000,2025-2026,4651955.0,520707,190000,520707,527941,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Fullerton_Public_Schools_B2526.pdf
+Nance County,Twin Rivers Public Schools,63-0030-000,2025-2026,7250000.0,673167,309615,673167,661382,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Twin_Rivers_Public_Schools_B2526.pdf
+Nemaha County,Auburn Public Schools,64-0029-000,2025-2026,8897393.28,3828505,468755,3828505,3846379,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Auburn_Public_Schools_B2526.pdf
+Nemaha County,Johnson Brock Public Schools,64-0023-000,2025-2026,3068000.0,1237568,179300,1238890,1237568,matches calculated aid,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Johnson_Brock_Public_Schools_B2526.pdf
+Nuckolls County,Lawrence-Nelson Public Schools,65-0005-000,2025-2026,4100000.0,362849,148499,361348,361348,no,yes,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Lawrence-Nelson_Public_Schools_B2526.pdf
+Nuckolls County,Superior Public Schools,65-0011-000,2025-2026,5860296.0,646011,260000,646011,661583,yes,yes,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Superior_Public_Schools_B2526.pdf
+Otoe County,Nebraska City Public Schools,66-0111-000,2025-2026,11294000.0,3771117,925000,3771117,3793550,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Nebraska_City_Public_Schools_B2526.pdf
+Otoe County,Palmyra School District OR 1,66-0501-000,2025-2026,6074467.0,3074899,400000,3074899,3080831,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Palmyra_School_District_OR_1_B2526.pdf
+Otoe County,Syracuse Dunbar Avoca Schools,66-0027-000,2025-2026,7817586.0,1315838,395000,1315838,1310062,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Syracuse_Dunbar_Avoca_Schools_B2526.pdf
+Pawnee County,Lewiston Consolidated Schools,67-0069-000,2025-2026,2400000.0,591574,75000,591574,597207,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Lewiston_Consolidated_Schools_B2526.pdf
+Pawnee County,Pawnee City Public Schools,67-0001-000,2025-2026,3550000.0,1004227,145000,1004227,1017294,yes,no,4,https://auditors.nebraska.gov/Budgets_Filed/2026/Pawnee_City_Public_Schools_B2526.pdf
+Perkins County,Perkins County Schools,68-0020-000,2025-2026,6787226.0,659133,375000,659133,668938,yes,yes,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Perkins_County_Schools_B2526.pdf
+Phelps County,Bertrand Public Schools,69-0054-000,2025-2026,4602919.0,382852,200000,382852,380441,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Bertrand_Public_Schools_B2526.pdf
+Phelps County,Holdrege Public Schools,69-0044-000,2025-2026,11507964.0,1720406,750000,1720406,1718526,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Holdrege_Public_Schools_B2526.pdf
+Phelps County,Loomis Public Schools,69-0055-000,2025-2026,3371503.0,1229054,13000,1229054,1225645,yes,yes,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Loomis_Public_Schools_B2526.pdf
+Pierce County,Osmond Community Schools,70-0542-000,2025-2026,3402547.0,435042,165000,435042,432576,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Osmond_Community_Schools_B2526.pdf
+Pierce County,Pierce Public Schools,70-0002-000,2025-2026,8094248.0,1345311,450000,1345311,1352420,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Pierce_Public_Schools_B2526.pdf
+Pierce County,Plainview Public Schools,70-0005-000,2025-2026,5058446.0,563083,290000,563083,567151,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Plainview_Public_Schools_B2526.pdf
+Platte County,Columbus Public Schools,71-0001-000,2025-2026,26625735.0,18156653,2345000,18156653,18031034,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Columbus_Public_Schools_B2526.pdf
+Platte County,Humphrey Public Schools,71-0067-000,2025-2026,4073000.0,1081466,300000,1081466,1066859,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Humphrey_Public_Schools_B2526.pdf
+Platte County,Lakeview Community Schools,71-0005-000,2025-2026,7288931.0,2834796,793100,2834796,2819108,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Lakeview_Community_Schools_B2526.pdf
+Polk County,Cross County Community Schools,72-0015-000,2025-2026,5643000.0,623551,251300,623551,629261,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Cross_County_Community_Schools_B2526.pdf
+Polk County,High Plains Community Schools,72-0075-000,2025-2026,5231819.0,328151,225000,328151,329811,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/High_Plains_Community_Schools_B2526.pdf
+Polk County,Osceola Public Schools,72-0019-000,2025-2026,4501997.0,490110,175000,530110,530332,no,yes,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Osceola_Public_Schools_B2526.pdf
+Polk County,Shelby Rising City Public Schools,72-0032-000,2025-2026,5245397.0,1230348,250000,1230348,1228127,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Shelby_Rising_City_Public_Schools_B2526.pdf
+Red Willow County,McCook Public Schools,73-0017-000,2025-2026,9613475.0,5414380,780000,5466282,5414380,matches calculated aid,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/McCook_Public_Schools_B2526.pdf
+Red Willow County,Southwest Public Schools,73-0179-000,2025-2026,3935000.0,573504,267000,573504,577275,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Southwest_Public_Schools_B2526.pdf
+Richardson County,Falls City Public Schools,74-0056-000,2025-2026,8007940.0,1420286,575000,1420286,1416402,yes,yes,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Falls_City_Public_Schools_B2526.pdf
+Richardson County,Humboldt Table Rock Steinauer Public Schools,74-0070-000,2025-2026,5732301.0,484002,300000,484002,484076,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Humboldt_Table_Rock_Steinauer_Public_Schools_B2526.pdf
+Rock County,Rock County Public Schools,75-0100-000,2025-2026,3268475.0,501719,165000,501719,494976,yes,no,3,https://auditors.nebraska.gov/Budgets_Filed/2026/Rock_County_Public_Schools_B2526.pdf
+Saline County,Crete Public Schools,76-0002-000,2025-2026,16000000.0,11057402,900000,11057402,11162914,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Crete_Public_Schools_B2526.pdf
+Saline County,Dorchester Public Schools,76-0044-000,2025-2026,3395149.0,508321,110000,508321,505449,yes,yes,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Dorchester_Public_Schools_B2526.pdf
+Saline County,Wilber Clatonia Public Schools,76-0082-000,2025-2026,5777639.0,1227778,260000,1227778,1221046,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Wilber_Clatonia_Public_Schools_B2526.pdf
+Sarpy County,Bellevue Public Schools,77-0001-000,2025-2026,53851268.0,50124722,4000000,50124722,50264238,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Bellevue_Public_Schools_B2526.pdf
+Sarpy County,Gretna Public Schools,77-0037-000,2025-2026,58935348.0,14624471,5668618,14624471,14787428,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Gretna_Public_Schools_B2526.pdf
+Sarpy County,Papillion La Vista Public School,77-0027-000,2025-2026,91350000.0,0,0,21632916,21734198,no,yes,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Papillion_La_Vista_Public_School_B2526.pdf
+Sarpy County,Springfield Platteview Community Schools,77-0046-000,2025-2026,11191885.0,3187068,1375000,3187068,3201009,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Springfield_Platteview_Community_Schools_B2526.pdf
+Saunders County,Ashland Greenwood Public School,78-0001-000,2025-2026,9239544.0,1998525,900000,1945882,1998525,matches calculated aid,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Ashland_Greenwood_Public_School_B2526.pdf
+Saunders County,Cedar Bluffs Public Schools,78-0107-000,2025-2026,2825000.0,3467941,250000,3467941,3489543,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Cedar_Bluffs_Public_Schools_B2526.pdf
+Saunders County,Mead Public Schools,78-0072-000,2025-2026,3740128.0,805006,190000,805006,817323,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Mead_Public_Schools_B2526.pdf
+Saunders County,Wahoo Public Schools,78-0039-000,2025-2026,10937323.0,1833711,725000,1833711,1845644,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Wahoo_Public_Schools_B2526.pdf
+Saunders County,Yutan Public Schools,78-0009-000,2025-2026,4237017.0,1992075,363443,1992075,2002162,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Yutan_Public_Schools_B2526.pdf
+Scotts Bluff County,Gering Public Schools,79-0016-000,2025-2026,10953736.83,8934625,900000,8934625,9014993,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Gering_Public_Schools_B2526.pdf
+Scotts Bluff County,Minatare Public Schools,79-0002-000,2025-2026,483000.0,2787236,50000,2787236,2786902,yes,yes,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Minatare_Public_Schools_B2526.pdf
+Scotts Bluff County,Mitchell Public Schools,79-0031-000,2025-2026,3024218.0,4658055,210000,4658055,4667455,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Mitchell_Public_Schools_B2526.pdf
+Scotts Bluff County,Morrill Public Schools,79-0011-000,2025-2026,4667565.0,830994,160000,830994,842744,yes,yes,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Morrill_Public_Schools_B2526.pdf
+Scotts Bluff County,Scottsbluff Public Schools,79-0032-000,2025-2026,12374907.0,18426446,1495000,18426446,18456298,yes,yes,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Scottsbluff_Public_Schools_B2526.pdf
+Seward County,Centennial Public Schools,80-0567-000,2025-2026,7458823.0,824253,425000,824253,821697,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Centennial_Public_Schools_B2526.pdf
+Seward County,Milford Public Schools,80-0005-000,2025-2026,6534000.0,2191940,500000,2191940,2192396,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Milford_Public_Schools_B2526.pdf
+Seward County,Seward Public Schools,80-0009-000,2025-2026,13753060.0,2450900,1000000,2450900,2445367,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Seward_Public_Schools_B2526.pdf
+Sheridan County,Gordon Rushville Public Schools,81-0010-000,2025-2026,8091150.0,795495,300000,795495,791912,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Gordon_Rushville_Public_Schools_B2526.pdf
+Sheridan County,Hay Springs Public Schools,81-0003-000,2025-2026,1940000.0,1523656,95000,1523656,1528742,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Hay_Springs_Public_Schools_B2526.pdf
+Sherman County,Litchfield Public Schools,82-0015-000,2025-2026,2596675.0,241893,70000,241893,247503,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Litchfield_Public_Schools_B2526.pdf
+Sherman County,Loup City Public Schools,82-0001-000,2025-2026,4869439.0,470493,180000,470493,466901,yes,yes,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Loup_City_Public_Schools_B2526.pdf
+Sioux County,Sioux County Public Schools,83-0500-000,2025-2026,3016979.0,130217,80000,130217,126049,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Sioux_County_Public_Schools_B2526.pdf
+Stanton County,Stanton Community Schools,84-0003-000,2025-2026,5800000.0,618846,220000,618846,633408,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Stanton_Community_Schools_B2526.pdf
+Thayer County,Bruning Davenport Unified System,85-2001-000,2025-2026,4500000.0,312091,225000,312091,314984,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Bruning_Davenport_Unified_System_B2526.pdf
+Thayer County,Deshler Public Schools,85-0060-000,2025-2026,4199392.0,413820,150000,413820,419327,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Deshler_Public_Schools_B2526.pdf
+Thayer County,Thayer Central Community Schools,85-0070-000,2025-2026,6156363.96,688297,335000,688297,679873,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Thayer_Central_Community_Schools_B2526.pdf
+Thomas County,Thedford Public Schools,86-0001-000,2025-2026,2624485.0,222958,70000,222958,223172,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Thedford_Public_Schools_B2526.pdf
+Thurston County,Pender Public Schools,87-0001-000,2025-2026,5161714.0,1246526,245000,1246526,1244441,yes,yes,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Pender_Public_Schools_B2526.pdf
+Thurston County,UMO N HO N Nation Public School,87-0016-000,2025-2026,0,7551401,1500,7551401,7551965,yes,yes,2,https://auditors.nebraska.gov/Budgets_Filed/2026/UMO_N_HO_N_Nation_Public_School_B2526.pdf
+Thurston County,Walthill Public Schools,87-0013-000,2025-2026,2570000.0,2970686,33100,2970686,2974553,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Walthill_Public_Schools_B2526.pdf
+Thurston County,Winnebago Public Schools,87-0017-000,2025-2026,1616150.0,7485328,18500,7485328,7488591,yes,yes,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Winnebago_Public_Schools_B2526.pdf
+Valley County,Arcadia Public Schools,88-0021-000,2025-2026,1835472.0,1342595,55000,1342595,1341850,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Arcadia_Public_Schools_B2526.pdf
+Valley County,Ord Public Schools,88-0005-000,2025-2026,6973500.0,979927,370000,979927,980013,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Ord_Public_Schools_B2526.pdf
+Washington County,Arlington Public Schools,89-0024-000,2025-2026,6878374.0,2196155,400000,2196155,2201867,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Arlington_Public_Schools_B2526.pdf
+Washington County,Blair Community Schools,89-0001-000,2025-2026,18088251.0,3721641,1900000,3721641,3723001,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Blair_Community_Schools_B2526.pdf
+Washington County,Fort Calhoun Community School,89-0003-000,2025-2026,6161057.0,4249668,420000,4249668,4247791,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Fort_Calhoun_Community_School_B2526.pdf
+Wayne County,Wakefield Public Schools,90-0560-000,2025-2026,5740000.0,1311969,200000,1311969,1330616,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Wakefield_Public_Schools_B2526.pdf
+Wayne County,Wayne Public Schools,90-0017-000,2025-2026,9833046.0,1880441,525000,1880441,1886720,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Wayne_Public_Schools_B2526.pdf
+Wayne County,Winside Public Schools,90-0595-000,2025-2026,2951672.37,926560,11900,926560,932543,yes,yes,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Winside_Public_Schools_B2526.pdf
+Webster County,Blue Hill Public Schools,91-0074-000,2025-2026,3641776.0,1095577,180500,1095577,1088145,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Blue_Hill_Public_Schools_B2526.pdf
+Webster County,Red Cloud Community School,91-0002-000,2025-2026,3609105.0,727423,80000,727423,731251,yes,yes,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Red_Cloud_Community_School_B2526.pdf
+Wheeler County,Wheeler Central Schools,92-0045-000,2025-2026,3355730.0,193038,70000,193038,196788,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Wheeler_Central_Schools_B2526.pdf
+York County,Heartland Community Schools,93-0096-000,2025-2026,4943035.0,526225,288000,526225,524705,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/Heartland_Community_Schools_B2526.pdf
+York County,McCool Junction Public Schools,93-0083-000,2025-2026,3150000.0,1194328,120000,1194328,1191574,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/McCool_Junction_Public_Schools_B2526.pdf
+York County,York Public Schools,93-0012-000,2025-2026,12795730.0,3055945,900000,3055945,3043815,yes,no,2,https://auditors.nebraska.gov/Budgets_Filed/2026/York_Public_Schools_B2526.pdf
