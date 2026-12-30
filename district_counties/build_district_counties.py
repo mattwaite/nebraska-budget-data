@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 List the counties each natural resources district, community college,
-educational service unit and fire district taxes.
+educational service unit, fire district and cemetery district taxes.
 
     python3 district_counties/build_district_counties.py
 
@@ -12,6 +12,7 @@ taxable value, or if the districts of one type do not add up to the taxable valu
 of every county. Fire districts cover the land outside cities and villages, so
 they are added to the cities and villages for that last check. The sum can be more
 than the county's value because some fire districts include a city or village.
+Cemetery districts don't cover the whole state, so they have no such check.
 """
 
 import csv
@@ -28,6 +29,7 @@ SOURCE = ROOT / "revenue/taxsubdiv_allcnty_compvtr_2024-2025.xlsx"
 KINDS = {"NAT. RESOURCE DIST.": "Natural Resources Districts",
          "COMMUNITY COLLEGE": "Community Colleges", "ED. SERV. UNIT": "ESUs",
          "FIRE DIST.": "Fire Districts"}
+CEMETERY = "Cemetery Districts"  # listed as MISC. DIST., with names that start with CEMETERY
 WHOLE_STATE = {"Natural Resources Districts", "Community Colleges", "ESUs"}
 # Rate errors confirmed by another source
 KNOWN = {("Central Community College", "Nuckolls County"):
@@ -38,8 +40,9 @@ COUNTED_DIFFERENTLY = {
     "Crawford Rural Fire Protection District 4": "budget leaves out Sioux County",
     "Cairo Rural Fire District 5": "budget leaves out Howard County",
     "Table Rock Fire District": "budget adds the village of Table Rock"}
-# Taxes nothing itself, so Revenue does not list it
-NO_TAX = {"Educational Service Unit Coordinating Council"}
+# Request no tax, so their counties are not listed
+NO_TAX = {"Educational Service Unit Coordinating Council",
+          "Plainfield Cemetery District", "Union Lincoln Precinct Cemetery District"}
 
 
 def read(path):
@@ -48,12 +51,15 @@ def read(path):
 
 
 def main() -> None:
-    names, budgets = {}, {}
+    names, budgets, kinds = {}, {}, set(KINDS.values()) | {CEMETERY}
     for r in read(ROOT / "validation/revenue_comparison.csv"):
-        if r["tax_year"] == "2025" and r["subdivision_type"] in KINDS.values() and r["revenue_name"]:
+        if r["tax_year"] == "2025" and r["subdivision_type"] in kinds and r["revenue_name"]:
             names[r["subdivision_type"], r["revenue_name"]] = r["auditor_name"]
+            if r["subdivision_type"] == CEMETERY:  # counties can list one district under different names
+                for name in r["revenue_name"].split(" / "):
+                    names[CEMETERY, name] = r["auditor_name"]
     for r in read(ROOT / "nebraska_budgets_checked.csv"):
-        if r["fiscal_year"] == "2025-2026" and r["subdivision_type"] in KINDS.values() \
+        if r["fiscal_year"] == "2025-2026" and r["subdivision_type"] in kinds \
                 and r["subdivision_name"] not in NO_TAX:
             budgets[r["subdivision_type"], r["subdivision_name"]] = float(r["valuation"])
 
@@ -61,7 +67,9 @@ def main() -> None:
     fire_or_city = defaultdict(float)
     for row in next(iter(read_xlsx(SOURCE).values())).values():
         kind, name = row.get("O", ""), " ".join(row.get("P", "").split())
-        if kind not in KINDS and kind not in ("COUNTY", "CITY OR VILLAGE"):
+        if kind == "MISC. DIST." and name.startswith("CEMETERY"):
+            kind = CEMETERY
+        if kind not in KINDS and kind not in ("COUNTY", "CITY OR VILLAGE", CEMETERY):
             continue
         county = row["N"].title().replace("Mcpherson", "McPherson") + " County"
         value, tax, rate = (float(row[c]) for c in "UVW")
@@ -71,6 +79,13 @@ def main() -> None:
         if kind in ("CITY OR VILLAGE", "FIRE DIST."):
             fire_or_city[county] += value
         if kind == "CITY OR VILLAGE":
+            continue
+        if kind == CEMETERY:
+            district = names.get((kind, name)) or None
+            if (kind, district) in budgets:
+                out.append([kind, district, county, round(value), f"{tax:.2f}", f"{rate:.6f}"])
+            elif tax:
+                problems.append(f"{name} in {county} levies a tax but has no budget")
             continue
         kind = KINDS[kind]
         if kind == "Fire Districts":

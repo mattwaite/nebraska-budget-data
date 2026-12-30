@@ -20,8 +20,8 @@ are flagged `common_levy_missing`. The repeal took effect July 1, 2017
 records. Most were compared by software; 44 were read by eye. Three county budget
 totals were also checked. So were 69 filings from other governments for
 2024-25 and 2025-26, for valuation and property tax only, 363 sanitary and improvement
-districts, 408 fire districts, and 447 townships, airports and agricultural societies, for 2025-26
-(below). The `valuation_check` column does not reflect those last three checks.
+districts, 408 fire districts, 447 townships, airports and agricultural societies, and 82 cemetery districts, for
+2025-26 (below). The `valuation_check` column does not reflect those last four checks.
 
 **Against the Department of Revenue:** an independent source, built from what
 county officials certify as levied.
@@ -323,6 +323,55 @@ levied no tax and the Omaha, Beatrice, Crete, Gothenburg and Sargent airports.
 every debt figure, every filing with replaced pages, every figure the software could not confirm, and the debt
 payment lines on scanned forms. The `read_by_eye` column lists the figures. No person has checked them.
 
+## Cemetery district filings
+
+All 84 filings for 2025-26 were compared with the state's data. `cemetery_filings_2025_check.csv` has every
+comparison. The districts request $1,257,230 in property tax, and none reports debt.
+
+- **Two filed one-page waivers, not budgets:** Plainfield (York County) and Union Lincoln Precinct
+  (Furnas County).
+- **75 budgets match the state's data.**
+- **Seven have corrections.** Five taxable values (Crete Pleasant View, Hackberry, Lamar Green Lawn, Pleasant
+  Dale and Upland) were fixed earlier. This check added two: Brady's budget is $8,800, not $8,300, and Chase's
+  is $3,752.50, not $3,752.
+- **Property tax and taxable value agree with the Department of Revenue** for all 82.
+
+**Older years.** Filings were opened where a figure was zero or far out of line with the years around it.
+Smaller errors would not have been caught. That led to corrections for 22 district-years:
+
+| What was wrong | Districts |
+|---|---|
+| State recorded 0, form has the figure | Hackberry (4 years), Lamar Green Lawn (2), Redington (2), Ash Hollow 3, Crete Pleasant View, Fairview 2, Hamburg, Pleasant Dale and Pleasant Hill |
+| Wrong number of digits | East Cass Pioneer and Gaslin, 2016-17 |
+| Tax recorded as bond tax | Dickens, 2014-15 |
+| Blank on the form, figure is in an attached county document | Cozad 6, Crete Pleasant View, Oakland and Union Precinct |
+| Blank on the form, state had one of two counties | Morning View, 2015-16 |
+
+**Not corrected.** Details are in `reviewed.csv`.
+
+- West Garden 1 (2019-20) and Forest Lawn Rural (2012-13) wrote taxable values that don't match their own county
+  certificates. The state copied the forms correctly.
+- Ash Hollow 3's 2014-15 taxable value is only the Keith County part.
+- Eight older forms leave taxable value blank, with no certificate found. The 0 in the data means missing.
+
+**Questions the filings raise.** Three districts have rates above the legal limit for cemetery maintenance,
+[1.7 cents per $100](https://nebraskalegislature.gov/laws/statutes.php?statute=12-914), by our calculation: Bayard
+(4.26 cents), Morning View (2.69) and Tekamah (1.87). The law allows
+[another 1.7 cents](https://nebraskalegislature.gov/laws/statutes.php?statute=12-923) to buy cemetery land. The
+[county board](https://nebraskalegislature.gov/laws/statutes.php?statute=77-3443) or
+[voters](https://nebraskalegislature.gov/laws/statutes.php?statute=77-3444) can allow more. We found no explanation
+in the filings, so ask the district and the county.
+
+**Broken links.** The state's links to J Precinct Mt Pleasant and Union Lincoln Precinct filings leave out the
+parentheses in the file names. `validate_budgets.py` repairs 11 of them. J Precinct's links for 2018-19,
+2019-20 and 2021-22, and Union's for 2012-13, are still broken.
+
+**Not here:** Miller, Lodgepole Rural, Big Springs and Czechoslovakian Rural 2 have no 2025-26 record in the
+auditor's data. The Department of Revenue lists all four with no tax.
+
+**How it was read.** Claude, an AI model, looked at the cover and totals page of every 2025-26 filing. No person
+has checked them.
+
 ## Files
 
 | File | What it is |
@@ -337,6 +386,7 @@ payment lines on scanned forms. The `read_by_eye` column lists the figures. No p
 | `district_filings_2025_check.csv` | Every 2025-26 filing from the 47 statewide districts: the same comparison, with notes on doubtful debts |
 | `sid_filings_2025_check.csv` | Every 2025-26 filing from the 370 sanitary and improvement districts: five figures in both sources, with pages, notes and link |
 | `fire_filings_2025_check.csv` | Every 2025-26 filing from the 410 fire districts: five figures in both sources, with pages, notes and link |
+| `cemetery_filings_2025_check.csv` | Every 2025-26 filing from 84 cemetery districts, in the same layout |
 | `township_airport_fair_filings_2025_check.csv` | Every 2025-26 filing from 330 townships, 48 airports and 82 agricultural societies: five figures in both sources, budgeted debt payments, pages, notes and link |
 | `agency_filings_2025_check.csv` | The 2025-26 filings from five Omaha and Lincoln agencies: five figures in both sources, with notes and link |
 | `flags.csv` | Suspicious values to check, with the PDF link where there is one |

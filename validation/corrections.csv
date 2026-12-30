@@ -116,3 +116,28 @@ Washington County,Airport Authorities,Blair Airport Authority,2019-2020,outstand
 Cuming County,Townships,Neligh Township Cuming County,2019-2020,outstanding_debt_principal,131019949.00,0.00,2,The state put the township's taxable value in the debt box. The form reports no debt
 Cuming County,Townships,Neligh Township Cuming County,2019-2020,outstanding_debt_total,131019949.00,0.00,2,The state put the township's taxable value in the debt box. The form reports no debt
 Cuming County,Townships,Neligh Township Cuming County,2019-2020,valuation,0.00,131019949,2,The state put the township's taxable value in the debt box
+Lincoln County,Cemetery Districts,Brady Cemetery District,2025-2026,total_disbursements,8300.00,8800.00,3,"The lines on the form add up to this, and so does the hearing notice on page 10"
+Chase County,Cemetery Districts,Chase Cemetery District,2025-2026,total_disbursements,3752.00,3752.50,3,The state used a crossed-out page (page 4). Page 3 replaced it
+Banner County,Cemetery Districts,Pleasant Hill Cemetery District,2018-2019,total_disbursements,0.00,42194.89,3,The state recorded 0. The form has the figure
+Seward County,Cemetery Districts,Pleasant Dale Cemetery District,2023-2024,valuation,0.00,195103443,2,The state recorded 0. The form has the figure. Certificate on page 9 agrees
+Polk County,Cemetery Districts,Hackberry Cemetery District,2021-2022,valuation,0.00,223526913,2,The state recorded 0. The form has the figure. Certificate on page 11 agrees
+Polk County,Cemetery Districts,Hackberry Cemetery District,2018-2019,valuation,0.00,241285768,2,The state recorded 0. The form has the figure. Certificate on page 11 agrees
+Polk County,Cemetery Districts,Hackberry Cemetery District,2017-2018,valuation,0.00,254395045,2,The state recorded 0. The form has the figure. Certificate on page 12 agrees
+Polk County,Cemetery Districts,Hackberry Cemetery District,2014-2015,valuation,0.00,202939066,2,The state recorded 0. The form has the figure. Certificate on page 11 agrees
+Chase County,Cemetery Districts,Lamar Green Lawn Cemetery District,2021-2022,valuation,0.00,173023508,2,The state recorded 0. The form has the figure. Certificate on page 9 agrees
+Chase County,Cemetery Districts,Lamar Green Lawn Cemetery District,2019-2020,valuation,0.00,176905525,2,The state recorded 0. The form has the figure. Certificate on page 10 agrees
+Chase County,Cemetery Districts,Crete Pleasant View Cemetery District,2019-2020,valuation,0.00,122176801,2,The state recorded 0. The form has the figure. Certificate on page 10 agrees
+Dawson County,Cemetery Districts,Fairview Cemetery District 2,2018-2019,valuation,0.00,177469840,2,The state recorded 0. The form has the figure. Certificate on page 13 agrees
+Morrill County,Cemetery Districts,Redington Cemetery District,2017-2018,valuation,0.00,82020699,2,The state recorded 0. The form has the figure. Certificate on page 16 agrees
+Morrill County,Cemetery Districts,Redington Cemetery District,2015-2016,valuation,0.00,73844079,2,The state recorded 0. The form has the figure. Certificate on page 13 agrees
+Red Willow County,Cemetery Districts,Hamburg Cemetery District,2016-2017,valuation,0.00,29935677,2,The state recorded 0. The form has the figure
+Garden County,Cemetery Districts,Ash Hollow Cemetery District 3,2015-2016,valuation,0.00,150179310,2,The state recorded 0. The form has the figure
+Cass County,Cemetery Districts,East Cass Pioneer Cemetery District,2016-2017,valuation,64072003.00,640720003,2,The state dropped a digit
+Lincoln County,Cemetery Districts,Gaslin Cemetery District,2016-2017,valuation,1067320259.00,106732059,2,The state has an extra digit
+Lincoln County,Cemetery Districts,Dickens Cemetery District,2014-2015,property_tax_bonds,1405.00,0.00,2,The state recorded the tax as bond tax. The form lists it under non-bond purposes and reports no bonds
+Lincoln County,Cemetery Districts,Dickens Cemetery District,2014-2015,property_tax_other,0.00,1405.00,2,The state recorded the tax as bond tax. The form lists it under non-bond purposes and reports no bonds
+Chase County,Cemetery Districts,Crete Pleasant View Cemetery District,2022-2023,valuation,0.00,123314603,7,Form left blank. Figure is from the county assessor's certificate attached to the filing
+Burt County,Cemetery Districts,Oakland Cemetery District,2022-2023,valuation,0.00,396446197,8,Form left blank. Figure is from the county assessor's certificate attached to the filing
+Dawson County,Cemetery Districts,Cozad Cemetery District 6,2017-2018,valuation,0.00,274349587,16,Form left blank. Figure is from the county assessor's certificate attached to the filing
+Furnas County,Cemetery Districts,Union Precinct Cemetery District,2019-2020,valuation,0.00,33543738,11,Form left blank. Figure is from the county clerk's certified list of tax rates and valuations in the filing
+Lincoln County,Cemetery Districts,Morning View Cemetery District,2015-2016,valuation,6479245.00,232110703,14,"Form left blank. The state recorded only the Hayes County part, from the certificate on page 18. Figure is the total of Lincoln and Hayes counties in the levy list in the filing"
