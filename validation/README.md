@@ -218,6 +218,24 @@ in `reviewed.csv`.
 
 Another 18 gaps last two years or more. Those filings were not opened.
 
+## Five Omaha and Lincoln agencies
+
+The 2025-26 filings of the state's five largest "Miscellaneous Districts" were compared with its property tax,
+valuation, debt, budget and resources: Omaha's transit authority, the Omaha-Douglas and
+Lincoln-Lancaster public building commissions, and Lancaster County's railroad safety district and
+jail agency. Results are in `agency_filings_2025_check.csv`.
+
+- **One 2025-26 correction.** The state's resources for the Omaha-Douglas commission come from a
+  crossed-out page and are $1,000 too low.
+- **Don't calculate a tax rate for the jail agency.** It taxes the whole county for part of its bonds and
+  only Lincoln for the rest. The state's valuation is sometimes the county's alone and sometimes
+  appears to add the two together.
+- **Six odd older debts were opened.** The state had $0 for the jail agency in 2021-22; the form says
+  $33,987,100 (corrected). The other five match their forms but may mislead. Details are in `reviewed.csv`.
+- **The transit authority's 2006-07 valuation looks like it is missing a digit** ($2.2 billion, between
+  $21.6 billion and $25.3 billion). That filing isn't online.
+- **How they were read:** Claude, an AI model, looked at page images. No person has checked them.
+
 ## Files
 
 | File | What it is |
@@ -231,6 +249,7 @@ Another 18 gaps last two years or more. Those filings were not opened.
 | `school_filings_2025_check.csv` | Every 2025-26 school filing: budget, debt and resources in both sources, with page and link |
 | `district_filings_2025_check.csv` | Every 2025-26 filing from the 47 statewide districts: the same comparison, with notes on doubtful debts |
 | `sid_filings_2025_check.csv` | Every 2025-26 filing from the 370 sanitary and improvement districts: five figures in both sources, with pages, notes and link |
+| `agency_filings_2025_check.csv` | The 2025-26 filings from five Omaha and Lincoln agencies: five figures in both sources, with notes and link |
 | `flags.csv` | Suspicious values to check, with the PDF link where there is one |
 | `coverage.csv` | Filings by county, type and year: reported, partial, no data, missing year |
 | `../nebraska_budgets_checked.csv` | Data with corrections applied, plus `filing_status`, `open_flags`, `corrected_fields`, `valuation_check`. Most records are `not_checked` |

@@ -6,7 +6,7 @@ Budgets for Nebraska's counties, cities, schools, fire districts and other local
 
 ## Before you publish
 
-- **Most records have not been checked.** Of 63,945 records, about 1,540 have had their valuation checked against the filing, mostly counties since 2014–15 and SIDs in 2025–26. (The `valuation_check` column does not yet reflect the SID check.) For 2024–25 and 2025–26, valuations and property taxes were also compared with Department of Revenue figures wherever a government could be matched. Resources and spending were compared with the filings only for cities, villages, counties, school districts, the 47 statewide districts, and sanitary and improvement districts (SIDs), in 2025–26. Debt was too, except for cities, villages and counties. Everything else, including most other debt figures, is unchecked. Open the PDF in `report_link` before you publish a number.
+- **Most records have not been checked.** Of 63,945 records, about 1,540 have had their valuation checked against the filing, mostly counties since 2014–15 and SIDs in 2025–26. (The `valuation_check` column does not yet reflect the SID check.) For 2024–25 and 2025–26, valuations and property taxes were also compared with Department of Revenue figures wherever a government could be matched. Resources and spending were compared with the filings only for cities, villages, counties, school districts, the 47 statewide districts, five Omaha and Lincoln agencies, and sanitary and improvement districts (SIDs), in 2025–26. Debt was too, except for cities, villages and counties. Everything else, including most other debt figures, is unchecked. Open the PDF in `report_link` before you publish a number.
 - **Don't use Omaha-area school property taxes for 2009–10 through 2016–17.** The state's data leaves out the Learning Community's common levy for 11 districts in Douglas and Sarpy counties. Omaha Public Schools appears to drop from $226 million to $49 million, then rebound to $264 million. Statewide school and property tax trends that cross those years are wrong too.
 - **Property tax is the amount requested, not the amount levied.** The two are usually close, but not always.
 - **Zero or blank does not always mean $0.** It can mean the government filed no figures or the state's record is incomplete.
@@ -20,7 +20,7 @@ Budgets for Nebraska's counties, cities, schools, fire districts and other local
 
 | File | What it is |
 |---|---|
-| `nebraska_budgets_checked.csv` | The data with 85 documented corrections and four checking columns |
+| `nebraska_budgets_checked.csv` | The data with 89 documented corrections and four checking columns |
 | `nebraska_budgets_all.csv` | The state's data as downloaded, reshaped but never corrected |
 | `validation/` | Corrections with evidence, flags, coverage by county, and comparisons with the Department of Revenue |
 | `city_detail/` | Income, spending and debt detail read from the 2025–26 filings of every city and village |
