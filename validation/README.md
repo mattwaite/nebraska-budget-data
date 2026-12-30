@@ -20,8 +20,8 @@ are flagged `common_levy_missing`. The repeal took effect July 1, 2017
 records. Most were compared by software; 44 were read by eye. Three county budget
 totals were also checked. So were 69 filings from other governments for
 2024-25 and 2025-26, for valuation and property tax only, 363 sanitary and improvement
-districts, and 408 fire districts, for 2025-26 (below). The `valuation_check` column does not
-reflect those last two checks.
+districts, 408 fire districts, and 447 townships, airports and agricultural societies, for 2025-26
+(below). The `valuation_check` column does not reflect those last three checks.
 
 **Against the Department of Revenue:** an independent source, built from what
 county officials certify as levied.
@@ -273,6 +273,56 @@ every $0 debt, every filing with replaced pages, and every figure the software c
 `read_by_eye` column lists them. No person has checked them. Older years were not opened: 42 one-year
 drops to $0 debt and nine one-year debt spikes are unchecked.
 
+## Township, airport and agricultural society filings
+
+All 460 filings for 2025-26 were compared with the state's data: 330 townships, 48 airport authorities
+and 82 county agricultural societies, which run county fairs.
+`township_airport_fair_filings_2025_check.csv` has every comparison.
+
+- **Six filed one-page waivers, not budgets:** the Ainsworth, Broken Bow and Tecumseh airports and the
+  Boyd, Burt and Thurston county agricultural societies.
+- **445 budgets match the state's data.**
+- **Nine have corrections.** Four taxable values (Bloomfield airport, Madison and Otoe agricultural
+  societies, Sheridan Township in Clay County) were fixed earlier. This check added five:
+
+| Place | What was wrong |
+|---|---|
+| Seward Airport | Budget $4,250 too low, from a crossed-out page |
+| Dawes County Agricultural Society | Resources $42,500 too low |
+| Boone County Agricultural Society | Resources $300 too high |
+| Western Nebraska Regional Airport | Resources off by $1.34, from a crossed-out page |
+| Sand Creek Township, Holt County | One wrong digit in taxable value |
+
+**Two older errors were corrected too.** Blair Airport's 2019-20 debt is $2,691,357.50, not $0. Neligh
+Township (Cuming County) had its 2019-20 taxable value in the debt box. Fourteen other odd debts match
+their forms and are in `reviewed.csv`. Valley County Airport's 2021-22 filing was not opened. Its debt is the
+same $436,150 as 2022-23, when the interest on the form looks like a mistake.
+
+**Questions the filings raise.** These match the forms, so they are not corrected.
+
+- 78 places report no bond debt but budget debt payments: 45 townships, 22 agricultural societies and 11
+  airports. The form's debt box asks only about bonds. Four columns, from `bond_payments` to
+  `other_debt_payments`, have the amounts. They are blank for places that report bond debt. Six of the
+  78 list the payments as bond payments: the Cozad, Seward and Rushville airports, the Hitchcock County
+  Agricultural Society, Basin Township (Boyd County) and Everett Township (Dodge County).
+- Hebron's airport requests $40,646 in property tax for bonds but lists none. The minutes in the filing say
+  the bonds are still to be issued, for a hangar project.
+- Six covers with a figure in the state's data leave taxable value blank. The state's figures closely agree
+  with the Department of Revenue.
+- Pender's airport relabeled three lines of the form by hand, so its insurance, engineering and fuel costs
+  sit on lines meant for debt and judgments.
+- Twelve townships were levied at least 1% more than they requested: seven in Dodge County, four in
+  Washington County and one in Thurston County. State law gives a city or village half of what a
+  township's tax collects inside it. That explains Arlington Township's $14,190 gap (Washington County),
+  and comes close for Hooper Township's $18,175 gap (Dodge County). We haven't tested it on the other ten.
+
+**Not here:** places with no 2025-26 record in the auditor's data. They include 15 Harlan County townships that
+levied no tax and the Omaha, Beatrice, Crete, Gothenburg and Sargent airports.
+
+**How it was read.** Software matched most figures. Claude, an AI model, looked at the page images for
+every debt figure, every filing with replaced pages, every figure the software could not confirm, and the debt
+payment lines on scanned forms. The `read_by_eye` column lists the figures. No person has checked them.
+
 ## Files
 
 | File | What it is |
@@ -287,6 +337,7 @@ drops to $0 debt and nine one-year debt spikes are unchecked.
 | `district_filings_2025_check.csv` | Every 2025-26 filing from the 47 statewide districts: the same comparison, with notes on doubtful debts |
 | `sid_filings_2025_check.csv` | Every 2025-26 filing from the 370 sanitary and improvement districts: five figures in both sources, with pages, notes and link |
 | `fire_filings_2025_check.csv` | Every 2025-26 filing from the 410 fire districts: five figures in both sources, with pages, notes and link |
+| `township_airport_fair_filings_2025_check.csv` | Every 2025-26 filing from 330 townships, 48 airports and 82 agricultural societies: five figures in both sources, budgeted debt payments, pages, notes and link |
 | `agency_filings_2025_check.csv` | The 2025-26 filings from five Omaha and Lincoln agencies: five figures in both sources, with notes and link |
 | `flags.csv` | Suspicious values to check, with the PDF link where there is one |
 | `coverage.csv` | Filings by county, type and year: reported, partial, no data, missing year |

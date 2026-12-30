@@ -105,3 +105,14 @@ Holt County,Fire Districts,ONeill Rural Fire District 3,2025-2026,total_resource
 Merrick County,Fire Districts,Chapman Fire District,2025-2026,total_resources_available,148697.00,148797.00,3,The state is $100 lower than the form
 Franklin County,Fire Districts,Franklin Rural Fire District,2025-2026,valuation,300900047.00,300807047,2,The state has two digits wrong. Department of Revenue records support the form
 Butler County,Fire Districts,Rising City Rural Fire District,2025-2026,valuation,636685728.00,636685726,2,The state has the last digit wrong. Department of Revenue records match the form exactly
+Seward County,Airport Authorities,Seward Airport Authority,2025-2026,total_disbursements,545500.00,549750.00,3,The state used a crossed-out page (page 2). Page 3 replaced it
+Dawes County,Agricultural Societies,Dawes County Agricultural Society,2025-2026,total_resources_available,479828.96,522328.96,3,"The state is $42,500 lower than the form"
+Boone County,Agricultural Societies,Boone County Agricultural Society,2025-2026,total_resources_available,1305771.00,1305471.00,2,The state is $300 higher than the form
+Scotts Bluff County,Airport Authorities,Western Nebraska Regional Airport,2025-2026,total_resources_available,12944449.26,12944450.60,2,The state used a crossed-out page (page 3). Page 2 replaced it
+Holt County,Townships,Sand Creek Township Holt County,2025-2026,valuation,124168854.00,124166854,2,The state has one digit wrong. Department of Revenue records match the form exactly
+Washington County,Airport Authorities,Blair Airport Authority,2019-2020,outstanding_debt_principal,0.00,2615000.00,1,The state recorded $0. The form has the debt typed in
+Washington County,Airport Authorities,Blair Airport Authority,2019-2020,outstanding_debt_interest,0.00,76357.50,1,The state recorded $0. The form has the debt typed in
+Washington County,Airport Authorities,Blair Airport Authority,2019-2020,outstanding_debt_total,0.00,2691357.50,1,The state recorded $0. The form has the debt typed in
+Cuming County,Townships,Neligh Township Cuming County,2019-2020,outstanding_debt_principal,131019949.00,0.00,2,The state put the township's taxable value in the debt box. The form reports no debt
+Cuming County,Townships,Neligh Township Cuming County,2019-2020,outstanding_debt_total,131019949.00,0.00,2,The state put the township's taxable value in the debt box. The form reports no debt
+Cuming County,Townships,Neligh Township Cuming County,2019-2020,valuation,0.00,131019949,2,The state put the township's taxable value in the debt box

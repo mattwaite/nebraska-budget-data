@@ -169,7 +169,6 @@ Cuming County,Cities and Villages,Beemer,2011-2012,valuation,164943.33,16661223.
 Cuming County,Townships,Cleveland Township Cuming County,2016-2017,valuation,0.00,137157022.0,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2017/Cleveland_Township_Cuming_County_B1617.pdf
 Cuming County,Townships,Cleveland Township Cuming County,2023-2024,total_disbursements,0.00,117974.4,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2024/Cleveland_Township_Cuming_County_B2324.pdf
 Cuming County,Agricultural Societies,Cuming County Agricultural Society,2018-2019,valuation,0.00,2633655085.0,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2019/Cuming_County_Agricultural_Society_B1819.pdf
-Cuming County,Townships,Neligh Township Cuming County,2019-2020,valuation,0.00,135017486.0,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2020/Neligh_Township_Cuming_County_B1920.pdf
 Cuming County,Townships,Sherman Township Cuming County,2002-2003,total_disbursements,71000.00,65712.25,spends_more_than_available,high,
 Custer County,Townships,Algernon Township Custer County,2015-2016,valuation,0.00,101841724.0,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2016/Algernon_Township_Custer_County_B1516.pdf
 Custer County,Townships,Algernon Township Custer County,2016-2017,valuation,0.00,146890853.0,zero_or_blank_between_values,high,https://auditors.nebraska.gov/Budgets_Filed/2017/Algernon_Township_Custer_County_B1617.pdf
@@ -1262,7 +1261,7 @@ Scotts Bluff County,Fire Districts,Scottsbluff Rural Fire Protection District,20
 Seward County,Cities and Villages,Cordova,2007-2008,total_resources_available,1237049.86,274689.11,spike_and_return,review,
 Seward County,Cities and Villages,Cordova,2007-2008,total_disbursements,1230130.00,273046.75,spike_and_return,review,
 Seward County,Cemetery Districts,J Precinct Mt Pleasant Cemetery District,2003-2004,total_property_tax/valuation,0.0034,0.0008,unusual_implied_levy,review,
-Seward County,Airport Authorities,Seward Airport Authority,2025-2026,total_disbursements,545500.00,4510547.0,newest_year_jump,review,https://auditors.nebraska.gov/Budgets_Filed/2026/Seward_Airport_Authority_B2526.pdf
+Seward County,Airport Authorities,Seward Airport Authority,2025-2026,total_disbursements,549750.00,4510547.0,newest_year_jump,review,https://auditors.nebraska.gov/Budgets_Filed/2026/Seward_Airport_Authority_B2526.pdf
 Sheridan County,Fire Districts,Gordon Rural Fire District,2005-2006,valuation,80602731,201177907.5,spike_and_return,review,
 Sheridan County,Fire Districts,Gordon Rural Fire District,2013-2014,valuation,178534765.00,315959718.5,spike_and_return,review,https://auditors.nebraska.gov/Budgets_Filed/2014/Gordon_Rural_Fire_District_B1314.pdf
 Sheridan County,Historical Societies,Sheridan County Historical Society,2016-2017,total_property_tax/valuation,0.6374,0.0011,unusual_implied_levy,review,https://auditors.nebraska.gov/Budgets_Filed/2017/Sheridan_County_Historical_Society_B1617.pdf
