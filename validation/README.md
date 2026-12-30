@@ -19,8 +19,9 @@ are flagged `common_levy_missing`. The repeal took effect July 1, 2017
 **Against filed PDFs:** county valuations from 2014-15 on, 1,115 of 63,945
 records. Most were compared by software; 44 were read by eye. Three county budget
 totals were also checked. So were 69 filings from other governments for
-2024-25 and 2025-26, for valuation and property tax only, and 363 sanitary and improvement
-districts for 2025-26 (below). The `valuation_check` column does not reflect that last check.
+2024-25 and 2025-26, for valuation and property tax only, 363 sanitary and improvement
+districts, and 408 fire districts, for 2025-26 (below). The `valuation_check` column does not
+reflect those last two checks.
 
 **Against the Department of Revenue:** an independent source, built from what
 county officials certify as levied.
@@ -236,6 +237,42 @@ jail agency. Results are in `agency_filings_2025_check.csv`.
   $21.6 billion and $25.3 billion). That filing isn't online.
 - **How they were read:** Claude, an AI model, looked at page images. No person has checked them.
 
+## Fire district filings
+
+All 410 filings for 2025-26 were compared with the state's data on taxable value, property tax,
+bond debt, total budget and resources. `fire_filings_2025_check.csv` has every comparison.
+
+- **396 match,** three of them within 20 cents.
+- **14 have corrections.** Three (Butte, Gordon, Harvard) were fixed earlier. This check added 17
+  corrections in 11 districts, including new ones for Kenesaw and O'Neill:
+
+| District | What was wrong |
+|---|---|
+| Bennington Suburban | Debt $652,736, not $4,828,736, and taxable value $10 million too low. The PDF is stamped amended June 1, 2026 |
+| Scribner, Wilsonville-Hendley | Debt $0. The state used crossed-out covers; the replacements show $276,335 and $208,172.50 |
+| Kenesaw | Budget $9,000 too low, from a crossed-out page |
+| Mason City, Benkelman, O'Neill | Resources from crossed-out pages |
+| Wymore, Chapman | Resources $225,000 too high and $100 too low |
+| Franklin, Rising City | Wrong digits in taxable value |
+
+**Questions the filings raise.** These match the forms, so they are not corrected.
+
+- Four districts report no bond debt but budget bond payments: Bellwood ($4,420), North Platte
+  ($134,500), Rock County ($75,000) and Shickley ($54,465).
+- Eighteen report no bond debt but budget payments on bank loans or other debt. The form asks only
+  about bonds. The `note` column has each amount.
+- 42 list interest under 3% of principal, and seven list none, so future interest may be incomplete.
+- Mason City and Rock County left taxable value blank on the cover. The state's figures agree with the
+  Department of Revenue.
+
+**None is missing.** In every county, fire districts, cities and villages together cover at least 99.99%
+of the taxable value the Department of Revenue lists.
+
+**How it was read.** Software matched most figures. Claude, an AI model, looked at the page images for
+every $0 debt, every filing with replaced pages, and every figure the software could not confirm. The
+`read_by_eye` column lists them. No person has checked them. Older years were not opened: 42 one-year
+drops to $0 debt and nine one-year debt spikes are unchecked.
+
 ## Files
 
 | File | What it is |
@@ -249,6 +286,7 @@ jail agency. Results are in `agency_filings_2025_check.csv`.
 | `school_filings_2025_check.csv` | Every 2025-26 school filing: budget, debt and resources in both sources, with page and link |
 | `district_filings_2025_check.csv` | Every 2025-26 filing from the 47 statewide districts: the same comparison, with notes on doubtful debts |
 | `sid_filings_2025_check.csv` | Every 2025-26 filing from the 370 sanitary and improvement districts: five figures in both sources, with pages, notes and link |
+| `fire_filings_2025_check.csv` | Every 2025-26 filing from the 410 fire districts: five figures in both sources, with pages, notes and link |
 | `agency_filings_2025_check.csv` | The 2025-26 filings from five Omaha and Lincoln agencies: five figures in both sources, with notes and link |
 | `flags.csv` | Suspicious values to check, with the PDF link where there is one |
 | `coverage.csv` | Filings by county, type and year: reported, partial, no data, missing year |
