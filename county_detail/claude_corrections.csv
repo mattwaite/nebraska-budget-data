@@ -1,0 +1,226 @@
+file,table,item,column,amount
+Colfax_County_B2526,spending,Total,2025,23588321.88
+Colfax_County_B2526,reserve,Balance forward,2025,2509000.00
+Nuckolls_County_B2526,spending,Operating expenses,2023,5322334.68
+Nuckolls_County_B2526,spending,Capital outlay,2023,773564.81
+Nuckolls_County_B2526,spending,Transfers out,2023,2219014.42
+Nuckolls_County_B2526,spending,Total,2023,8314913.91
+Polk_County_B2526,income,Beginning balance,2025,14373596.00
+Polk_County_B2526,income,Federal,2025,969488.00
+Polk_County_B2526,income,State,2025,1821374.00
+Polk_County_B2526,income,Local,2025,12727244.00
+Polk_County_B2526,income,Property tax,2025,4541760.00
+Polk_County_B2526,income,Transfers in,2025,1735000.00
+Polk_County_B2526,income,Total,2025,36168462.00
+Polk_County_B2526,reserve,Balance forward,2025,811989.00
+Merrick_County_B2526,spending,Operating expenses,2024,1705605.14
+Merrick_County_B2526,spending,Transfers out,2024,3501863.33
+Clay_County_B2526,cover,principal,,12985000.00
+Clay_County_B2526,cover,interest,,4481440.64
+Clay_County_B2526,cover,debt,,17466440.64
+Wheeler_County_B2526,cover,principal,,500000.00
+Wheeler_County_B2526,cover,interest,,3500.00
+Wheeler_County_B2526,cover,debt,,503500.00
+Seward_County_B2526,cover,principal,,5300000.00
+Seward_County_B2526,cover,interest,,645355.00
+Seward_County_B2526,cover,debt,,5945355.00
+Saunders_County_B2526,cover,principal,,8995000.00
+Saunders_County_B2526,cover,interest,,1158285.00
+Saunders_County_B2526,cover,debt,,10153285.00
+Saunders_County_B2526,cover,valuation,,5962519534.00
+Kimball_County_B2526,schedule,General government,operating,3631290.00
+Kimball_County_B2526,schedule,General government,capital,199800.00
+Kimball_County_B2526,schedule,General government,debt_service,0.00
+Kimball_County_B2526,schedule,General government,other,90000.00
+Kimball_County_B2526,schedule,General government,total,3921090.00
+Kimball_County_B2526,schedule,"Public safety, law enforcement",operating,1353368.00
+Kimball_County_B2526,schedule,"Public safety, law enforcement",capital,141897.00
+Kimball_County_B2526,schedule,"Public safety, law enforcement",debt_service,0.00
+Kimball_County_B2526,schedule,"Public safety, law enforcement",other,0.00
+Kimball_County_B2526,schedule,"Public safety, law enforcement",total,1495265.00
+Kimball_County_B2526,schedule,"Public safety, other",operating,667145.00
+Kimball_County_B2526,schedule,"Public safety, other",capital,32831.00
+Kimball_County_B2526,schedule,"Public safety, other",debt_service,0.00
+Kimball_County_B2526,schedule,"Public safety, other",other,21361.00
+Kimball_County_B2526,schedule,"Public safety, other",total,721337.00
+Kimball_County_B2526,schedule,Highways and roads,operating,1591974.00
+Kimball_County_B2526,schedule,Highways and roads,capital,1485250.00
+Kimball_County_B2526,schedule,Highways and roads,debt_service,0.00
+Kimball_County_B2526,schedule,Highways and roads,other,1061315.00
+Kimball_County_B2526,schedule,Highways and roads,total,4138539.00
+Kimball_County_B2526,schedule,"Public works, other",operating,119745.00
+Kimball_County_B2526,schedule,"Public works, other",capital,3700.00
+Kimball_County_B2526,schedule,"Public works, other",debt_service,0.00
+Kimball_County_B2526,schedule,"Public works, other",other,0.00
+Kimball_County_B2526,schedule,"Public works, other",total,123445.00
+Kimball_County_B2526,schedule,Public health and social services,operating,3563174.00
+Kimball_County_B2526,schedule,Public health and social services,capital,327573.00
+Kimball_County_B2526,schedule,Public health and social services,debt_service,0.00
+Kimball_County_B2526,schedule,Public health and social services,other,2500.00
+Kimball_County_B2526,schedule,Public health and social services,total,3893247.00
+Kimball_County_B2526,schedule,Culture and recreation,operating,271973.00
+Kimball_County_B2526,schedule,Culture and recreation,capital,1200.00
+Kimball_County_B2526,schedule,Culture and recreation,debt_service,0.00
+Kimball_County_B2526,schedule,Culture and recreation,other,90000.00
+Kimball_County_B2526,schedule,Culture and recreation,total,363173.00
+Kimball_County_B2526,schedule,Community development,operating,345330.00
+Kimball_County_B2526,schedule,Community development,capital,150.00
+Kimball_County_B2526,schedule,Community development,debt_service,0.00
+Kimball_County_B2526,schedule,Community development,other,0.00
+Kimball_County_B2526,schedule,Community development,total,345480.00
+Kimball_County_B2526,schedule,Miscellaneous,operating,600000.00
+Kimball_County_B2526,schedule,Miscellaneous,capital,10581.00
+Kimball_County_B2526,schedule,Miscellaneous,debt_service,0.00
+Kimball_County_B2526,schedule,Miscellaneous,other,0.00
+Kimball_County_B2526,schedule,Miscellaneous,total,610581.00
+Kimball_County_B2526,schedule,Nursing home,operating,5582452.00
+Kimball_County_B2526,schedule,Nursing home,capital,4256919.00
+Kimball_County_B2526,schedule,Nursing home,debt_service,102155.00
+Kimball_County_B2526,schedule,Nursing home,other,102155.00
+Kimball_County_B2526,schedule,Nursing home,total,10043681.00
+Kimball_County_B2526,schedule,Hospital,operating,26726935.00
+Kimball_County_B2526,schedule,Hospital,capital,4792376.00
+Kimball_County_B2526,schedule,Hospital,debt_service,351750.00
+Kimball_County_B2526,schedule,Hospital,other,351750.00
+Kimball_County_B2526,schedule,Hospital,total,32222811.00
+Kimball_County_B2526,schedule,Total,operating,44453386.00
+Kimball_County_B2526,schedule,Total,capital,11252277.00
+Kimball_County_B2526,schedule,Total,debt_service,453905.00
+Kimball_County_B2526,schedule,Total,other,1719081.00
+Kimball_County_B2526,schedule,Total,total,57878649.00
+Dodge_County_B2526,spending,Personal services,2023,10590478.46
+Dodge_County_B2526,spending,Operating expenses,2023,9278969.85
+Dodge_County_B2526,spending,Supplies and materials,2023,2462534.69
+Dodge_County_B2526,spending,Equipment rental,2023,93439.79
+Dodge_County_B2526,spending,Capital outlay,2023,1974851.91
+Dodge_County_B2526,spending,Debt service,2023,1187355.00
+Dodge_County_B2526,spending,Transfers out,2023,3059202.55
+Dodge_County_B2526,spending,Total,2023,28646832.25
+Dodge_County_B2526,income,Beginning balance,2023,16688824.44
+Dodge_County_B2526,income,Local,2023,8712971.65
+Dodge_County_B2526,income,Federal,2023,852159.61
+Dodge_County_B2526,income,State,2023,5233036.08
+Dodge_County_B2526,income,Property tax,2023,11262579.67
+Dodge_County_B2526,income,Transfers in,2023,3059202.14
+Dodge_County_B2526,income,Total,2023,45808773.59
+Dodge_County_B2526,reserve,Balance forward,2023,17161941.34
+Dodge_County_B2526,spending,Personal services,2024,11392185.43
+Dodge_County_B2526,spending,Operating expenses,2024,8083483.98
+Dodge_County_B2526,spending,Supplies and materials,2024,1804780.79
+Dodge_County_B2526,spending,Equipment rental,2024,113914.65
+Dodge_County_B2526,spending,Capital outlay,2024,2465320.09
+Dodge_County_B2526,spending,Debt service,2024,146605.00
+Dodge_County_B2526,spending,Transfers out,2024,1911971.00
+Dodge_County_B2526,spending,Total,2024,25918260.94
+Dodge_County_B2526,income,Beginning balance,2024,17161941.34
+Dodge_County_B2526,income,Local,2024,8458159.60
+Dodge_County_B2526,income,Federal,2024,354976.71
+Dodge_County_B2526,income,State,2024,5558483.55
+Dodge_County_B2526,income,Property tax,2024,12147007.74
+Dodge_County_B2526,income,Transfers in,2024,1911971.00
+Dodge_County_B2526,income,Total,2024,45592539.94
+Dodge_County_B2526,reserve,Balance forward,2024,19674279.00
+Dodge_County_B2526,spending,Personal services,2025,12278337.00
+Dodge_County_B2526,spending,Operating expenses,2025,21043054.00
+Dodge_County_B2526,spending,Supplies and materials,2025,2115671.00
+Dodge_County_B2526,spending,Equipment rental,2025,118166.00
+Dodge_County_B2526,spending,Capital outlay,2025,5891520.00
+Dodge_County_B2526,spending,Debt service,2025,2197830.00
+Dodge_County_B2526,spending,Transfers out,2025,2240465.00
+Dodge_County_B2526,spending,Total,2025,45885043.00
+Dodge_County_B2526,income,Beginning balance,2025,19674279.00
+Dodge_County_B2526,income,Local,2025,6657482.00
+Dodge_County_B2526,income,Federal,2025,0.00
+Dodge_County_B2526,income,State,2025,3979003.00
+Dodge_County_B2526,income,Property tax,2025,14430834.00
+Dodge_County_B2526,income,Transfers in,2025,2240465.00
+Dodge_County_B2526,income,Total,2025,46982063.00
+Dodge_County_B2526,reserve,Balance forward,2025,1097020.00
+Burt_County_B2526,spending,Personal services,2025,4166957.93
+Burt_County_B2526,spending,Operating expenses,2025,5656405.18
+Burt_County_B2526,spending,Total,2025,18086631.39
+Burt_County_B2526,income,Local,2025,1174164.81
+Burt_County_B2526,income,Total,2025,18511631.39
+Burt_County_B2526,reserve,Balance forward,2025,425000.00
+Burt_County_B2526,schedule,"Public safety, law enforcement",operating,1624174.48
+Burt_County_B2526,schedule,"Public safety, law enforcement",capital,121755.13
+Burt_County_B2526,schedule,"Public safety, law enforcement",debt_service,0.00
+Burt_County_B2526,schedule,"Public safety, law enforcement",other,0.00
+Burt_County_B2526,schedule,"Public safety, law enforcement",total,1745929.61
+Burt_County_B2526,schedule,Total,operating,11242750.92
+Burt_County_B2526,schedule,Total,capital,4760575.46
+Burt_County_B2526,schedule,Total,debt_service,0.00
+Burt_County_B2526,schedule,Total,other,2083305.01
+Burt_County_B2526,schedule,Total,total,18086631.39
+Johnson_County_B2526,spending,Operating expenses,2025,29852053.82
+Johnson_County_B2526,spending,Capital outlay,2025,8885555.15
+Johnson_County_B2526,spending,Debt service,2025,1004192.02
+Johnson_County_B2526,spending,Transfers out,2025,2131764.40
+Johnson_County_B2526,spending,Total,2025,41873565.39
+Johnson_County_B2526,income,Local,2025,29560409.89
+Johnson_County_B2526,income,State,2025,2296488.33
+Johnson_County_B2526,income,Property tax,2025,3807485.83
+Johnson_County_B2526,income,Transfers in,2025,2131764.40
+Johnson_County_B2526,income,Total,2025,55067715.61
+Johnson_County_B2526,reserve,Balance forward,2025,13194150.22
+Johnson_County_B2526,schedule,"Public safety, law enforcement",operating,2017191.99
+Johnson_County_B2526,schedule,"Public safety, law enforcement",capital,510271.93
+Johnson_County_B2526,schedule,"Public safety, law enforcement",debt_service,0.00
+Johnson_County_B2526,schedule,"Public safety, law enforcement",other,0.00
+Johnson_County_B2526,schedule,"Public safety, law enforcement",total,2527463.92
+Johnson_County_B2526,schedule,Highways and roads,operating,2688914.00
+Johnson_County_B2526,schedule,Highways and roads,capital,3653638.00
+Johnson_County_B2526,schedule,Highways and roads,debt_service,0.00
+Johnson_County_B2526,schedule,Highways and roads,other,0.00
+Johnson_County_B2526,schedule,Highways and roads,total,6342552.00
+Johnson_County_B2526,schedule,Culture and recreation,operating,23474.26
+Johnson_County_B2526,schedule,Culture and recreation,capital,0.00
+Johnson_County_B2526,schedule,Culture and recreation,debt_service,0.00
+Johnson_County_B2526,schedule,Culture and recreation,other,0.00
+Johnson_County_B2526,schedule,Culture and recreation,total,23474.26
+Johnson_County_B2526,schedule,Total,operating,29852053.82
+Johnson_County_B2526,schedule,Total,capital,8885555.15
+Johnson_County_B2526,schedule,Total,debt_service,1004192.02
+Johnson_County_B2526,schedule,Total,other,2131764.40
+Johnson_County_B2526,schedule,Total,total,41873565.39
+Nance_County_B2526,spending,Operating expenses,2025,9723048.73
+Nance_County_B2526,spending,Capital outlay,2025,2342483.24
+Nance_County_B2526,spending,Debt service,2025,3380122.50
+Nance_County_B2526,spending,Transfers out,2025,2955918.19
+Nance_County_B2526,spending,Total,2025,18401572.66
+Nance_County_B2526,income,Local,2025,1860778.06
+Nance_County_B2526,income,Total,2025,19286572.66
+Nance_County_B2526,reserve,Balance forward,2025,885000.00
+Nance_County_B2526,income,Total,2024,18335355.27
+Nance_County_B2526,reserve,Balance forward,2024,9369184.51
+Nance_County_B2526,reserve,Balance forward,2023,7186074.03
+Nance_County_B2526,schedule,Highways and roads,operating,3849101.89
+Nance_County_B2526,schedule,Highways and roads,capital,2172899.10
+Nance_County_B2526,schedule,Highways and roads,debt_service,3380122.50
+Nance_County_B2526,schedule,Highways and roads,other,688693.00
+Nance_County_B2526,schedule,Highways and roads,total,10090816.49
+Nance_County_B2526,schedule,Total,operating,9723048.73
+Nance_County_B2526,schedule,Total,capital,2342483.24
+Nance_County_B2526,schedule,Total,debt_service,3380122.50
+Nance_County_B2526,schedule,Total,other,2955918.19
+Nance_County_B2526,schedule,Total,total,18401572.66
+Red_Willow_County_B2526,spending,Operating expenses,2025,20321161.19
+Red_Willow_County_B2526,spending,Capital outlay,2025,1713632.74
+Red_Willow_County_B2526,spending,Total,2025,24309840.93
+Red_Willow_County_B2526,reserve,Balance forward,2025,9995893.19
+Red_Willow_County_B2526,schedule,Public health and social services,operating,811659.61
+Red_Willow_County_B2526,schedule,Public health and social services,capital,16000.00
+Red_Willow_County_B2526,schedule,Public health and social services,debt_service,0.00
+Red_Willow_County_B2526,schedule,Public health and social services,other,0.00
+Red_Willow_County_B2526,schedule,Public health and social services,total,827659.61
+Red_Willow_County_B2526,schedule,Total,operating,20321161.19
+Red_Willow_County_B2526,schedule,Total,capital,1713632.74
+Red_Willow_County_B2526,schedule,Total,debt_service,519315.00
+Red_Willow_County_B2526,schedule,Total,other,1755732.00
+Red_Willow_County_B2526,schedule,Total,total,24309840.93
+Burt_County_B2526,income,Property tax,2025,6066713.48
+Colfax_County_B2526,spending,Transfers out,2025,3663293.52
+Nance_County_B2526,income,State,2023,2009628.50
+Nance_County_B2526,income,Total,2023,15342722.35
+Gage_County_B2526,cover,valuation,,4892516401.00
+Seward_County_B2526,property tax,Total,bonds,675000.00
