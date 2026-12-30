@@ -50,3 +50,15 @@ Harlan County,Cities and Villages,Ragan,2025-2026,total_resources_available,1923
 Jefferson County,Cities and Villages,Steele City,2025-2026,total_resources_available,1491297.55,1491497.55,2,"State is $200 lower than the form. The form's lines add up to the form's total, and no page is crossed out"
 Pawnee County,Counties,Pawnee County,2025-2026,total_resources_available,11586084.00,11888722.77,14,"State has the crossed-out page (page 13). Page 14, created 12/09/2025, replaces it"
 Pawnee County,Counties,Pawnee County,2025-2026,total_disbursements,11136084.00,11438722.77,14,"State has the crossed-out page (page 13). Page 14, created 12/09/2025, replaces it"
+Nance County,School Districts,Fullerton Public Schools,2025-2026,total_resources_available,10391602.00,11061602.00,2,Amended 7/13/2026. The state has the total that is crossed out on the page; the new total is typed below it
+Nance County,School Districts,Fullerton Public Schools,2025-2026,total_disbursements,9328452.00,9998452.00,2,Amended 7/13/2026. The state has the total that is crossed out on the page; the new total is typed below it
+Furnas County,School Districts,Southern Valley Schools,2025-2026,total_resources_available,14795607.22,14900607.22,2,"Amended 8/26/2026. The state has the original budget, crossed out on page 3"
+Furnas County,School Districts,Southern Valley Schools,2025-2026,total_disbursements,12156218.00,12261218.00,2,"Amended 8/26/2026. The state has the original budget, crossed out on page 3"
+Phelps County,School Districts,Bertrand Public Schools,2025-2026,outstanding_debt_interest,0.00,6054.50,1,The state left out the interest
+Phelps County,School Districts,Bertrand Public Schools,2025-2026,outstanding_debt_total,720000.00,726054.50,1,The state left out the interest
+York County,School Districts,McCool Junction Public Schools,2025-2026,total_resources_available,4964381.00,8229381.00,2,The state has the total before property taxes (column 2) instead of the full total (column 4)
+Saunders County,School Districts,Wahoo Public Schools,2025-2026,total_resources_available,28552847.00,29148847.00,2,"The state is $596,000 lower than the form. Columns 2 and 3 on the form add up to its total"
+Dakota County,School Districts,South Sioux City Community Schools,2025-2026,total_resources_available,80247556.02,81247556.02,2,"The state is $1,000,000 lower than the form. Columns 2 and 3 on the form add up to its total"
+Pawnee County,School Districts,Pawnee City Public Schools,2025-2026,total_resources_available,10231973.00,10279973.00,4,"The state is $48,000 lower than the form. Columns 2 and 3 on the form add up to its total"
+Saunders County,School Districts,Mead Public Schools,2025-2026,total_resources_available,18818424.30,18818020.30,2,The state is $404 higher than the form. Columns 2 and 3 on the form add up to its total
+Hamilton County,School Districts,Hampton Public Schools,2025-2026,total_resources_available,7782694.00,7782724.00,2,The state is $30 lower than the form. Columns 2 and 3 on the form add up to its total

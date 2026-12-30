@@ -112,7 +112,7 @@ in `raw/snapshots/`. No other year changed.
 - **No property tax or valuation changed** for a government in both files.
 - **50 governments have revised resources or spending.** The 14
   counties among them filed amended budgets (see `county_detail/README.md`). We have not
-  checked the other 36. The largest percentage change among schools is Louisville
+  checked the other 36, except for the school districts among them (below). The largest percentage change among schools is Louisville
   Public Schools, whose spending went from $19.6 million to $55.1 million.
 - **Unused budget authority changed for 595 governments**, nearly every county and city.
   February's file appears to hold the authority they started the year with; the new one
@@ -147,6 +147,26 @@ spending differ from the state's data. The checked file now uses the filing for 
 
 Property tax, valuation and debt on all 11 covers match the state.
 
+## School budgets and debt checked against the filings
+
+All 245 school filings for 2025-26 were compared with the state's total budget, resources
+and bond debt. Results are in `school_filings_2025_check.csv`, and nine districts have
+corrections (12 figures).
+
+- **Total budget: 243 of 245 match.** Fullerton and Southern Valley amended their budgets
+  in July and August 2026, and the state still has the old totals.
+- **Bond debt: 243 of 244 match.** The state left out Bertrand's interest. The Learning
+  Community's form has no place to report debt.
+- **Resources: 237 of 245 match.** Besides Fullerton and Southern Valley, the state is
+  wrong for McCool Junction, Wahoo, South Sioux City, Pawnee City, Mead and Hampton.
+- **Crossed-out totals mislead software.** On eight amended filings, the printed total is
+  crossed out and the new one is typed beside it. Software reads the old number.
+- **How they were read:** software read 174 filings, and Claude, an AI model, looked at page
+  images for the other 71, including all 27 stamped as amended. No person has checked them.
+
+Only 2025-26 was checked. Sandy Creek's 2024-25 debt ($232,072, then $2,320,504 a year
+later) may be missing a digit.
+
 ## Files
 
 | File | What it is |
@@ -157,6 +177,7 @@ Property tax, valuation and debt on all 11 covers match the state.
 | `revenue_county_valuations.csv` | County valuations in both sources, 2015 on |
 | `revenue_statewide_taxes.csv` | Statewide property tax by type in both sources, 2015 on |
 | `lead_checks_2025-26.csv`, `lead_checks_2024-25.csv` | The 69 filings read by eye, with outcome, page and link |
+| `school_filings_2025_check.csv` | Every 2025-26 school filing: budget, debt and resources in both sources, with page and link |
 | `flags.csv` | Suspicious values to check, with the PDF link where there is one |
 | `coverage.csv` | Filings by county, type and year: reported, partial, no data, missing year |
 | `../nebraska_budgets_checked.csv` | Data with corrections applied, plus `filing_status`, `open_flags`, `corrected_fields`, `valuation_check`. Most records are `not_checked` |
