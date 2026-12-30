@@ -27,6 +27,7 @@ Budgets for Nebraska's counties, cities, schools, fire districts and other local
 | `school_detail/` | Spending by fund for 244 school districts and the Learning Community, special education's share, and spending by purpose for the 28 whose filings were found to list it |
 | `school_income/` | Where 244 school districts get General Fund money: actual income by source for two years from the Department of Education, and state aid in the 2025–26 budgets |
 | `population/` | Census population estimates for every city, village and county, 2020 to 2025, for per-resident figures |
+| `enrollment/` | Students in 244 school districts by grade, 2001–02 to 2025–26, from the Department of Education, for per-student figures |
 | `raw/` | The state's yearly files. `raw/snapshots/` holds dated copies, including a partial 2026–27 not yet merged |
 | `revenue/` | Department of Revenue spreadsheets used for comparison |
 
