@@ -1,6 +1,6 @@
 # Validation status
 
-_Last updated 2026-12-29. Counts come from `python3 validate_budgets.py`,
+_Last updated 2026-12-30. Counts come from `python3 validate_budgets.py`,
 then `python3 compare_revenue.py`._
 
 ## Do not use before reading this: Omaha-area schools, 2009-10 to 2016-17
@@ -19,7 +19,8 @@ are flagged `common_levy_missing`. The repeal took effect July 1, 2017
 **Against filed PDFs:** county valuations from 2014-15 on, 1,115 of 63,945
 records. Most were compared by software; 44 were read by eye. Three county budget
 totals were also checked. So were 69 filings from other governments for
-2024-25 and 2025-26, for valuation and property tax only.
+2024-25 and 2025-26, for valuation and property tax only, and 363 sanitary and improvement
+districts for 2025-26 (below). The `valuation_check` column does not reflect that last check.
 
 **Against the Department of Revenue:** an independent source, built from what
 county officials certify as levied.
@@ -38,7 +39,7 @@ county officials certify as levied.
   gap is Seward 2016-17 (11% low): the county's own form repeats the prior year's
   superseded figure.
 
-**Not verified:** debt, resources and disbursements for almost everyone; any
+**Not verified:** debt, resources and disbursements for most governments and years; any
 government that levies no property tax (Revenue does not list most of them); and
 individual governments other than counties before 2024.
 
@@ -183,18 +184,53 @@ for 2025-26 were compared with the state's total budget, resources and bond debt
 - **How they were read:** Claude, an AI model, looked at images of every cover and totals page.
   Software separately confirmed every budget and resources total. No person has checked them.
 
+## Sanitary and improvement district filings
+
+All 370 filings for 2025-26 were compared with the state's property tax, valuation, debt, budget
+and resources. Results are in `sid_filings_2025_check.csv`.
+
+- **356 of 363 budgets match,** six of them with resources off by less than $1. Seven districts
+  have corrections (11 figures): Douglas 535, 559 and 573, and Sarpy 34, 264, 274 and 317.
+- **Seven filed a one-page waiver** and have no figures: Colfax 1, Douglas 640 and 641, Lancaster 3,
+  Sarpy 378 and 382, and Washington 6. The state shows them as zeros.
+- **Debt includes registered warrants,** which are IOUs, as well as bonds. The 2011-12 and 2014-15
+  forms we opened asked only about bonds; those from 2016-17 on ask about both. Some jumps in debt
+  may come from the form.
+- **Some debts match the form but look doubtful.** Douglas 177 and Knox 1 report $0 but budget
+  $120,000 and $45,000 in bond payments. Sarpy 353, Stanton 1, Douglas
+  135 and Hall 2 report $0 but budget $151,000 to $439,000 in other debt payments. Douglas 258 requests
+  $4,513.02 for bonds but lists none. Of the districts with debt, 33 list interest under 3% of
+  principal, and four list none (Douglas 619, Sarpy 92, 163 and 268).
+- **Budgets may count money twice.** Some districts appear to pay a bill with a warrant, then budget
+  again to repay it. That is our reading of the forms, not a finding.
+- **How they were read:** software confirmed every figure in 288 filings. For the other 75, Claude,
+  an AI model, looked at page images for the figures in the `read_by_eye` column. No person has
+  checked them.
+
+**One-year gaps in older debt.** In 18 cases, debt drops to $0 for one year and then returns. Each is
+in `reviewed.csv`.
+
+- Three are state errors, now corrected: Douglas 540 and 544 in 2014-15, and Sarpy 65 in 2018-19.
+- Ten forms really say $0 or are blank, so the state's data matches them. Notes on two say bonds were
+  about to be issued.
+- Five have no PDF online: Cass 1 (2001-02), Douglas 443 and Sarpy 204 (2005-06), Sarpy 212 (2007-08)
+  and Gosper 1 (2009-10).
+
+Another 18 gaps last two years or more. Those filings were not opened.
+
 ## Files
 
 | File | What it is |
 |---|---|
 | `corrections.csv` | Hand-verified fixes with PDF page. The script stops if the state's value has changed since |
-| `reviewed.csv` | Every filing read by eye: dataset value, filing value, page, outcome |
+| `reviewed.csv` | Older filings read by eye: dataset value, filing value, page, outcome |
 | `revenue_comparison.csv` | Every government in either source, tax years 2024 and 2025, with a `finding` |
 | `revenue_county_valuations.csv` | County valuations in both sources, 2015 on |
 | `revenue_statewide_taxes.csv` | Statewide property tax by type in both sources, 2015 on |
 | `lead_checks_2025-26.csv`, `lead_checks_2024-25.csv` | The 69 filings read by eye, with outcome, page and link |
 | `school_filings_2025_check.csv` | Every 2025-26 school filing: budget, debt and resources in both sources, with page and link |
 | `district_filings_2025_check.csv` | Every 2025-26 filing from the 47 statewide districts: the same comparison, with notes on doubtful debts |
+| `sid_filings_2025_check.csv` | Every 2025-26 filing from the 370 sanitary and improvement districts: five figures in both sources, with pages, notes and link |
 | `flags.csv` | Suspicious values to check, with the PDF link where there is one |
 | `coverage.csv` | Filings by county, type and year: reported, partial, no data, missing year |
 | `../nebraska_budgets_checked.csv` | Data with corrections applied, plus `filing_status`, `open_flags`, `corrected_fields`, `valuation_check`. Most records are `not_checked` |
