@@ -24,6 +24,7 @@ Budgets for Nebraska's counties, cities, schools, fire districts and other local
 | `validation/` | Corrections with evidence, flags, coverage by county, and comparisons with the Department of Revenue |
 | `city_detail/` | Income, spending and debt detail read from the 2025–26 filings of every city and village |
 | `county_detail/` | The same for all 93 counties, plus fund and department totals where they could be proved |
+| `school_detail/` | Spending by fund for 244 school districts and the Learning Community, special education's share, and spending by purpose for the 28 whose filings were found to list it |
 | `population/` | Census population estimates for every city, village and county, 2020 to 2025, for per-resident figures |
 | `raw/` | The state's yearly files. `raw/snapshots/` holds dated copies, including a partial 2026–27 not yet merged |
 | `revenue/` | Department of Revenue spreadsheets used for comparison |
