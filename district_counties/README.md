@@ -1,8 +1,10 @@
-# Counties taxed by districts that cross county lines
+# Counties taxed by districts that can cross county lines
 
 The auditor's data lists natural resources districts, community colleges and educational service
-units under "Multiple Counties". `district_counties.csv` says which counties each one taxes: 427
-rows for 46 districts. Join it to the budget data on `subdivision_type` and `subdivision_name`.
+units under "Multiple Counties", and lists each fire district under one county even if it taxes
+several. `district_counties.csv` says which counties each one taxes: 1,068 rows for 456 districts.
+Of the 410 fire districts, 171 tax property in more than one county. Join it to
+the budget data on `subdivision_type` and `subdivision_name`.
 
 | Column | Meaning |
 |---|---|
@@ -16,9 +18,19 @@ rows for 46 districts. Join it to the budget data on `subdivision_type` and `sub
 
 ## How it was checked
 
-- In all 93 counties, the districts of each kind add up to the county's taxable value. So every
-  county is covered by all three kinds, with none missing.
-- Each district's counties add to within 2% of the taxable value in its own budget.
+- Natural resources districts, community colleges and educational service units each cover the whole
+  state. In all 93 counties, each of those three kinds adds up to the county's taxable value, so none
+  is missing.
+- Fire districts cover the land outside cities and villages. In all 93 counties, fire districts,
+  cities and villages together cover at least 99.99% of the taxable value, so none is missing there
+  either. In most counties they add to more than 100%, because some fire districts also include a city
+  or village.
+- Each district's counties add to within 2% of the taxable value in its own budget, except three
+  fire districts. Crawford's budget leaves out Sioux County, Cairo's leaves out Howard County, and
+  Table Rock's adds the village.
+- Counties list the same fire
+  district under different names, so its rows are joined by the state's code and name. All 641
+  rows belong to a district that filed a budget.
 
 ## Before you use it
 
@@ -28,6 +40,8 @@ rows for 46 districts. Join it to the budget data on `subdivision_type` and `sub
   for the year ending June 30, 2026 (management letter, page 3). At 2 cents, the tax is about $287,500.
   The file keeps the state's figure, with a note on that row. The audit doesn't say whether any tax
   statements went out with the wrong rate.
+- **Ask before using the odd fire rates.** Bellwood and Campbell have a different rate in one county
+  than in the others. The `note` column marks them. We don't know why.
 - **A district may tax only part of a county.** The file doesn't say which addresses.
 - **Taxes levied can differ from taxes requested** in the budget data.
 - The Educational Service Unit Coordinating Council collects no property tax, so it isn't here.

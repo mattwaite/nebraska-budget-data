@@ -88,3 +88,20 @@ Douglas County,Miscellaneous Districts,Omaha Douglas Public Building Commission,
 Lancaster County,Miscellaneous Districts,Lancaster County Correctional Facility Joint Publi,2021-2022,outstanding_debt_principal,0.00,28070000.00,1,The state recorded $0. The cover page lists the debt
 Lancaster County,Miscellaneous Districts,Lancaster County Correctional Facility Joint Publi,2021-2022,outstanding_debt_interest,0.00,5917100.00,1,The state recorded $0. The cover page lists the debt
 Lancaster County,Miscellaneous Districts,Lancaster County Correctional Facility Joint Publi,2021-2022,outstanding_debt_total,0.00,33987100.00,1,The state recorded $0. The cover page lists the debt
+Douglas County,Fire Districts,Bennington Suburban Fire District,2025-2026,outstanding_debt_principal,464000.00,4640000.00,1,"The state's data doesn't match this filing, which is stamped amended June 1, 2026"
+Douglas County,Fire Districts,Bennington Suburban Fire District,2025-2026,outstanding_debt_total,652736.00,4828736.00,1,"The state's data doesn't match this filing, which is stamped amended June 1, 2026"
+Douglas County,Fire Districts,Bennington Suburban Fire District,2025-2026,valuation,3553544240.00,3563544240,1,"The state's data doesn't match this filing, which is stamped amended June 1, 2026. The district's minutes in the same PDF agree with the form"
+Dodge County,Fire Districts,Scribner Rural Fire District 3,2025-2026,outstanding_debt_principal,0.00,239936.40,2,The state used a crossed-out page (page 3). Page 2 replaced it
+Dodge County,Fire Districts,Scribner Rural Fire District 3,2025-2026,outstanding_debt_interest,0.00,36398.60,2,The state used a crossed-out page (page 3). Page 2 replaced it
+Dodge County,Fire Districts,Scribner Rural Fire District 3,2025-2026,outstanding_debt_total,0.00,276335.00,2,The state used a crossed-out page (page 3). Page 2 replaced it
+Furnas County,Fire Districts,Wilsonville Hendley Rural Fire District,2025-2026,outstanding_debt_principal,0.00,205000.00,2,The state used a crossed-out page (page 3). Page 2 replaced it
+Furnas County,Fire Districts,Wilsonville Hendley Rural Fire District,2025-2026,outstanding_debt_interest,0.00,3172.50,2,The state used a crossed-out page (page 3). Page 2 replaced it
+Furnas County,Fire Districts,Wilsonville Hendley Rural Fire District,2025-2026,outstanding_debt_total,0.00,208172.50,2,The state used a crossed-out page (page 3). Page 2 replaced it
+Adams County,Fire Districts,Kenesaw Rural Fire District,2025-2026,total_disbursements,21000.00,30000.00,5,The state used a crossed-out page (page 4). Page 5 replaced it
+Custer County,Fire Districts,Mason City Rural Fire District 4,2025-2026,total_resources_available,80100.47,183133.86,4,The state used a crossed-out page (page 3). Page 4 replaced it
+Gage County,Fire Districts,Wymore Rural Fire Protection District,2025-2026,total_resources_available,486809.24,261809.24,3,"The state is $225,000 higher than the form"
+Dundy County,Fire Districts,Benkelman Rural Fire District,2025-2026,total_resources_available,266473.92,270946.89,3,The state used a crossed-out page (page 4). Page 3 replaced it
+Holt County,Fire Districts,ONeill Rural Fire District 3,2025-2026,total_resources_available,821367.98,817786.36,6,The state used a crossed-out page (page 7). Page 6 replaced it
+Merrick County,Fire Districts,Chapman Fire District,2025-2026,total_resources_available,148697.00,148797.00,3,The state is $100 lower than the form
+Franklin County,Fire Districts,Franklin Rural Fire District,2025-2026,valuation,300900047.00,300807047,2,The state has two digits wrong. Department of Revenue records support the form
+Butler County,Fire Districts,Rising City Rural Fire District,2025-2026,valuation,636685728.00,636685726,2,The state has the last digit wrong. Department of Revenue records match the form exactly
